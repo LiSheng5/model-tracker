@@ -1,0 +1,77 @@
+# model-tracker 数据源配置
+#
+# 数据源优先级（高 -> 低）：
+#   rss / atom       官方 RSS / Atom 订阅（最稳定）
+#   github_releases  官方 GitHub Releases (atom) / 官方 API
+#   web              官方博客 / changelog 网页抓取（最脆弱，最后选择）
+#
+# type 支持：rss | atom | github_releases | web
+# 说明：rss/atom 源如果解析不到条目，会自动降级为网页抓取。
+
+settings:
+  # 浏览器 UA，避免被站点直接拦截；可按需替换
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  # 相邻两次 HTTP 请求之间的最小间隔（秒）
+  request_interval_seconds: 2
+  # 单请求超时（秒）
+  timeout_seconds: 15
+  # 每个源最多处理的最新条目数，避免误抓历史文章
+  max_items_per_source: 30
+  # 初步筛选关键词（小写子串匹配，命中任意一个即视为候选发布）
+  keywords:
+    - model
+    - release
+    - launch
+    - introducing
+    - announce
+    - preview
+    - update
+
+sources:
+  # ---- 官方 RSS / Atom ----
+  - company: OpenAI
+    type: rss
+    url: https://openai.com/news/rss.xml
+
+  - company: Google DeepMind
+    type: rss
+    url: https://deepmind.google/blog/rss.xml
+
+  - company: Google AI
+    type: rss
+    url: https://blog.google/technology/ai/rss/
+
+  - company: Alibaba Qwen
+    type: rss
+    url: https://qwenlm.github.io/blog/index.xml
+
+  # 以下两个源在本机网络下可能超时，保留用于验证「单源失败不影响其他源」
+  - company: Meta AI
+    type: rss
+    url: https://ai.meta.com/blog/rss/
+
+  - company: Mistral AI
+    type: rss
+    url: https://mistral.ai/news/feed
+
+  # ---- 官方 GitHub Releases ----
+  - company: Hugging Face (Transformers)
+    type: github_releases
+    url: https://github.com/huggingface/transformers/releases.atom
+
+  - company: Ollama
+    type: github_releases
+    url: https://github.com/ollama/ollama/releases.atom
+
+  # ---- 网页抓取（无 RSS 的官方博客 / changelog）----
+  - company: Anthropic
+    type: web
+    url: https://www.anthropic.com/news
+
+  - company: DeepSeek
+    type: web
+    url: https://api-docs.deepseek.com/updates
+
+  - company: xAI
+    type: web
+    url: https://x.ai/news

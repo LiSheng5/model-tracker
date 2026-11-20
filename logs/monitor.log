@@ -1,0 +1,347 @@
+2026-11-17 23:44:35 INFO    == OpenAI (rss) https://openai.com/news/rss.xml
+2026-11-17 23:44:36 INFO      + [OpenAI] Introducing OpenAI for Chile
+2026-11-17 23:44:36 INFO      + [OpenAI] Broadening access to AI for scientists
+2026-11-17 23:44:36 INFO      + [OpenAI] How Revolut raises ambition without lowering the bar
+2026-11-17 23:44:36 INFO      + [OpenAI] LVMH’s Media Division announces strategic partnership with OpenAI
+2026-11-17 23:44:36 INFO      + [OpenAI] Our first phase of embedded assessments
+2026-11-17 23:44:36 INFO      + [OpenAI] More ways to move care forward with ChatGPT for Healthcare
+2026-11-17 23:44:36 INFO      + [OpenAI] The King’s Trust and OpenAI launch £1m partnership
+2026-11-17 23:44:36 INFO      + [OpenAI] At Holiday Extras, dots get to work before anyone asks
+2026-11-17 23:44:36 INFO      + [OpenAI] A step toward defining the Standard Model on a lattice
+2026-11-17 23:44:36 INFO      + [OpenAI] Introducing ChatGPT Wallet
+2026-11-17 23:44:36 INFO      + [OpenAI] How Amplitude ships product improvements in 1–2 days with OpenAI
+2026-11-17 23:44:36 INFO      + [OpenAI] Introducing Businesses in ChatGPT
+2026-11-17 23:44:36 INFO      + [OpenAI] Singapore Airlines elevates travel & work with OpenAI technology
+2026-11-17 23:44:36 INFO      + [OpenAI] Cogent and OpenAI build cyber defense factories for enterprises
+2026-11-17 23:44:36 INFO      抓取 30 条，新增 30 条（入库前按关键词筛选）
+2026-11-17 23:44:36 INFO    == Google DeepMind (rss) https://deepmind.google/blog/rss.xml
+2026-11-17 23:44:47 INFO      + [Google DeepMind] Introducing Gemini 4 Hydrogen
+2026-11-17 23:44:47 INFO      + [Google DeepMind] Introducing AlphaProof Code: a breakthrough in verifying complex software at depth
+2026-11-17 23:44:47 INFO      + [Google DeepMind] Opening the datasets behind our AI weather models
+2026-11-17 23:44:47 INFO      + [Google DeepMind] Gemini Robotics 2.5 accelerates real-world general dexterity
+2026-11-17 23:44:47 INFO      + [Google DeepMind] Gemini 4 Carbon: Our next frontier model
+2026-11-17 23:44:47 INFO      + [Google DeepMind] Genie 4: A new generation of world simulation
+2026-11-17 23:44:47 INFO      + [Google DeepMind] Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection
+2026-11-17 23:44:47 INFO      + [Google DeepMind] EmbeddingGemma 2: an open, lightweight multimodal embedding model
+2026-11-17 23:44:47 INFO      + [Google DeepMind] Introducing SynthID Bio
+2026-11-17 23:44:47 INFO      + [Google DeepMind] Introducing Gemini 3.8 Live with Live Avatar
+2026-11-17 23:44:47 INFO      + [Google DeepMind] Advancing Private AI Compute with secure, server-side memory
+2026-11-17 23:44:47 INFO      + [Google DeepMind] Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking
+2026-11-17 23:44:47 INFO      + [Google DeepMind] Introducing WeatherNext 3, our most advanced and accurate global weather AI model
+2026-11-17 23:44:47 INFO      + [Google DeepMind] Introducing Gemini 3.8 Flash and 3.8 Flash Cyber
+2026-11-17 23:44:47 INFO      + [Google DeepMind] Introducing agentic video understanding with Gemini
+2026-11-17 23:44:47 INFO      抓取 30 条，新增 30 条（入库前按关键词筛选）
+2026-11-17 23:44:47 INFO    == Google AI (rss) https://blog.google/technology/ai/rss/
+2026-11-17 23:45:05 ERROR   [Google AI] 抓取失败: ReadTimeout: HTTPSConnectionPool(host='blog.google', port=443): Read timed out. (read timeout=15)
+2026-11-17 23:45:05 INFO    == Alibaba Qwen (rss) https://qwenlm.github.io/blog/index.xml
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen3Guard: Real-time Safety for Your Token Stream
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen-Image: Crafting with Native Text Rendering
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] GSPO: Towards Scalable Reinforcement Learning for Language Models
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen-MT: Where Speed Meets Smart Translation
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen3-Coder: Agentic Coding in the World
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Time to Speak Some Dialects, Qwen-TTS!
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen VLo: From "Understanding" the World to "Depicting" It
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen3: Think Deeper, Act Faster
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] QVQ-Max: Think with Evidence
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen2.5 Omni: See, Hear, Talk, Write, Do It All!
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen2.5-VL-32B: Smarter and Lighter
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] QwQ-32B: Embracing the Power of Reinforcement Learning
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] ... QwQ-Max-Preview
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen2.5-Max: Exploring the Intelligence of Large-scale MoE Model
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen2.5-1M: Deploy Your Own Qwen with Context Length up to 1M Tokens
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen2.5 VL! Qwen2.5 VL! Qwen2.5 VL!
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Global-batch load balance almost free lunch to improve your MoE LLM training
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Towards Effective Process Supervision in Mathematical Reasoning
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] QVQ: To See the World with Wisdom
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] QwQ: Reflect Deeply on the Boundaries of the Unknown
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Extending the Context Length to 1M Tokens!
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen2.5-Coder Series: Powerful, Diverse, Practical.
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen2.5: A Party of Foundation Models!
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen2.5-LLM: Extending the boundary of LLMs
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen2.5-Coder: Code More, Learn More!
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen2.5-Math: The world's leading open-sourced mathematical LLMs
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen2-VL: To See the World More Clearly
+2026-11-17 23:45:08 INFO      + [Alibaba Qwen] Qwen2-Audio: Chat with Your Voice!
+2026-11-17 23:45:08 INFO      抓取 30 条，新增 30 条（入库前按关键词筛选）
+2026-11-17 23:45:08 INFO    == Meta AI (rss) https://ai.meta.com/blog/rss/
+2026-11-17 23:45:25 ERROR   [Meta AI] 抓取失败: ConnectTimeout: HTTPSConnectionPool(host='ai.meta.com', port=443): Max retries exceeded with url: /blog/rss/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai.meta.com', port=443) at 0x16f50cff110>, 'Connection to ai.meta.com timed out. (connect timeout=15)'))
+2026-11-17 23:45:25 INFO    == Mistral AI (rss) https://mistral.ai/news/feed
+2026-11-17 23:45:42 ERROR   [Mistral AI] 抓取失败: ConnectTimeout: HTTPSConnectionPool(host='mistral.ai', port=443): Max retries exceeded with url: /news/feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='mistral.ai', port=443) at 0x16f50cff890>, 'Connection to mistral.ai timed out. (connect timeout=15)'))
+2026-11-17 23:45:42 INFO    == Hugging Face (Transformers) (github_releases) https://github.com/huggingface/transformers/releases.atom
+2026-11-17 23:46:37 INFO      + [Hugging Face (Transformers)] Release v5.23.0
+2026-11-17 23:46:37 INFO      + [Hugging Face (Transformers)] Patch release v5.22.2
+2026-11-17 23:46:37 INFO      + [Hugging Face (Transformers)] Patch release v5.22.1
+2026-11-17 23:46:37 INFO      + [Hugging Face (Transformers)] v5.22.0: Mistral Large 4 (Le Chonk)
+2026-11-17 23:46:37 INFO      + [Hugging Face (Transformers)] Patch release v5.21.1
+2026-11-17 23:46:37 INFO      + [Hugging Face (Transformers)] Release: v5.21.0
+2026-11-17 23:46:37 INFO      + [Hugging Face (Transformers)] Patch release v5.20.2
+2026-11-17 23:46:37 INFO      + [Hugging Face (Transformers)] Release v5.20.1
+2026-11-17 23:46:37 INFO      + [Hugging Face (Transformers)] Release v5.20.0
+2026-11-17 23:46:37 INFO      + [Hugging Face (Transformers)] Release v5.19.0
+2026-11-17 23:46:37 INFO      抓取 10 条，新增 10 条（入库前按关键词筛选）
+2026-11-17 23:46:37 INFO    == Ollama (github_releases) https://github.com/ollama/ollama/releases.atom
+2026-11-17 23:46:54 ERROR   [Ollama] 抓取失败: ReadTimeout: HTTPSConnectionPool(host='github.com', port=443): Read timed out. (read timeout=15)
+2026-11-17 23:46:54 INFO    == Anthropic (web) https://www.anthropic.com/news
+2026-11-17 23:46:57 INFO      + [Anthropic] Introducing Claude Fable 5.2 and Claude Mythos 5.2
+2026-11-17 23:46:57 INFO      + [Anthropic] Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar...
+2026-11-17 23:46:57 INFO      + [Anthropic] Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and...
+2026-11-17 23:46:57 INFO      + [Anthropic] Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.
+2026-11-17 23:46:57 INFO      + [Anthropic] Anthropic launches roadshow for proposed initial public offering
+2026-11-17 23:46:57 INFO      + [Anthropic] An update on independent evaluators
+2026-11-17 23:46:57 INFO      + [Anthropic] Introducing the Anthropic Cyber Mission
+2026-11-17 23:46:57 INFO      + [Anthropic] 2026 Usage Policy update
+2026-11-17 23:46:57 INFO      + [Anthropic] Introducing Claude Sonnet 5.5
+2026-11-17 23:46:57 INFO      抓取 30 条，新增 30 条（入库前按关键词筛选）
+2026-11-17 23:46:57 INFO    == DeepSeek (web) https://api-docs.deepseek.com/updates
+2026-11-17 23:47:00 INFO      + [DeepSeek] DeepSeek-V4.1-Flash-1017 Update â
+2026-11-17 23:47:00 INFO      + [DeepSeek] DeepSeek-V4.1-Flash Release â
+2026-11-17 23:47:00 INFO      + [DeepSeek] DeepSeek-V4-Flash-Vision-Exp Release â
+2026-11-17 23:47:00 INFO      + [DeepSeek] DeepSeek-V4-Pro Update â
+2026-11-17 23:47:00 INFO      + [DeepSeek] DeepSeek-V4-Flash Update â
+2026-11-17 23:47:00 INFO      + [DeepSeek] deepseek-coder & deepseek-chat Upgraded to DeepSeek V2.5 Model â
+2026-11-17 23:47:00 INFO      + [DeepSeek] API Launches Context Caching on Disk Technology â
+2026-11-17 23:47:00 INFO      抓取 30 条，新增 30 条（入库前按关键词筛选）
+2026-11-17 23:47:00 INFO    == xAI (web) https://x.ai/news
+2026-11-17 23:47:17 ERROR   [xAI] 抓取失败: ConnectTimeout: HTTPSConnectionPool(host='x.ai', port=443): Max retries exceeded with url: /news (Caused by ConnectTimeoutError(<HTTPSConnection(host='x.ai', port=443) at 0x16f50cffd90>, 'Connection to x.ai timed out. (connect timeout=15)'))
+2026-11-17 23:47:17 INFO    完成：源成功 6 / 失败 5，新增条目 160，新增发布记录 85（releases.json: 0 -> 85）
+2026-11-17 23:47:55 INFO    == OpenAI (rss) https://openai.com/news/rss.xml
+2026-11-17 23:47:57 INFO      + [OpenAI] Introducing OpenAI for Chile
+2026-11-17 23:47:57 INFO      + [OpenAI] Broadening access to AI for scientists
+2026-11-17 23:47:57 INFO      + [OpenAI] How Revolut raises ambition without lowering the bar
+2026-11-17 23:47:57 INFO      + [OpenAI] LVMH’s Media Division announces strategic partnership with OpenAI
+2026-11-17 23:47:57 INFO      + [OpenAI] Our first phase of embedded assessments
+2026-11-17 23:47:57 INFO      + [OpenAI] More ways to move care forward with ChatGPT for Healthcare
+2026-11-17 23:47:57 INFO      + [OpenAI] The King’s Trust and OpenAI launch £1m partnership
+2026-11-17 23:47:57 INFO      + [OpenAI] At Holiday Extras, dots get to work before anyone asks
+2026-11-17 23:47:57 INFO      + [OpenAI] A step toward defining the Standard Model on a lattice
+2026-11-17 23:47:57 INFO      + [OpenAI] Introducing ChatGPT Wallet
+2026-11-17 23:47:57 INFO      + [OpenAI] How Amplitude ships product improvements in 1–2 days with OpenAI
+2026-11-17 23:47:57 INFO      + [OpenAI] Introducing Businesses in ChatGPT
+2026-11-17 23:47:57 INFO      + [OpenAI] Singapore Airlines elevates travel & work with OpenAI technology
+2026-11-17 23:47:57 INFO      + [OpenAI] Cogent and OpenAI build cyber defense factories for enterprises
+2026-11-17 23:47:57 INFO      抓取 30 条，新增 30 条（入库前按关键词筛选）
+2026-11-17 23:47:57 INFO    == Google DeepMind (rss) https://deepmind.google/blog/rss.xml
+2026-11-17 23:48:02 INFO      + [Google DeepMind] Introducing Gemini 4 Hydrogen
+2026-11-17 23:48:02 INFO      + [Google DeepMind] Introducing AlphaProof Code: a breakthrough in verifying complex software at depth
+2026-11-17 23:48:02 INFO      + [Google DeepMind] Opening the datasets behind our AI weather models
+2026-11-17 23:48:02 INFO      + [Google DeepMind] Gemini Robotics 2.5 accelerates real-world general dexterity
+2026-11-17 23:48:02 INFO      + [Google DeepMind] Gemini 4 Carbon: Our next frontier model
+2026-11-17 23:48:02 INFO      + [Google DeepMind] Genie 4: A new generation of world simulation
+2026-11-17 23:48:02 INFO      + [Google DeepMind] Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection
+2026-11-17 23:48:02 INFO      + [Google DeepMind] EmbeddingGemma 2: an open, lightweight multimodal embedding model
+2026-11-17 23:48:02 INFO      + [Google DeepMind] Introducing SynthID Bio
+2026-11-17 23:48:02 INFO      + [Google DeepMind] Introducing Gemini 3.8 Live with Live Avatar
+2026-11-17 23:48:02 INFO      + [Google DeepMind] Advancing Private AI Compute with secure, server-side memory
+2026-11-17 23:48:02 INFO      + [Google DeepMind] Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking
+2026-11-17 23:48:02 INFO      + [Google DeepMind] Introducing WeatherNext 3, our most advanced and accurate global weather AI model
+2026-11-17 23:48:02 INFO      + [Google DeepMind] Introducing Gemini 3.8 Flash and 3.8 Flash Cyber
+2026-11-17 23:48:02 INFO      + [Google DeepMind] Introducing agentic video understanding with Gemini
+2026-11-17 23:48:02 INFO      抓取 30 条，新增 30 条（入库前按关键词筛选）
+2026-11-17 23:48:02 INFO    == Google AI (rss) https://blog.google/technology/ai/rss/
+2026-11-17 23:48:07 INFO      + [Google AI] Gemini Decisions API: Fast, calibrated multimodal decisions
+2026-11-17 23:48:07 INFO      + [Google AI] Google Cloud launches Gemini for healthcare.
+2026-11-17 23:48:07 INFO      + [Google AI] Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips
+2026-11-17 23:48:07 INFO      + [Google AI] The latest AI news we announced in October 2026
+2026-11-17 23:48:07 INFO      + [Google AI] Introducing Playground: Create and play custom games
+2026-11-17 23:48:07 INFO      + [Google AI] The latest AI news we announced in September 2026
+2026-11-17 23:48:07 INFO      抓取 20 条，新增 20 条（入库前按关键词筛选）
+2026-11-17 23:48:07 INFO    == Alibaba Qwen (rss) https://qwenlm.github.io/blog/index.xml
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen3Guard: Real-time Safety for Your Token Stream
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen-Image: Crafting with Native Text Rendering
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] GSPO: Towards Scalable Reinforcement Learning for Language Models
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen-MT: Where Speed Meets Smart Translation
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen3-Coder: Agentic Coding in the World
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Time to Speak Some Dialects, Qwen-TTS!
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen VLo: From "Understanding" the World to "Depicting" It
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen3: Think Deeper, Act Faster
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] QVQ-Max: Think with Evidence
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen2.5 Omni: See, Hear, Talk, Write, Do It All!
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen2.5-VL-32B: Smarter and Lighter
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] QwQ-32B: Embracing the Power of Reinforcement Learning
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] ... QwQ-Max-Preview
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen2.5-Max: Exploring the Intelligence of Large-scale MoE Model
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen2.5-1M: Deploy Your Own Qwen with Context Length up to 1M Tokens
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen2.5 VL! Qwen2.5 VL! Qwen2.5 VL!
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Global-batch load balance almost free lunch to improve your MoE LLM training
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Towards Effective Process Supervision in Mathematical Reasoning
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] QVQ: To See the World with Wisdom
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] QwQ: Reflect Deeply on the Boundaries of the Unknown
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Extending the Context Length to 1M Tokens!
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen2.5-Coder Series: Powerful, Diverse, Practical.
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen2.5: A Party of Foundation Models!
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen2.5-LLM: Extending the boundary of LLMs
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen2.5-Coder: Code More, Learn More!
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen2.5-Math: The world's leading open-sourced mathematical LLMs
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen2-VL: To See the World More Clearly
+2026-11-17 23:48:13 INFO      + [Alibaba Qwen] Qwen2-Audio: Chat with Your Voice!
+2026-11-17 23:48:13 INFO      抓取 30 条，新增 30 条（入库前按关键词筛选）
+2026-11-17 23:48:13 INFO    == Meta AI (rss) https://ai.meta.com/blog/rss/
+2026-11-17 23:48:30 WARNING   请求失败（第 1/2 次），稍后重试: https://ai.meta.com/blog/rss/
+2026-11-17 23:48:47 ERROR   [Meta AI] 抓取失败: ConnectTimeout: HTTPSConnectionPool(host='ai.meta.com', port=443): Max retries exceeded with url: /blog/rss/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai.meta.com', port=443) at 0x1ea187ff890>, 'Connection to ai.meta.com timed out. (connect timeout=15)'))
+2026-11-17 23:48:47 INFO    == Mistral AI (rss) https://mistral.ai/news/feed
+2026-11-17 23:49:04 WARNING   请求失败（第 1/2 次），稍后重试: https://mistral.ai/news/feed
+2026-11-17 23:49:21 ERROR   [Mistral AI] 抓取失败: ConnectTimeout: HTTPSConnectionPool(host='mistral.ai', port=443): Max retries exceeded with url: /news/feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='mistral.ai', port=443) at 0x1ea187fe710>, 'Connection to mistral.ai timed out. (connect timeout=15)'))
+2026-11-17 23:49:21 INFO    == Hugging Face (Transformers) (github_releases) https://github.com/huggingface/transformers/releases.atom
+2026-11-17 23:49:38 WARNING   请求失败（第 1/2 次），稍后重试: https://github.com/huggingface/transformers/releases.atom
+2026-11-17 23:49:55 ERROR   [Hugging Face (Transformers)] 抓取失败: ConnectTimeout: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /huggingface/transformers/releases.atom (Caused by ConnectTimeoutError(<HTTPSConnection(host='github.com', port=443) at 0x1ea187ffed0>, 'Connection to github.com timed out. (connect timeout=15)'))
+2026-11-17 23:49:55 INFO    == Ollama (github_releases) https://github.com/ollama/ollama/releases.atom
+2026-11-17 23:49:58 INFO      + [Ollama] v0.40.17
+2026-11-17 23:49:58 INFO      + [Ollama] v0.40.16
+2026-11-17 23:49:58 INFO      + [Ollama] v0.40.16-rc0: Add ripple preview support to the MLX runner (#19592)
+2026-11-17 23:49:58 INFO      + [Ollama] v0.40.15
+2026-11-17 23:49:58 INFO      + [Ollama] v0.40.15-rc2
+2026-11-17 23:49:58 INFO      + [Ollama] v0.40.15-rc0
+2026-11-17 23:49:58 INFO      + [Ollama] v0.40.14
+2026-11-17 23:49:58 INFO      抓取 10 条，新增 10 条（入库前按关键词筛选）
+2026-11-17 23:49:58 INFO    == Anthropic (web) https://www.anthropic.com/news
+2026-11-17 23:50:02 INFO      + [Anthropic] Introducing Claude Fable 5.2 and Claude Mythos 5.2
+2026-11-17 23:50:02 INFO      + [Anthropic] Introducing Claude Haiku 5.5
+2026-11-17 23:50:02 INFO      + [Anthropic] Introducing Claude Opus 5.5
+2026-11-17 23:50:02 INFO      + [Anthropic] Anthropic launches roadshow for proposed initial public offering
+2026-11-17 23:50:02 INFO      + [Anthropic] An update on independent evaluators
+2026-11-17 23:50:02 INFO      + [Anthropic] Introducing the Anthropic Cyber Mission
+2026-11-17 23:50:02 INFO      + [Anthropic] 2026 Usage Policy update
+2026-11-17 23:50:02 INFO      + [Anthropic] Introducing Claude Sonnet 5.5
+2026-11-17 23:50:02 INFO      抓取 30 条，新增 30 条（入库前按关键词筛选）
+2026-11-17 23:50:02 INFO    == DeepSeek (web) https://api-docs.deepseek.com/updates
+2026-11-17 23:50:05 INFO      + [DeepSeek] update and adjust API pricing
+2026-11-17 23:50:05 INFO      + [DeepSeek] introducing DeepSeek-V3
+2026-11-17 23:50:05 INFO      + [DeepSeek] DeepSeek-V4.1-Flash-1017 Update
+2026-11-17 23:50:05 INFO      + [DeepSeek] DeepSeek-V4.1-Flash Release
+2026-11-17 23:50:05 INFO      + [DeepSeek] DeepSeek-V4-Flash-Vision-Exp Release
+2026-11-17 23:50:05 INFO      + [DeepSeek] DeepSeek-V4-Pro Update
+2026-11-17 23:50:05 INFO      + [DeepSeek] DeepSeek-V4-Flash Update
+2026-11-17 23:50:05 INFO      + [DeepSeek] deepseek-coder & deepseek-chat Upgraded to DeepSeek V2.5 Model
+2026-11-17 23:50:05 INFO      + [DeepSeek] API Launches Context Caching on Disk Technology
+2026-11-17 23:50:05 INFO      抓取 30 条，新增 30 条（入库前按关键词筛选）
+2026-11-17 23:50:05 INFO    == xAI (web) https://x.ai/news
+2026-11-17 23:50:22 WARNING   请求失败（第 1/2 次），稍后重试: https://x.ai/news
+2026-11-17 23:50:39 ERROR   [xAI] 抓取失败: ConnectTimeout: HTTPSConnectionPool(host='x.ai', port=443): Max retries exceeded with url: /news (Caused by ConnectTimeoutError(<HTTPSConnection(host='x.ai', port=443) at 0x1ea187fe350>, 'Connection to x.ai timed out. (connect timeout=15)'))
+2026-11-17 23:50:39 INFO    完成：源成功 7 / 失败 4，新增条目 180，新增发布记录 89（releases.json: 0 -> 89）
+2026-11-17 23:50:52 INFO    == OpenAI (rss) https://openai.com/news/rss.xml
+2026-11-17 23:50:53 INFO      + [OpenAI] Introducing ChatGPT Wallet
+2026-11-17 23:50:53 INFO      抓取 30 条，新增 1 条（入库前按关键词筛选）
+2026-11-17 23:50:53 INFO    == Google DeepMind (rss) https://deepmind.google/blog/rss.xml
+2026-11-17 23:50:57 INFO      抓取 30 条，新增 0 条（入库前按关键词筛选）
+2026-11-17 23:50:57 INFO    == Google AI (rss) https://blog.google/technology/ai/rss/
+2026-11-17 23:51:14 WARNING   请求失败（第 1/2 次），稍后重试: https://blog.google/technology/ai/rss/
+2026-11-17 23:51:27 ERROR   [Google AI] 抓取失败: SSLError: HTTPSConnectionPool(host='blog.google', port=443): Max retries exceeded with url: /technology/ai/rss/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-11-17 23:51:27 INFO    == Alibaba Qwen (rss) https://qwenlm.github.io/blog/index.xml
+2026-11-17 23:51:34 INFO      抓取 30 条，新增 0 条（入库前按关键词筛选）
+2026-11-17 23:51:34 INFO    == Meta AI (rss) https://ai.meta.com/blog/rss/
+2026-11-17 23:51:51 WARNING   请求失败（第 1/2 次），稍后重试: https://ai.meta.com/blog/rss/
+2026-11-17 23:52:08 ERROR   [Meta AI] 抓取失败: ConnectTimeout: HTTPSConnectionPool(host='ai.meta.com', port=443): Max retries exceeded with url: /blog/rss/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai.meta.com', port=443) at 0x1be9feffed0>, 'Connection to ai.meta.com timed out. (connect timeout=15)'))
+2026-11-17 23:52:08 INFO    == Mistral AI (rss) https://mistral.ai/news/feed
+2026-11-17 23:52:25 WARNING   请求失败（第 1/2 次），稍后重试: https://mistral.ai/news/feed
+2026-11-17 23:52:42 ERROR   [Mistral AI] 抓取失败: ConnectTimeout: HTTPSConnectionPool(host='mistral.ai', port=443): Max retries exceeded with url: /news/feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='mistral.ai', port=443) at 0x1be9feff390>, 'Connection to mistral.ai timed out. (connect timeout=15)'))
+2026-11-17 23:52:42 INFO    == Hugging Face (Transformers) (github_releases) https://github.com/huggingface/transformers/releases.atom
+2026-11-17 23:53:57 INFO      + [Hugging Face (Transformers)] Release v5.23.0
+2026-11-17 23:53:57 INFO      + [Hugging Face (Transformers)] Patch release v5.22.2
+2026-11-17 23:53:57 INFO      + [Hugging Face (Transformers)] Patch release v5.22.1
+2026-11-17 23:53:57 INFO      + [Hugging Face (Transformers)] v5.22.0: Mistral Large 4 (Le Chonk)
+2026-11-17 23:53:57 INFO      + [Hugging Face (Transformers)] Patch release v5.21.1
+2026-11-17 23:53:57 INFO      + [Hugging Face (Transformers)] Release: v5.21.0
+2026-11-17 23:53:57 INFO      + [Hugging Face (Transformers)] Patch release v5.20.2
+2026-11-17 23:53:57 INFO      + [Hugging Face (Transformers)] Release v5.20.1
+2026-11-17 23:53:57 INFO      + [Hugging Face (Transformers)] Release v5.20.0
+2026-11-17 23:53:57 INFO      + [Hugging Face (Transformers)] Release v5.19.0
+2026-11-17 23:53:57 INFO      抓取 10 条，新增 10 条（入库前按关键词筛选）
+2026-11-17 23:53:57 INFO    == Ollama (github_releases) https://github.com/ollama/ollama/releases.atom
+2026-11-17 23:54:00 INFO      抓取 10 条，新增 0 条（入库前按关键词筛选）
+2026-11-17 23:54:00 INFO    == Anthropic (web) https://www.anthropic.com/news
+2026-11-17 23:54:04 INFO      抓取 30 条，新增 0 条（入库前按关键词筛选）
+2026-11-17 23:54:04 INFO    == DeepSeek (web) https://api-docs.deepseek.com/updates
+2026-11-17 23:54:07 INFO      抓取 30 条，新增 0 条（入库前按关键词筛选）
+2026-11-17 23:54:07 INFO    == xAI (web) https://x.ai/news
+2026-11-17 23:54:24 WARNING   请求失败（第 1/2 次），稍后重试: https://x.ai/news
+2026-11-17 23:54:41 ERROR   [xAI] 抓取失败: ConnectTimeout: HTTPSConnectionPool(host='x.ai', port=443): Max retries exceeded with url: /news (Caused by ConnectTimeoutError(<HTTPSConnection(host='x.ai', port=443) at 0x1bea042c190>, 'Connection to x.ai timed out. (connect timeout=15)'))
+2026-11-17 23:54:41 INFO    完成：源成功 7 / 失败 4，新增条目 11，新增发布记录 11（releases.json: 89 -> 100）
+2026-11-18 01:24:31 INFO    首次运行：state.json 无历史条目，本次只写 state.json，不写 releases.json
+2026-11-18 01:24:31 INFO    == OpenAI (rss) https://openai.com/news/rss.xml
+2026-11-18 01:24:33 INFO      抓取 30 条，写入基线（不产生发布记录）
+2026-11-18 01:24:33 INFO    == Google DeepMind (rss) https://deepmind.google/blog/rss.xml
+2026-11-18 01:24:46 WARNING   请求失败（第 1/2 次），稍后重试: https://deepmind.google/blog/rss.xml
+2026-11-18 01:24:58 ERROR   [Google DeepMind] 抓取失败: SSLError: HTTPSConnectionPool(host='deepmind.google', port=443): Max retries exceeded with url: /blog/rss.xml (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-11-18 01:24:58 INFO    == Google AI (rss) https://blog.google/technology/ai/rss/
+2026-11-18 01:25:11 WARNING   请求失败（第 1/2 次），稍后重试: https://blog.google/technology/ai/rss/
+2026-11-18 01:25:23 ERROR   [Google AI] 抓取失败: SSLError: HTTPSConnectionPool(host='blog.google', port=443): Max retries exceeded with url: /technology/ai/rss/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-11-18 01:25:23 INFO    == Alibaba Qwen (rss) https://qwenlm.github.io/blog/index.xml
+2026-11-18 01:25:26 INFO      抓取 30 条，写入基线（不产生发布记录）
+2026-11-18 01:25:26 INFO    == Meta AI (rss) https://ai.meta.com/blog/rss/
+2026-11-18 01:25:43 WARNING   请求失败（第 1/2 次），稍后重试: https://ai.meta.com/blog/rss/
+2026-11-18 01:26:00 ERROR   [Meta AI] 抓取失败: ConnectTimeout: HTTPSConnectionPool(host='ai.meta.com', port=443): Max retries exceeded with url: /blog/rss/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai.meta.com', port=443) at 0x1f352ef4190>, 'Connection to ai.meta.com timed out. (connect timeout=15)'))
+2026-11-18 01:26:00 INFO    == Mistral AI (rss) https://mistral.ai/news/feed
+2026-11-18 01:26:17 WARNING   请求失败（第 1/2 次），稍后重试: https://mistral.ai/news/feed
+2026-11-18 01:26:34 ERROR   [Mistral AI] 抓取失败: ConnectTimeout: HTTPSConnectionPool(host='mistral.ai', port=443): Max retries exceeded with url: /news/feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='mistral.ai', port=443) at 0x1f352ef4b90>, 'Connection to mistral.ai timed out. (connect timeout=15)'))
+2026-11-18 01:26:34 INFO    == Hugging Face (Transformers) (github_releases) https://github.com/huggingface/transformers/releases.atom
+2026-11-18 01:27:08 INFO      抓取 10 条，写入基线（不产生发布记录）
+2026-11-18 01:27:08 INFO    == Ollama (github_releases) https://github.com/ollama/ollama/releases.atom
+2026-11-18 01:27:15 INFO      抓取 10 条，写入基线（不产生发布记录）
+2026-11-18 01:27:15 INFO    == Anthropic (web) https://www.anthropic.com/news
+2026-11-18 01:27:19 INFO      抓取 30 条，写入基线（不产生发布记录）
+2026-11-18 01:27:19 INFO    == DeepSeek (web) https://api-docs.deepseek.com/updates
+2026-11-18 01:27:22 INFO      抓取 30 条，写入基线（不产生发布记录）
+2026-11-18 01:27:22 INFO    == xAI (web) https://x.ai/news
+2026-11-18 01:27:39 WARNING   请求失败（第 1/2 次），稍后重试: https://x.ai/news
+2026-11-18 01:27:56 ERROR   [xAI] 抓取失败: ConnectTimeout: HTTPSConnectionPool(host='x.ai', port=443): Max retries exceeded with url: /news (Caused by ConnectTimeoutError(<HTTPSConnection(host='x.ai', port=443) at 0x1f352e03d90>, 'Connection to x.ai timed out. (connect timeout=15)'))
+2026-11-18 01:27:56 INFO    ---- 本次运行汇总 ----
+2026-11-18 01:27:56 INFO    成功源 6 个：
+2026-11-18 01:27:56 INFO      [OK]   OpenAI  https://openai.com/news/rss.xml  抓取 30 条，新增发布 0 条
+2026-11-18 01:27:56 INFO      [OK]   Alibaba Qwen  https://qwenlm.github.io/blog/index.xml  抓取 30 条，新增发布 0 条
+2026-11-18 01:27:56 INFO      [OK]   Hugging Face (Transformers)  https://github.com/huggingface/transformers/releases.atom  抓取 10 条，新增发布 0 条
+2026-11-18 01:27:56 INFO      [OK]   Ollama  https://github.com/ollama/ollama/releases.atom  抓取 10 条，新增发布 0 条
+2026-11-18 01:27:56 INFO      [OK]   Anthropic  https://www.anthropic.com/news  抓取 30 条，新增发布 0 条
+2026-11-18 01:27:56 INFO      [OK]   DeepSeek  https://api-docs.deepseek.com/updates  抓取 30 条，新增发布 0 条
+2026-11-18 01:27:56 INFO    失败源 5 个：
+2026-11-18 01:27:56 INFO      [FAIL] Google DeepMind  https://deepmind.google/blog/rss.xml  原因: SSLError: HTTPSConnectionPool(host='deepmind.google', port=443): Max retries exceeded with url: /blog/rss.xml (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-11-18 01:27:56 INFO      [FAIL] Google AI  https://blog.google/technology/ai/rss/  原因: SSLError: HTTPSConnectionPool(host='blog.google', port=443): Max retries exceeded with url: /technology/ai/rss/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-11-18 01:27:56 INFO      [FAIL] Meta AI  https://ai.meta.com/blog/rss/  原因: ConnectTimeout: HTTPSConnectionPool(host='ai.meta.com', port=443): Max retries exceeded with url: /blog/rss/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai.meta.com', port=443) at 0x1f352ef4190>, 'Connection to ai.meta.com timed out. (connect timeout=15)'))
+2026-11-18 01:27:56 INFO      [FAIL] Mistral AI  https://mistral.ai/news/feed  原因: ConnectTimeout: HTTPSConnectionPool(host='mistral.ai', port=443): Max retries exceeded with url: /news/feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='mistral.ai', port=443) at 0x1f352ef4b90>, 'Connection to mistral.ai timed out. (connect timeout=15)'))
+2026-11-18 01:27:56 INFO      [FAIL] xAI  https://x.ai/news  原因: ConnectTimeout: HTTPSConnectionPool(host='x.ai', port=443): Max retries exceeded with url: /news (Caused by ConnectTimeoutError(<HTTPSConnection(host='x.ai', port=443) at 0x1f352e03d90>, 'Connection to x.ai timed out. (connect timeout=15)'))
+2026-11-18 01:27:56 INFO    完成：源成功 6 / 失败 5，新增条目 140，新增发布记录 0（releases.json: 0 -> 0），本次为首次运行，仅建立基线
+2026-11-18 01:34:21 INFO    == OpenAI (rss) https://openai.com/news/rss.xml
+2026-11-18 01:34:23 INFO      抓取 30 条，新增 0 条，写入发布记录 0 条
+2026-11-18 01:34:23 INFO    == Google DeepMind (rss) https://deepmind.google/blog/rss.xml
+2026-11-18 01:34:40 WARNING   请求失败（第 1/2 次），稍后重试: https://deepmind.google/blog/rss.xml
+2026-11-18 01:35:08 ERROR   [Google DeepMind] 抓取失败: SSLError: HTTPSConnectionPool(host='deepmind.google', port=443): Max retries exceeded with url: /blog/rss.xml (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-11-18 01:35:08 INFO    == Google AI (rss) https://blog.google/technology/ai/rss/
+2026-11-18 01:35:20 WARNING   请求失败（第 1/2 次），稍后重试: https://blog.google/technology/ai/rss/
+2026-11-18 01:35:38 ERROR   [Google AI] 抓取失败: ReadTimeout: HTTPSConnectionPool(host='blog.google', port=443): Read timed out. (read timeout=15)
+2026-11-18 01:35:38 INFO    == Alibaba Qwen (rss) https://qwenlm.github.io/blog/index.xml
+2026-11-18 01:35:41 INFO      抓取 30 条，新增 0 条，写入发布记录 0 条
+2026-11-18 01:35:41 INFO    == Meta AI (rss) https://ai.meta.com/blog/rss/
+2026-11-18 01:35:58 WARNING   请求失败（第 1/2 次），稍后重试: https://ai.meta.com/blog/rss/
+2026-11-18 01:36:15 ERROR   [Meta AI] 抓取失败: ConnectTimeout: HTTPSConnectionPool(host='ai.meta.com', port=443): Max retries exceeded with url: /blog/rss/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai.meta.com', port=443) at 0x2231b44c190>, 'Connection to ai.meta.com timed out. (connect timeout=15)'))
+2026-11-18 01:36:15 INFO    == Mistral AI (rss) https://mistral.ai/news/feed
+2026-11-18 01:36:32 WARNING   请求失败（第 1/2 次），稍后重试: https://mistral.ai/news/feed
+2026-11-18 01:36:49 ERROR   [Mistral AI] 抓取失败: ConnectTimeout: HTTPSConnectionPool(host='mistral.ai', port=443): Max retries exceeded with url: /news/feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='mistral.ai', port=443) at 0x2231b44cb90>, 'Connection to mistral.ai timed out. (connect timeout=15)'))
+2026-11-18 01:36:49 INFO    == Hugging Face (Transformers) (github_releases) https://github.com/huggingface/transformers/releases.atom
+2026-11-18 01:37:10 INFO      抓取 10 条，新增 0 条，写入发布记录 0 条
+2026-11-18 01:37:10 INFO    == Ollama (github_releases) https://github.com/ollama/ollama/releases.atom
+2026-11-18 01:37:14 INFO      抓取 10 条，新增 0 条，写入发布记录 0 条
+2026-11-18 01:37:14 INFO    == Anthropic (web) https://www.anthropic.com/news
+2026-11-18 01:37:17 INFO      抓取 30 条，新增 0 条，写入发布记录 0 条
+2026-11-18 01:37:17 INFO    == DeepSeek (web) https://api-docs.deepseek.com/updates
+2026-11-18 01:37:20 INFO      抓取 30 条，新增 0 条，写入发布记录 0 条
+2026-11-18 01:37:20 INFO    == xAI (web) https://x.ai/news
+2026-11-18 01:37:37 WARNING   请求失败（第 1/2 次），稍后重试: https://x.ai/news
+2026-11-18 01:37:54 ERROR   [xAI] 抓取失败: ConnectTimeout: HTTPSConnectionPool(host='x.ai', port=443): Max retries exceeded with url: /news (Caused by ConnectTimeoutError(<HTTPSConnection(host='x.ai', port=443) at 0x2231b103d90>, 'Connection to x.ai timed out. (connect timeout=15)'))
+2026-11-18 01:37:54 INFO    ---- 本次运行汇总 ----
+2026-11-18 01:37:54 INFO    成功源 6 个：
+2026-11-18 01:37:54 INFO      [OK]   OpenAI  https://openai.com/news/rss.xml  抓取 30 条，新增发布 0 条
+2026-11-18 01:37:54 INFO      [OK]   Alibaba Qwen  https://qwenlm.github.io/blog/index.xml  抓取 30 条，新增发布 0 条
+2026-11-18 01:37:54 INFO      [OK]   Hugging Face (Transformers)  https://github.com/huggingface/transformers/releases.atom  抓取 10 条，新增发布 0 条
+2026-11-18 01:37:54 INFO      [OK]   Ollama  https://github.com/ollama/ollama/releases.atom  抓取 10 条，新增发布 0 条
+2026-11-18 01:37:54 INFO      [OK]   Anthropic  https://www.anthropic.com/news  抓取 30 条，新增发布 0 条
+2026-11-18 01:37:54 INFO      [OK]   DeepSeek  https://api-docs.deepseek.com/updates  抓取 30 条，新增发布 0 条
+2026-11-18 01:37:54 INFO    失败源 5 个：
+2026-11-18 01:37:54 INFO      [FAIL] Google DeepMind  https://deepmind.google/blog/rss.xml  原因: SSLError: HTTPSConnectionPool(host='deepmind.google', port=443): Max retries exceeded with url: /blog/rss.xml (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))
+2026-11-18 01:37:54 INFO      [FAIL] Google AI  https://blog.google/technology/ai/rss/  原因: ReadTimeout: HTTPSConnectionPool(host='blog.google', port=443): Read timed out. (read timeout=15)
+2026-11-18 01:37:54 INFO      [FAIL] Meta AI  https://ai.meta.com/blog/rss/  原因: ConnectTimeout: HTTPSConnectionPool(host='ai.meta.com', port=443): Max retries exceeded with url: /blog/rss/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ai.meta.com', port=443) at 0x2231b44c190>, 'Connection to ai.meta.com timed out. (connect timeout=15)'))
+2026-11-18 01:37:54 INFO      [FAIL] Mistral AI  https://mistral.ai/news/feed  原因: ConnectTimeout: HTTPSConnectionPool(host='mistral.ai', port=443): Max retries exceeded with url: /news/feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='mistral.ai', port=443) at 0x2231b44cb90>, 'Connection to mistral.ai timed out. (connect timeout=15)'))
+2026-11-18 01:37:54 INFO      [FAIL] xAI  https://x.ai/news  原因: ConnectTimeout: HTTPSConnectionPool(host='x.ai', port=443): Max retries exceeded with url: /news (Caused by ConnectTimeoutError(<HTTPSConnection(host='x.ai', port=443) at 0x2231b103d90>, 'Connection to x.ai timed out. (connect timeout=15)'))
+2026-11-18 01:37:54 INFO    完成：源成功 6 / 失败 5，新增条目 0，新增发布记录 0（releases.json: 78 -> 78）

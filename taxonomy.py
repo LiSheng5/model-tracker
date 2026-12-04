@@ -73,9 +73,7 @@ TYPES = [
     ("other", "其他专用", "定理证明、蛋白质设计、科学计算等无法归入上述品类。"),
 ]
 
-TYPE_KEYS = [k for k, _, _ in TYPES]
 TYPE_LABEL = {k: label for k, label, _ in TYPES}
-TYPE_DESC = {k: desc for k, _, desc in TYPES}
 
 
 # --------------------------------------------------------------------------

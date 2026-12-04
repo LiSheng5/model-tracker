@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { CATEGORIES, getAllReleases, getReviewStats } from "../../lib/data";
+import { localReviewEnabled } from "../../lib/guard";
 import ReviewActions from "../../components/ReviewActions";
 
 export const dynamic = "force-dynamic";
@@ -17,7 +18,7 @@ function decidedAt(r) {
  * 只是这个页面不再对外公开：博客 / RSS 抓取的数据质量还在验证。
  */
 export default function LocalReviewPage() {
-  if (process.env.NODE_ENV !== "development") notFound();
+  if (!localReviewEnabled()) notFound();
 
   const all = getAllReleases();
   const stats = getReviewStats();

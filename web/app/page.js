@@ -11,6 +11,7 @@ import {
   isNew,
   modelTypes,
   opennessOf,
+  paginate,
   tagLabel,
   typeShort,
 } from "../lib/data";
@@ -72,6 +73,60 @@ function hiddenInputs(current) {
     .map(([name, value]) => <input key={name} type="hidden" name={name} value={value} />);
 }
 
+/** 页码条：页数少时全列，多时只留当前页附近的窗口。 */
+function pageWindow(page, pages) {
+  if (pages <= 7) return Array.from({ length: pages }, (_, i) => i + 1);
+  const wanted = [1, pages, page - 1, page, page + 1].filter((n) => n >= 1 && n <= pages);
+  const sorted = [...new Set(wanted)].sort((a, b) => a - b);
+  const out = [];
+  let prev = 0;
+  for (const n of sorted) {
+    if (prev && n - prev > 1) out.push("gap");
+    out.push(n);
+    prev = n;
+  }
+  return out;
+}
+
+function Pager({ current, page, pages, from, to, total }) {
+  if (pages <= 1) return null;
+  return (
+    <nav className="pager">
+      <span className="pager-info">
+        第 {from}–{to} 个 / 共 {total} 个
+      </span>
+      <div className="pager-links">
+        {page > 1 && (
+          <Link href={buildHref(current, { page: page - 1 })} className="pager-link">
+            上一页
+          </Link>
+        )}
+        {pageWindow(page, pages).map((n, i) =>
+          n === "gap" ? (
+            <span className="pager-gap" key={`gap-${i}`}>
+              …
+            </span>
+          ) : (
+            <Link
+              key={n}
+              href={buildHref(current, { page: n })}
+              className={`pager-link ${n === page ? "active" : ""}`}
+            >
+              {n}
+            </Link>
+          )
+        )}
+        {page < pages && (
+          <Link href={buildHref(current, { page: page + 1 })} className="pager-link">
+            下一页
+          </Link>
+        )}
+      </div>
+    </nav>
+  );
+}
+
+
 export default async function HomePage({ searchParams }) {
   const sp = await searchParams;
   const current = parseQuery(sp);
@@ -79,7 +134,10 @@ export default async function HomePage({ searchParams }) {
   const vendors = getVendors();
   const typeStats = getTypeStats();
   const stats = getStats();
-  const items = getModelsFiltered(current);
+  const { items, page, pages, total, from, to } = paginate(
+    getModelsFiltered(current),
+    current.page
+  );
   const activeType = typeStats.find((t) => t.key === current.type);
   const counts = Object.fromEntries(vendors.map((v) => [v.key, v.models]));
   const selectedNames = vendors
@@ -91,7 +149,7 @@ export default async function HomePage({ searchParams }) {
       <div className="page-head">
         <h1 className="page-title">模型目录</h1>
         <p className="page-sub">
-          {items.length} 个模型 · {stats.vendors} 家厂商 · 结构化元数据来自 OpenRouter
+          {total} 个模型 · {stats.vendors} 家厂商 · 结构化元数据来自 OpenRouter
           API，含上下文长度、定价、权重开放状态与模态。
         </p>
       </div>
@@ -244,8 +302,9 @@ export default async function HomePage({ searchParams }) {
           </p>
         </div>
       ) : (
-        <div className="table-wrap">
-          <table className="models">
+        <>
+          <div className="table-wrap">
+            <table className="models">
             <thead>
               <tr>
                 <th>发布</th>
@@ -322,7 +381,9 @@ export default async function HomePage({ searchParams }) {
               ))}
             </tbody>
           </table>
-        </div>
+          </div>
+          <Pager current={current} page={page} pages={pages} from={from} to={to} total={total} />
+        </>
       )}
 
       <div className="notice">

@@ -20,7 +20,7 @@ export function loadVendorTags() {
   }
 }
 
-export function saveVendorTags(tags) {
+function saveVendorTags(tags) {
   if (typeof window === "undefined") return;
   window.localStorage.setItem(STORE_KEY, JSON.stringify(tags));
   window.dispatchEvent(new Event(TAGS_EVENT));

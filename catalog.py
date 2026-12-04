@@ -7,7 +7,7 @@
 releases.json 存的是「文章」：标题 + 链接 + 摘要。它能告诉你「谁发了东西」，
 但回答不了「这个模型上下文多大、开不开源、多少钱、什么模态」。
 
-OpenRouter 的 /api/v1/models 是公开 API，468 个模型，每个都带：
+OpenRouter 的 /api/v1/models 是公开 API，数百个模型条目，每个都带：
     created            上架时间戳（可当发布时间用）
     context_length     上下文长度
     is_open_weight     是否开源权重
@@ -313,7 +313,7 @@ def main():
         print(f"\n=== {args.since} 之后新增（已清洗）===")
         for m in primary:
             if (m.get("released") or "") >= args.since:
-                open_tag = "开源" if m.get("is_open_weight") else "闭源"
+                open_tag = "开源" if m.get("is_open_weight") else "未开源"
                 ctx = m.get("context_length")
                 ctx_tag = f"{ctx // 1000}K" if isinstance(ctx, int) and ctx else "?"
                 print(
@@ -329,7 +329,7 @@ def main():
         print(f"  {vendor[:24]:25} {count}")
 
     open_count = sum(1 for m in primary if m.get("is_open_weight"))
-    print(f"\n开源权重 {open_count} / 闭源 {len(primary) - open_count}")
+    print(f"\n开源权重 {open_count} / 未开源 {len(primary) - open_count}")
 
     if args.dry_run:
         print("\n（dry-run，未写入 models.json）")

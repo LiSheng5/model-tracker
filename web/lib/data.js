@@ -1,15 +1,102 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const DATA_DIR = path.join(process.cwd(), "..", "data");
+// 打包内联一份模型目录快照。
+// Cloudflare Workers（workerd）里没有可用的文件系统，运行时读不到 data/ 下的文件，
+// 所以生产环境读不到磁盘时退回到这份快照 —— 数据每 4 小时由 Actions 提交，
+// 提交后 Cloudflare 会重新构建，快照随之更新。
+// 这个文件由 scripts/sync-data.mjs 从仓库根的 data/ 复制而来（predev / prebuild 都会跑）。
+import modelsSnapshot from "../data/models.json";
+
+/**
+ * 数据目录解析。
+ *
+ * 本地开发读仓库根的 `../data`（唯一数据源，本地审核页直接写它）。
+ * 生产构建前 `scripts/sync-data.mjs` 会把 `../data` 复制到 `web/data`，
+ * 因为 Cloudflare / Vercel 的运行时没有仓库根目录的文件系统。
+ * 也可以用 MODEL_TRACKER_DATA_DIR 显式指定。
+ */
+function resolveDataDir() {
+  const candidates = [
+    process.env.MODEL_TRACKER_DATA_DIR,
+    path.join(process.cwd(), "..", "data"),
+    path.join(process.cwd(), "data"),
+  ].filter(Boolean);
+
+  for (const dir of candidates) {
+    try {
+      if (fs.statSync(dir).isDirectory()) return dir;
+    } catch {
+      // 试下一个
+    }
+  }
+  return candidates[0];
+}
+
+const DATA_DIR = resolveDataDir();
+
+/** 某个数据文件的绝对路径（本地审核接口写文件时用）。 */
+export function dataPath(name) {
+  return path.join(DATA_DIR, name);
+}
+
+/**
+ * JSON 读取缓存，按 mtime + size 失效。
+ *
+ * 一次首页请求要读 4 次 models.json（筛选 / 厂商 / 类型 / 统计各一次），
+ * 465 KB 每次解析约 5.6 ms —— 不缓存就是白烧 20 ms 和 4 份内存。
+ * 用文件指纹而不是定时失效：本地审核页写完 releases.json 立刻能读到新值。
+ */
+const jsonCache = new Map();
 
 function readJson(name, fallback) {
+  const file = dataPath(name);
   try {
-    return JSON.parse(fs.readFileSync(path.join(DATA_DIR, name), "utf-8"));
+    const stat = fs.statSync(file);
+    const hit = jsonCache.get(name);
+    if (hit && hit.mtimeMs === stat.mtimeMs && hit.size === stat.size) return hit.value;
+
+    const value = JSON.parse(fs.readFileSync(file, "utf-8"));
+    jsonCache.set(name, { mtimeMs: stat.mtimeMs, size: stat.size, value });
+    return value;
   } catch {
     return fallback;
   }
 }
+
+/** 数据文件指纹，供 API 路由拼 ETag 用。 */
+export function dataStat(name) {
+  try {
+    const stat = fs.statSync(dataPath(name));
+    return { mtimeMs: stat.mtimeMs, size: stat.size };
+  } catch {
+    return null;
+  }
+}
+
+export function dataFingerprint(name) {
+  const stat = dataStat(name);
+  if (stat) return `${Math.round(stat.mtimeMs)}-${stat.size}`;
+  // 读不到磁盘（Cloudflare）时用快照内容的哈希，否则 ETag 永远不变、CDN 会一直回 304
+  if (name === "models.json") return snapshotFingerprint();
+  return "missing";
+}
+
+/** 快照指纹：FNV-1a，够用来区分两次构建的数据。 */
+function snapshotFingerprint() {
+  if (cachedSnapshotFp) return cachedSnapshotFp;
+  const text = JSON.stringify(modelsSnapshot);
+  let hash = 0x811c9dc5;
+  for (let i = 0; i < text.length; i += 1) {
+    hash ^= text.charCodeAt(i);
+    hash = Math.imul(hash, 0x01000193) >>> 0;
+  }
+  cachedSnapshotFp = `snapshot-${hash.toString(16)}-${text.length}`;
+  return cachedSnapshotFp;
+}
+
+let cachedSnapshotFp = null;
+
 
 // ---------------------------------------------------------------- 分类
 
@@ -55,10 +142,6 @@ export const MODEL_TAGS = {
   realtime: "实时交互",
 };
 
-export function typeLabel(key) {
-  return MODEL_TYPE_MAP[key]?.label || key || "未分类";
-}
-
 export function typeShort(key) {
   return MODEL_TYPE_MAP[key]?.short || key || "—";
 }
@@ -100,14 +183,11 @@ export function opennessOf(record) {
 
 // ---------------------------------------------------------------- 读数据
 
-export function getCompanies() {
-  return readJson("companies.json", []);
-}
-
-/** 结构化模型目录（OpenRouter）—— 站点唯一对外的数据。 */
+/** 结构化模型目录（OpenRouter）—— 站点唯一对外的数据。返回缓存数组，调用方不要原地改。 */
 export function getModels() {
-  const data = readJson("models.json", { models: [] });
-  return Array.isArray(data.models) ? data.models : [];
+  // 磁盘读不到（Cloudflare）就退回打包内联的快照
+  const data = readJson("models.json", null) ?? modelsSnapshot;
+  return Array.isArray(data?.models) ? data.models : [];
 }
 
 /** 全部抓取记录（含 pending / rejected），仅供本地审核页使用。 */
@@ -124,7 +204,7 @@ export function getAllReleases() {
  * 注意：发布事件（releases）不该退化到 detected_at —— 那是「我们何时抓到」，
  * 不是「厂商何时发布」。否则缺日期的条目会被误判为最新、误标 NEW。
  */
-export function effectiveTime(record) {
+function effectiveTime(record) {
   for (const value of [record.published_at, record.date, record.released]) {
     const ms = Date.parse(value || "");
     if (!Number.isNaN(ms)) return ms;
@@ -249,7 +329,32 @@ export function getModelsFiltered({
   return list;
 }
 
+// ---------------------------------------------------------------- 分页
+
+/** 目录页每页条数。337 个模型全量渲染出来是 774 KB HTML，分页后约 110 KB。 */
+export const PAGE_SIZE = 50;
+
+/**
+ * 切片 + 页码信息。
+ * @returns {{items: any[], page: number, pages: number, total: number, from: number, to: number}}
+ */
+export function paginate(list, page = 1, pageSize = PAGE_SIZE) {
+  const total = list.length;
+  const pages = Math.max(1, Math.ceil(total / pageSize));
+  const current = Math.min(Math.max(1, Number(page) || 1), pages);
+  const from = (current - 1) * pageSize;
+  return {
+    items: list.slice(from, from + pageSize),
+    page: current,
+    pages,
+    total,
+    from: total === 0 ? 0 : from + 1,
+    to: Math.min(from + pageSize, total),
+  };
+}
+
 // ---------------------------------------------------------------- 厂商聚合
+
 
 /** 厂商列表 + 各自的模型数，供筛选器使用（只统计目录，不含抓取数据）。 */
 export function getVendors() {

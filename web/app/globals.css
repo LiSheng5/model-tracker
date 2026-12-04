@@ -393,7 +393,6 @@ table.models tbody tr:last-child td {
   background: var(--ok-dim);
 }
 
-.tag.closed,
 .tag.notyet {
   color: var(--fg-2);
 }
@@ -550,15 +549,6 @@ table.models tbody tr:last-child td {
   color: var(--accent);
 }
 
-/* 目录里没有、只有发布事件的品类：弱化但仍可点 */
-.type-chip.empty-type {
-  border-style: dashed;
-}
-
-.type-chip.empty-type .type-count {
-  font-size: 10px;
-}
-
 .type-desc {
   margin: 0 0 14px;
   padding: 9px 12px;
@@ -578,61 +568,6 @@ table.models tbody tr:last-child td {
   margin-top: 3px;
   font-family: var(--mono);
   font-size: 12px;
-  color: var(--fg-3);
-}
-
-/* 首页类型分布卡片 */
-.type-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-  gap: 10px;
-  margin: 0 0 28px;
-}
-
-.type-card {
-  display: block;
-  padding: 12px 14px;
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  background: var(--bg-2);
-  text-decoration: none;
-  transition: border-color 0.12s, transform 0.12s;
-}
-
-.type-card:hover {
-  border-color: var(--border-strong);
-  transform: translateY(-1px);
-}
-
-.type-card-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 10px;
-}
-
-.type-card-nums {
-  display: flex;
-  gap: 14px;
-  font-family: var(--mono);
-  font-size: 12px;
-  color: var(--fg-3);
-  margin-bottom: 8px;
-}
-
-.type-card-nums b {
-  color: var(--fg);
-  font-size: 15px;
-  font-weight: 600;
-  margin-right: 3px;
-  font-variant-numeric: tabular-nums;
-}
-
-.type-card-desc {
-  margin: 0;
-  font-size: 12px;
-  line-height: 1.55;
   color: var(--fg-3);
 }
 
@@ -668,17 +603,6 @@ table.models tbody tr:last-child td {
   color: var(--fg-2);
 }
 
-/* 时间线里指向模型目录的关联链接 */
-.linked-model {
-  font-size: 12px;
-  color: var(--accent);
-  text-decoration: none;
-}
-
-.linked-model:hover {
-  text-decoration: underline;
-}
-
 .tag-row {
   display: flex;
   flex-wrap: wrap;
@@ -686,52 +610,10 @@ table.models tbody tr:last-child td {
   align-items: center;
 }
 
-/* ---------------------------------------------------------------- 时间线 */
+/* ---------------------------------------------------------------- 审核条目 */
 
 .timeline {
   margin: 8px 0 48px;
-}
-
-.tl-day {
-  display: grid;
-  grid-template-columns: 96px 1fr;
-  gap: 16px;
-  padding: 14px 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.tl-date {
-  font-family: var(--mono);
-  font-size: 12px;
-  color: var(--fg-2);
-  padding-top: 2px;
-  font-variant-numeric: tabular-nums;
-}
-
-/* NEW 标签必须留在日期行内，不能被 display:block 撑成整行色块 */
-.tl-date .tag.new {
-  display: inline-block;
-  margin-left: 6px;
-  vertical-align: middle;
-}
-
-.tl-body {
-  min-width: 0;
-}
-
-.tl-title {
-  font-size: 15px;
-  font-weight: 600;
-  margin: 0 0 4px;
-  color: var(--fg-0);
-}
-
-.tl-title a {
-  color: inherit;
-}
-
-.tl-title a:hover {
-  color: var(--accent);
 }
 
 .tl-summary {
@@ -742,15 +624,6 @@ table.models tbody tr:last-child td {
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
-}
-
-.tl-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  align-items: center;
-  font-size: 12px;
-  color: var(--fg-3);
 }
 
 /* ---------------------------------------------------------------- 卡片网格 */
@@ -1021,11 +894,6 @@ table.models tbody tr:last-child td {
 
   .stat-value {
     font-size: 19px;
-  }
-
-  .tl-day {
-    grid-template-columns: 1fr;
-    gap: 4px;
   }
 
   .kv {
@@ -1379,4 +1247,60 @@ table.models tbody tr:last-child td {
   color: var(--warn);
   border-color: var(--warn-dim);
   background: var(--warn-dim);
+}
+
+/* ---------------------------------------------------------------- 分页 */
+
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: -24px 0 40px;
+  font-size: 12px;
+}
+
+.pager-info {
+  color: var(--fg-3);
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.pager-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+
+.pager-link {
+  min-width: 28px;
+  padding: 4px 8px;
+  text-align: center;
+  color: var(--fg-2);
+  background: var(--bg-1);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-family: var(--mono);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.pager-link:hover {
+  border-color: var(--border-strong);
+  color: var(--fg-0);
+  text-decoration: none;
+}
+
+.pager-link.active {
+  color: var(--accent);
+  background: var(--accent-dim);
+  border-color: var(--accent);
+  font-weight: 600;
+}
+
+.pager-gap {
+  padding: 0 4px;
+  color: var(--fg-3);
 }

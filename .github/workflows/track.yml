@@ -1,7 +1,8 @@
 name: model-tracker
 
 # 无人值守的守夜人：定时抓取 -> agent 分类 -> 提交回仓库。
-# 网站（Vercel）直接读仓库里的 JSON，所以这里提交成功即上线。
+# 站点读仓库里的 data/*.json（Cloudflare / Vercel 构建时由 web/scripts/sync-data.mjs 复制进 web/data），
+# 所以这里提交成功即触发重新构建上线。
 
 on:
   schedule:
@@ -76,14 +77,17 @@ jobs:
                   print(f"releases.json: {len(data)} 条  {dict(status)}")
                   print(f"  分类: {dict(cat)}")
                   mtype = collections.Counter(
-                      r.get("model_type") for r in data
+                      t for r in data
                       if r.get("category") == "model_release" and r.get("status") == "approved"
+                      for t in (r.get("model_types") or [])
                   )
                   print(f"  模型类型: {dict(mtype)}")
               else:
                   models = data.get("models", [])
                   print(f"models.json: {len(models)} 个模型")
-                  mtype = collections.Counter(m.get("type") for m in models)
+                  mtype = collections.Counter(
+                      t for m in models for t in (m.get("types") or [])
+                  )
                   print(f"  模型类型: {dict(mtype)}")
                   pend = [r for r in json.loads((pathlib.Path('data')/'releases.json').read_text(encoding='utf-8')) if r.get('status')=='pending']
                   print(f"  待人工审核: {len(pend)} 条")

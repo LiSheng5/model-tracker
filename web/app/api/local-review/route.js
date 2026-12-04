@@ -1,20 +1,21 @@
 import fs from "node:fs";
-import path from "node:path";
 import { NextResponse } from "next/server";
+import { dataPath } from "../../../lib/data";
+import { localReviewEnabled } from "../../../lib/guard";
 
 export const dynamic = "force-dynamic";
 
-const FILE = path.join(process.cwd(), "..", "data", "releases.json");
+const FILE = dataPath("releases.json");
 const ALLOWED = new Set(["approved", "rejected", "pending"]);
 
 /**
  * POST /api/local-review
  *
- * 本地审核页写状态用。**只在开发模式可用** —— 生产构建里一律 404，
- * 所以线上没人能通过这个接口改仓库数据。
+ * 本地审核页写状态用。**只在本地开发可用** —— 生产构建、以及任何托管平台
+ * 环境下都返回 404（见 lib/guard.js），线上没人能通过这个接口改仓库数据。
  */
 export async function POST(request) {
-  if (process.env.NODE_ENV !== "development") {
+  if (!localReviewEnabled()) {
     return NextResponse.json({ error: "仅本地开发可用" }, { status: 404 });
   }
 

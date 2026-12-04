@@ -8,9 +8,9 @@
 设计要点
 --------
 1. 不做二元丢弃，而是分类。你勾选的四个类别全部保留，只是进不同视图：
-      model_release  全新模型 / 新系列 / 变体 / 尺寸 / 升级版   -> approved（首页）
-      api_change     定价 / API / 限流 / 上下文缓存等变更        -> approved（次级视图）
-      research       论文 / 数据集 / 评测 / 安全评估             -> approved（次级视图）
+      model_release  全新模型 / 新系列 / 变体 / 尺寸 / 升级版   -> approved（入库，暂不对外展示）
+      api_change     定价 / API / 限流 / 上下文缓存等变更        -> approved（入库，暂不对外展示）
+      research       论文 / 数据集 / 评测 / 安全评估             -> approved（入库，暂不对外展示）
       company_news   公司合作 / 政策 / 客户案例 / 融资            -> rejected（默认不展示）
       tool_release   库或客户端的版本号（transformers v5.23.0）  -> rejected（默认不展示）
 

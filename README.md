@@ -8,7 +8,7 @@ AI 公司的发布信息散落在各家博客、RSS、文档站里。想回答�
 
 model-tracker 做三件事：
 
-1. **抓** —— 定时抓取 20+ 个官方源，产出候选发布记录
+1. **抓** —— 定时抓取 18 个官方源，产出候选发布记录
 2. **判** —— `agent.py` 用规则层分类并按置信度分流，替代人工逐条按 y/n
 3. **展** —— 结构化模型目录，开放给人和 AI 读取
 
@@ -60,13 +60,13 @@ model-tracker 做三件事：
 
 不做二元丢弃，而是**分类** —— 四类全收，只是进不同视图：
 
-| 分类              | 含义                             | 处置             |
-| --------------- | ------------------------------ | -------------- |
-| `model_release` | 全新模型 / 新系列 / 变体 / 尺寸 / 升级版     | approved（首页）   |
-| `api_change`    | 定价 / API / 限流 / 缓存变更           | approved（次级视图） |
-| `research`      | 论文 / 数据集 / 评测 / 安全评估           | approved（次级视图） |
-| `company_news`  | 公司合作 / 政策 / 客户案例 / 融资          | rejected       |
-| `tool_release`  | 库或客户端版本号（transformers v5.23.0） | rejected       |
+| 分类              | 含义                             | 处置                     |
+| --------------- | ------------------------------ | ---------------------- |
+| `model_release` | 全新模型 / 新系列 / 变体 / 尺寸 / 升级版     | approved（入库，暂不对外展示） |
+| `api_change`    | 定价 / API / 限流 / 缓存变更           | approved（入库，暂不对外展示） |
+| `research`      | 论文 / 数据集 / 评测 / 安全评估           | approved（入库，暂不对外展示） |
+| `company_news`  | 公司合作 / 政策 / 客户案例 / 融资          | rejected               |
+| `tool_release`  | 库或客户端版本号（transformers v5.23.0） | rejected               |
 
 **置信度分流是无人值守的安全阀**：
 
@@ -121,7 +121,8 @@ modality 字段。`taxonomy.py` 会从标题提取模型名去目录里反查，
 **两类数据的覆盖差异是设计前提**：OpenRouter 只收对话端点的模型。实测 2026-10 之后
 的 20 条发布事件里 13 条能在目录匹配到，剩下 7 条（Genie 4、AlphaProof Code、
 Gemini Robotics 2.5、EmbeddingGemma 2、MiniMax H3 Image）**只在发布事件侧存在**。
-所以世界模型、机器人这两类在站点上是「发布事件」的形式，而非结构化条目。
+所以世界模型、机器人这两类目前只存在于抓取数据里 —— 站点不展示发布事件，
+它们也就不会出现在页面上；等抓取数据质量验证通过、重新上线发布事件视图后才补得上。
 
 用现有 78 条人工标注数据验证：自动落定 51 条与人工一致，14 条分歧**逐条核查后均为 agent 判断更合理**（人工曾把 transformers 库版本号误批为模型发布），13 条保守留人工。
 
@@ -141,8 +142,12 @@ python taxonomy.py --dry-run        # 只看类型分布不写文件
 python review.py    # 人工复核 pending（命令行）
 
 cd web && npm install && npm run dev   # http://localhost:3000
-# 本地审核页：http://localhost:3000/local-review
+# 本地审核页：http://localhost:3000/local-review（只在 dev 下存在）
 ```
+
+本地开发读的是仓库根的 `data/`（唯一数据源，审核页直接写它）。
+生产构建前 `web/scripts/sync-data.mjs` 会把 `data/*.json` 复制到 `web/data`，
+因为托管平台的运行时没有仓库根目录 —— `web/data` 是构建产物，已进 `.gitignore`。
 
 ## 开放数据
 
@@ -178,13 +183,40 @@ curl 'https://your-site/api/models?multimodal=true'
 一个模型可以有多个类型，筛选按包含关系匹配 —— `type=image_gen` 会返回
 GPT-5-image（它同时是图像生成和语言模型）。
 
+接口带 `ETag` 与 `Cache-Control`（`max-age` + `stale-while-revalidate`）：
+带 `If-None-Match` 命中就返回 304，不重传正文。目录页每页 50 条。
+
 ## 部署
 
-1. 推到 GitHub（public，利于 AI 引用与 Vercel 免费版）
-2. Vercel 导入仓库，**Root Directory 设为 `web`**
-3. Actions 自动启用，cron 每 4 小时跑一次并提交数据回仓库
+推荐 **Cloudflare Workers（OpenNext 适配器）** —— Next.js 的 API 路由和动态渲染都保留，
+免费额度足够；后续做邮件订阅可以直接接 Workers + D1 + Cron。
 
-Vercel 读的是仓库里的 `data/*.json`，所以 Actions 提交成功即上线。
+```bash
+cd web
+npm run cf:preview          # 本地用 workerd 预览（先构建再起预览）
+npm run cf:deploy           # 构建并部署（需要先 wrangler login）
+```
+
+CI 方式：仓库连到 Cloudflare 的 Workers Builds，构建命令 `npm run cf:build`，
+输出目录 `.open-next`。Actions 每 4 小时提交 `data/` 后会自动触发重新构建。
+
+也可以用 **Vercel**（Next.js 原生，最省事）：导入仓库、Root Directory 设为 `web`，
+构建命令 `npm run build`。缺点是以后做订阅要另找数据库和发信服务。
+
+**GitHub Pages 不适用**：它只能托管静态文件，本站的 API 路由（`/api/models`、
+`/llms.txt`、`/models.json`）和服务端筛选都会失效。
+
+### 安全
+
+- 站点是只读公开数据，没有登录、没有用户输入，攻击面很小。
+- 已加安全响应头：CSP（仅生产）、`X-Content-Type-Options`、`Referrer-Policy`、
+  `X-Frame-Options`、`Permissions-Policy`（见 `web/next.config.mjs`）。
+- 本地审核接口 `/api/local-review` 有双重开关：必须 `NODE_ENV=development`，
+  且检测到托管平台环境变量（`VERCEL` / `CF_PAGES` / `NETLIFY` / …）就关闭；
+  可用 `ALLOW_LOCAL_REVIEW=1|0` 显式覆盖（见 `web/lib/guard.js`）。
+- Cloudflare 自带免费 DDoS 防护与 WAF，这种量级不需要额外买安全服务。
+- 以后做邮箱订阅时才是真正要上心的时候：邮箱地址不能进仓库、必须双重确认（opt-in）
+  与一键退订、注册接口要限流。
 
 ## 数据来源
 

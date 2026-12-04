@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { localReviewEnabled } from "../lib/guard";
 import "./globals.css";
 
 export const metadata = {
@@ -16,8 +17,7 @@ const NAV = [
 const DEV_NAV = [{ href: "/local-review", label: "本地审核" }];
 
 export default function RootLayout({ children }) {
-  const isDev = process.env.NODE_ENV === "development";
-  const nav = isDev ? [...NAV, ...DEV_NAV] : NAV;
+  const nav = localReviewEnabled() ? [...NAV, ...DEV_NAV] : NAV;
 
   return (
     <html lang="zh-CN">

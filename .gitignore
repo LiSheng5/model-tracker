@@ -11,3 +11,10 @@ data/*.bak2
 # 本地截图
 screenshots/
 .screenshots/
+
+# 构建时从 ../data 同步过来的副本（web/scripts/sync-data.mjs）
+web/data/
+
+# Cloudflare / OpenNext 构建产物
+.open-next/
+.wrangler/

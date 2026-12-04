@@ -1,7 +1,35 @@
+import { createHash } from "node:crypto";
 import { NextResponse } from "next/server";
-import { MODEL_TAGS, MODEL_TYPES, getModels, isMultimodal, modelTypes } from "../../../lib/data";
+import {
+  MODEL_TAGS,
+  MODEL_TYPES,
+  dataFingerprint,
+  getModels,
+  isMultimodal,
+  modelTypes,
+} from "../../../lib/data";
 
 export const dynamic = "force-dynamic";
+
+const CACHE_CONTROL = "public, max-age=600, stale-while-revalidate=3600";
+
+/** ETag = 数据文件指纹 + 查询串。同样的查询、同一份数据 → 304，不重传正文。 */
+function etagFor(search) {
+  const digest = createHash("sha1")
+    .update(`${dataFingerprint("models.json")}|${search}`)
+    .digest("hex")
+    .slice(0, 16);
+  return `W/"${digest}"`;
+}
+
+function headers(etag, extra = {}) {
+  return {
+    "access-control-allow-origin": "*",
+    "cache-control": CACHE_CONTROL,
+    etag,
+    ...extra,
+  };
+}
 
 /**
  * GET /api/models
@@ -25,6 +53,13 @@ export const dynamic = "force-dynamic";
  */
 export async function GET(request) {
   const { searchParams } = new URL(request.url);
+  const etag = etagFor(searchParams.toString());
+
+  // 客户端/CDN 已有同样内容：直接 304，省掉过滤 + 序列化 + 传输
+  if (request.headers.get("if-none-match") === etag) {
+    return new NextResponse(null, { status: 304, headers: headers(etag) });
+  }
+
   const since = searchParams.get("since");
   const vendors = (searchParams.get("vendor") || "")
     .split(",")
@@ -89,11 +124,7 @@ export async function GET(request) {
   if (format === "ndjson") {
     const body = page.map((m) => JSON.stringify(m)).join("\n");
     return new NextResponse(body, {
-      headers: {
-        "content-type": "application/x-ndjson; charset=utf-8",
-        "access-control-allow-origin": "*",
-        "cache-control": "public, max-age=600",
-      },
+      headers: headers(etag, { "content-type": "application/x-ndjson; charset=utf-8" }),
     });
   }
 
@@ -113,11 +144,6 @@ export async function GET(request) {
       },
       models: page,
     },
-    {
-      headers: {
-        "access-control-allow-origin": "*",
-        "cache-control": "public, max-age=600",
-      },
-    }
+    { headers: headers(etag) }
   );
 }

@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getStats } from "../../lib/data";
+import { getCatalogMeta, getStats } from "../../lib/data";
 
 export const dynamic = "force-dynamic";
 
@@ -11,6 +11,7 @@ export const dynamic = "force-dynamic";
  */
 export async function GET() {
   const stats = getStats();
+  const asOf = getCatalogMeta().updated_at || "未知";
   const today = new Date().toISOString().slice(0, 10);
 
   const body = `# model-tracker
@@ -24,6 +25,7 @@ export async function GET() {
 
 - [模型目录 JSON](/models.json) —— 全量结构化数据，直接 \`fetch\` 即可
 - [增量拉取](/api/models?since=${today.slice(0, 7)}-01) —— 只取某日期之后的新模型
+- 当前快照抓取时间：${asOf}（也可读 \`/models.json\` 的 \`meta.as_of\` 字段）
 
 ## API
 

@@ -181,6 +181,8 @@ curl 'https://your-site/api/models?multimodal=true'
 ```
 
 响应 `meta` 里带 `available_types` 和 `available_tags`，AI 能自己发现可以怎么筛。
+`/models.json` 和 `/api/models` 的 `meta` 还带 `as_of`（数据快照抓取时间），
+`generated_at` 只是响应生成/文件写入时间，判断数据新旧要看 `as_of`。
 一个模型可以有多个类型，筛选按包含关系匹配 —— `type=image_gen` 会返回
 GPT-5-image（它同时是图像生成和语言模型）。
 
@@ -240,6 +242,9 @@ npm run cf:deploy           # 构建并部署（需要先 wrangler login）
 - 本地审核接口 `/api/local-review` 有双重开关：必须 `NODE_ENV=development`，
   且检测到托管平台环境变量（`VERCEL` / `CF_PAGES` / `NETLIFY` / …）就关闭；
   可用 `ALLOW_LOCAL_REVIEW=1|0` 显式覆盖（见 `web/lib/guard.js`）。
+- `npm run dev` 只监听 `127.0.0.1`（`next dev --hostname 127.0.0.1`）：
+  审核页没有登录，绑定到本机才能保证「只有本机能审核」。副作用是同一局域网的
+  手机 / 平板也预览不了站点 —— 需要时临时改回 `next dev`。
 - Cloudflare 自带免费 DDoS 防护与 WAF，这种量级不需要额外买安全服务。
 - 以后做邮箱订阅时才是真正要上心的时候：邮箱地址不能进仓库、必须双重确认（opt-in）
   与一键退订、注册接口要限流。

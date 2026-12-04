@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { dataFingerprint, dataStat, getModels } from "../../lib/data";
+import { dataFingerprint, dataStat, getCatalogMeta, getModels } from "../../lib/data";
 
 export const dynamic = "force-dynamic";
 
@@ -32,8 +32,9 @@ export async function GET(request) {
       body: JSON.stringify({
         meta: {
           count: getModels().length,
-          // 用数据文件的修改时间而不是「此刻」，正文才能被缓存复用
+          // generated_at 用文件修改时间以便缓存复用；as_of 才是数据快照抓取时间。
           generated_at: stat ? new Date(stat.mtimeMs).toISOString() : new Date().toISOString(),
+          as_of: getCatalogMeta().updated_at,
           source: "https://openrouter.ai/api/v1/models",
           license: "数据可自由引用，请注明来源 model-tracker",
           docs: "/llms.txt",

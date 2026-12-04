@@ -190,6 +190,15 @@ export function getModels() {
   return Array.isArray(data?.models) ? data.models : [];
 }
 
+/** 目录快照元数据：updated_at 是抓取/落盘时间，source 是上游 API 地址。 */
+export function getCatalogMeta() {
+  const data = readJson("models.json", null) ?? modelsSnapshot;
+  return {
+    updated_at: data?.updated_at || null,
+    source: data?.source || null,
+  };
+}
+
 /** 全部抓取记录（含 pending / rejected），仅供本地审核页使用。 */
 export function getAllReleases() {
   const data = readJson("releases.json", []);

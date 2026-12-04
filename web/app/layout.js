@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { getCatalogMeta } from "../lib/data";
 import { localReviewEnabled } from "../lib/guard";
 import "./globals.css";
 
@@ -16,8 +17,23 @@ const NAV = [
 // 审核页只在本地开发时出现：线上构建里路由返回 404，导航也不显示。
 const DEV_NAV = [{ href: "/local-review", label: "本地审核" }];
 
+function formatAsOf(value) {
+  const ms = Date.parse(value || "");
+  if (Number.isNaN(ms)) return "未知";
+  return `${new Intl.DateTimeFormat("zh-CN", {
+    timeZone: "Asia/Shanghai",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false,
+  }).format(ms)}（UTC+8）`;
+}
+
 export default function RootLayout({ children }) {
   const nav = localReviewEnabled() ? [...NAV, ...DEV_NAV] : NAV;
+  const asOf = formatAsOf(getCatalogMeta().updated_at);
 
   return (
     <html lang="zh-CN">
@@ -46,7 +62,7 @@ export default function RootLayout({ children }) {
               <span>
                 开放数据：<code>/models.json</code> <code>/llms.txt</code>
               </span>
-              <span>每 4 小时自动更新</span>
+              <span>数据截至：{asOf} · 每 4 小时同步</span>
             </div>
           </div>
         </footer>

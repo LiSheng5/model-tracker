@@ -4,6 +4,7 @@ import {
   MODEL_TAGS,
   MODEL_TYPES,
   dataFingerprint,
+  getCatalogMeta,
   getModels,
   isMultimodal,
   modelTypes,
@@ -135,7 +136,9 @@ export async function GET(request) {
         limit,
         offset,
         count: page.length,
+        // generated_at 是本次响应生成时间，as_of 才是数据快照抓取时间。
         generated_at: new Date().toISOString(),
+        as_of: getCatalogMeta().updated_at,
         source: "https://openrouter.ai/api/v1/models",
         license: "数据可自由引用，请注明来源 model-tracker",
         // 给出可用取值，AI 才能自己发现能怎么筛

@@ -1,54 +1,18 @@
-import CompanyPicker from "../../components/CompanyPicker";
-import RangeSwitch from "../../components/RangeSwitch";
-import ReleaseItem from "../../components/ReleaseItem";
-import SelectedTags from "../../components/SelectedTags";
-import { getCompanies, getTimeline } from "../../lib/data";
+import { redirect } from "next/navigation";
 
-export const dynamic = "force-dynamic";
-
-const RANGES = new Set(["week", "month", "all"]);
-
-export default async function ModelsPage({ searchParams }) {
+/**
+ * 目录页已经搬到首页（打开网站直接就是模型目录）。
+ * 旧链接 /models?type=llm 仍然可用 —— 原样带着参数跳回首页。
+ */
+export default async function ModelsRedirect({ searchParams }) {
   const sp = await searchParams;
-  const range = RANGES.has(sp.range) ? sp.range : "month";
+  const params = new URLSearchParams();
 
-  const companies = getCompanies();
-  const idSet = new Set(companies.map((c) => c.id));
-  const companyIds = String(sp.company || "")
-    .split(",")
-    .map((s) => s.trim())
-    .filter((id) => idSet.has(id));
-  const selectedCompanies = companyIds.map((id) =>
-    companies.find((c) => c.id === id)
-  );
+  for (const [key, value] of Object.entries(sp || {})) {
+    const first = Array.isArray(value) ? value[0] : value;
+    if (typeof first === "string" && first) params.set(key, first);
+  }
 
-  const items = getTimeline({ companyIds, range });
-
-  return (
-    <>
-      <h1 className="page-title">大模型时间线</h1>
-
-      <div className="toolbar">
-        <RangeSwitch range={range} companyIds={companyIds} />
-        <CompanyPicker
-          key={companyIds.join(",")}
-          companies={companies}
-          selectedIds={companyIds}
-          range={range}
-        />
-      </div>
-
-      <SelectedTags selectedCompanies={selectedCompanies} range={range} />
-
-      <div className="timeline">
-        {items.length === 0 ? (
-          <p className="empty">该时间范围内没有动态，试试切换到「全部」。</p>
-        ) : (
-          items.map((item) => (
-            <ReleaseItem key={item.release.url || item.release.title} item={item} />
-          ))
-        )}
-      </div>
-    </>
-  );
+  const qs = params.toString();
+  redirect(qs ? `/?${qs}` : "/");
 }

@@ -284,6 +284,68 @@ def fetch_source(source_type, url, settings):
     raise ValueError(f"不支持的数据源类型: {source_type}")
 
 
+# ---------------------------------------------------------------- 日期补全
+
+DETAIL_DATE_PATTERNS = (
+    re.compile(r'"datePublished"\s*:\s*"([^"]+)"', re.I),
+    re.compile(r'"publishedAt"\s*:\s*"([^"]+)"', re.I),
+    re.compile(r'<time[^>]*datetime="([^"]+)"', re.I),
+    re.compile(r'property="article:published_time"\s+content="([^"]+)"', re.I),
+    re.compile(r"\b(20\d{2}-\d{2}-\d{2})\b"),
+)
+
+
+def extract_detail_date(html):
+    """从详情页 HTML 里找发布日期，取第一个能解析成 YYYY-MM-DD 的。"""
+    for pattern in DETAIL_DATE_PATTERNS:
+        for raw in pattern.findall(html):
+            match = DATE_RE.search(raw)
+            if match:
+                year, month, day = match.groups()
+                try:
+                    # 校验是真实日期，避免把 2026-13-45 这类噪声当日期
+                    datetime(int(year), int(month), int(day))
+                except ValueError:
+                    continue
+                return f"{int(year):04d}-{int(month):02d}-{int(day):02d}"
+    return None
+
+
+def backfill_dates(releases, settings, limit=40):
+    """给 date 为空的记录去详情页补日期。
+
+    只处理前 limit 条（按 detected_at 新的优先），避免一次跑太多请求。
+    返回补全条数。
+    """
+    targets = [r for r in releases if not r.get("date") and r.get("url")]
+    targets.sort(key=lambda r: r.get("detected_at") or "", reverse=True)
+    targets = targets[:limit]
+
+    if not targets:
+        return 0
+
+    log.info("日期补全：%d 条记录缺少 date，尝试从详情页提取（上限 %d）", len(targets), limit)
+    filled = 0
+    for record in targets:
+        url = record["url"]
+        if not url.startswith(("http://", "https://")):
+            continue
+        try:
+            resp = http_get(url, settings)
+            date = extract_detail_date(response_text(resp))
+        except Exception as exc:  # noqa: BLE001 单条失败不影响其他
+            log.warning("  日期补全失败 %s: %s", url, type(exc).__name__)
+            continue
+        if date:
+            record["date"] = date
+            if not record.get("published_at"):
+                record["published_at"] = date
+            filled += 1
+            log.info("  + 日期 %s <- %s", date, record.get("title", "")[:40])
+    log.info("日期补全完成：%d / %d", filled, len(targets))
+    return filled
+
+
 def matches_keywords(text, keywords):
     lowered = text.lower()
     return any(kw.lower() in lowered for kw in keywords)
@@ -436,6 +498,13 @@ def monitor():
 
     state["updated_at"] = now_iso()
     save_json(STATE_PATH, state)
+
+    # 抓取完成后给缺日期的记录补日期（web 源常解析不到列表页日期）
+    if not baseline:
+        filled = backfill_dates(releases, settings)
+        if filled:
+            stats["dates_filled"] = filled
+
     if not baseline:
         save_json(RELEASES_PATH, releases)
 

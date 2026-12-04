@@ -7,6 +7,10 @@
 #
 # type 支持：rss | atom | github_releases | web
 # 说明：rss/atom 源如果解析不到条目，会自动降级为网页抓取。
+#
+# 注意：结构化模型元数据（上下文长度 / 定价 / 开源 / 模态）不来自这里，
+#       来自 catalog.py 抓取的 OpenRouter API -> data/models.json。
+#       本文件只负责「谁发了东西」这类发布事件。
 
 settings:
   # 浏览器 UA，避免被站点直接拦截；可按需替换
@@ -14,10 +18,11 @@ settings:
   # 相邻两次 HTTP 请求之间的最小间隔（秒）
   request_interval_seconds: 2
   # 单请求超时（秒）
-  timeout_seconds: 15
+  timeout_seconds: 20
   # 每个源最多处理的最新条目数，避免误抓历史文章
   max_items_per_source: 30
   # 初步筛选关键词（小写子串匹配，命中任意一个即视为候选发布）
+  # 注意：这里故意放宽，宁可多抓让 agent.py 分类，也不要在这里漏掉
   keywords:
     - model
     - release
@@ -26,12 +31,31 @@ settings:
     - announce
     - preview
     - update
+    - available
+    - gpt
+    - claude
+    - gemini
+    - qwen
+    - deepseek
+    - glm
+    - kimi
+    - minimax
+    - ernie
+    - hunyuan
+    - 开源
+    - 发布
+    - 模型
 
 sources:
   # ---- 官方 RSS / Atom ----
   - company: OpenAI
     type: rss
     url: https://openai.com/news/rss.xml
+
+  # OpenAI 的模型发布页（GPT-6 等新模型在此公布，news RSS 里没有）
+  - company: OpenAI
+    type: web
+    url: https://openai.com/index/
 
   - company: Google DeepMind
     type: rss
@@ -45,7 +69,7 @@ sources:
     type: rss
     url: https://qwenlm.github.io/blog/index.xml
 
-  # 以下两个源在本机网络下可能超时，保留用于验证「单源失败不影响其他源」
+  # 以下源在国内网络下可能超时，GitHub Actions（美国机房）可正常访问
   - company: Meta AI
     type: rss
     url: https://ai.meta.com/blog/rss/
@@ -53,6 +77,10 @@ sources:
   - company: Mistral AI
     type: rss
     url: https://mistral.ai/news/feed
+
+  - company: xAI
+    type: rss
+    url: https://x.ai/news/rss.xml
 
   # ---- 官方 GitHub Releases ----
   - company: Hugging Face (Transformers)
@@ -75,3 +103,24 @@ sources:
   - company: xAI
     type: web
     url: https://x.ai/news
+
+  # ---- 国内厂商 ----
+  - company: Zhipu AI
+    type: web
+    url: https://docs.bigmodel.cn/cn/update
+
+  - company: Moonshot AI
+    type: web
+    url: https://www.moonshot.cn/news
+
+  - company: MiniMax
+    type: web
+    url: https://www.minimaxi.com/news
+
+  - company: Baidu ERNIE
+    type: web
+    url: https://cloud.baidu.com/doc/WENXINWORKSHOP/s/
+
+  - company: Tencent Hunyuan
+    type: web
+    url: https://cloud.tencent.com/document/product/1729

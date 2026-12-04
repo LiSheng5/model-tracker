@@ -5,11 +5,21 @@
     "date": "2026-11-17",
     "url": "https://openai.com/index/introducing-openai-for-chile",
     "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-    "category": "models",
+    "category": "company_news",
     "status": "rejected",
     "published_at": "2026-11-17T00:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.85,
+      "reasons": [
+        "无模型名，命中公司新闻信号（合作/政策/客户案例）"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "OpenAI",
@@ -17,11 +27,21 @@
     "date": "2026-11-16",
     "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
     "summary": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-    "category": "models",
+    "category": "company_news",
     "status": "rejected",
     "published_at": "2026-11-16T17:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.85,
+      "reasons": [
+        "无模型名，命中公司新闻信号（合作/政策/客户案例）"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "OpenAI",
@@ -29,11 +49,21 @@
     "date": "2026-11-16",
     "url": "https://openai.com/business/customer-stories/revolut",
     "summary": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.",
-    "category": "models",
+    "category": "company_news",
     "status": "rejected",
     "published_at": "2026-11-16T09:30:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.7,
+      "reasons": [
+        "摘要提及模型「Codex」，但整体是公司新闻"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "OpenAI",
@@ -41,11 +71,21 @@
     "date": "2026-11-16",
     "url": "https://openai.com/index/lvmh-media-division-partnership",
     "summary": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
-    "category": "models",
+    "category": "company_news",
     "status": "rejected",
     "published_at": "2026-11-16T09:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.85,
+      "reasons": [
+        "无模型名，命中公司新闻信号（合作/政策/客户案例）"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "OpenAI",
@@ -53,11 +93,22 @@
     "date": "2026-11-16",
     "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
     "summary": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
-    "category": "models",
-    "status": "rejected",
+    "category": "research",
+    "status": "approved",
     "published_at": "2026-11-16T08:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "research",
+      "confidence": 0.78,
+      "reasons": [
+        "无模型名，命中研究/论文/评测信号"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1,
+      "note": "原被 backfill 批量 rejected，按四类全收原则改为 approved（进次级视图）"
+    }
   },
   {
     "company": "OpenAI",
@@ -65,11 +116,21 @@
     "date": "2026-11-16",
     "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
     "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-    "category": "models",
+    "category": "company_news",
     "status": "rejected",
     "published_at": "2026-11-16T06:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.85,
+      "reasons": [
+        "无模型名，命中公司新闻信号（合作/政策/客户案例）"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "OpenAI",
@@ -77,11 +138,21 @@
     "date": "2026-11-16",
     "url": "https://openai.com/index/the-kings-trust-and-openai",
     "summary": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
-    "category": "models",
+    "category": "company_news",
     "status": "rejected",
     "published_at": "2026-11-16T00:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.85,
+      "reasons": [
+        "无模型名，命中公司新闻信号（合作/政策/客户案例）"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "OpenAI",
@@ -89,11 +160,21 @@
     "date": "2026-11-16",
     "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
     "summary": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
-    "category": "models",
+    "category": "model_release",
     "status": "rejected",
     "published_at": "2026-11-16T00:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 2
+    }
   },
   {
     "company": "OpenAI",
@@ -101,11 +182,22 @@
     "date": "2026-11-15",
     "url": "https://openai.com/index/step-toward-defining-the-standard-model",
     "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-    "category": "models",
-    "status": "rejected",
+    "category": "research",
+    "status": "approved",
     "published_at": "2026-11-15T22:00:01+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "research",
+      "confidence": 0.7,
+      "reasons": [
+        "摘要提及模型「GPT-6」，属研究/评测内容"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1,
+      "note": "原被 backfill 批量 rejected，按四类全收原则改为 approved（进次级视图）"
+    }
   },
   {
     "company": "OpenAI",
@@ -113,11 +205,21 @@
     "date": "2026-11-13",
     "url": "https://openai.com/index/introducing-chatgpt-wallet",
     "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-    "category": "models",
+    "category": "model_release",
     "status": "rejected",
     "published_at": "2026-11-13T15:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.45,
+      "reasons": [
+        "仅摘要提及模型「Codex」，标题无模型名，需人工确认"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "OpenAI",
@@ -125,11 +227,21 @@
     "date": "2026-11-12",
     "url": "https://openai.com/business/customer-stories/amplitude",
     "summary": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-    "category": "models",
+    "category": "company_news",
     "status": "rejected",
     "published_at": "2026-11-12T20:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.85,
+      "reasons": [
+        "无模型名，命中公司新闻信号（合作/政策/客户案例）"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "OpenAI",
@@ -137,11 +249,21 @@
     "date": "2026-11-10",
     "url": "https://openai.com/index/introducing-businesses-chatgpt",
     "summary": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
-    "category": "models",
+    "category": "company_news",
     "status": "rejected",
     "published_at": "2026-11-10T10:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "OpenAI",
@@ -149,11 +271,21 @@
     "date": "2026-11-10",
     "url": "https://openai.com/index/singapore-airlines-travel-work",
     "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-    "category": "models",
+    "category": "company_news",
     "status": "rejected",
     "published_at": "2026-11-10T08:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "OpenAI",
@@ -161,11 +293,21 @@
     "date": "2026-11-10",
     "url": "https://openai.com/index/cogent-security",
     "summary": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
-    "category": "models",
+    "category": "company_news",
     "status": "rejected",
     "published_at": "2026-11-10T00:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "Alibaba Qwen",
@@ -173,11 +315,29 @@
     "date": "2025-09-22",
     "url": "https://qwenlm.github.io/blog/qwen3guard/",
     "summary": "Tech Report GitHub Hugging Face ModelScope DISCORD Introduction We are excited to introduce Qwen3Guard, the first safety guardrail model in the Qwen family. Built upon the powerful Qwen3 foundation models and fine-tuned specifically for safety classificatoin, Qwen3Guard ensures responsible AI...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2025-09-22T20:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen3Guard」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "safety",
+      "realtime"
+    ],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -185,11 +345,26 @@
     "date": "2025-08-18",
     "url": "https://qwenlm.github.io/blog/qwen-image-edit/",
     "summary": "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD We are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image’s unique text rendering capabilities to image editing tasks, enabling...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2025-08-18T17:30:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen-Image」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "image_gen"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -197,11 +372,26 @@
     "date": "2025-08-04",
     "url": "https://qwenlm.github.io/blog/qwen-image/",
     "summary": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD We are thrilled to release Qwen-Image, a 20B MMDiT image foundation model that achieves significant advances in complex text rendering and precise image editing. To try the latest model, feel free to visit Qwen Chat and choose “Image Generation”. The...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2025-08-04T14:08:30+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen-Image」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "image_gen"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -209,11 +399,22 @@
     "date": "2025-07-27",
     "url": "https://qwenlm.github.io/blog/gspo/",
     "summary": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe...",
-    "category": "models",
-    "status": "rejected",
+    "category": "research",
+    "status": "approved",
     "published_at": "2025-07-27T07:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "research",
+      "confidence": 0.78,
+      "reasons": [
+        "无模型名，命中研究/论文/评测信号"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1,
+      "note": "原被 backfill 批量 rejected，按四类全收原则改为 approved（进次级视图）"
+    }
   },
   {
     "company": "Alibaba Qwen",
@@ -221,11 +422,28 @@
     "date": "2025-07-24",
     "url": "https://qwenlm.github.io/blog/qwen-mt/",
     "summary": "DEMO API DISCORD Introduction Here we introduce the latest update of Qwen-MT (qwen-mt-turbo) via Qwen API. This update builds upon the powerful Qwen3, leveraging trillions multilingual and translation tokens to comprehensively enhance the model’s multilingual understanding and translation...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2025-07-24T14:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen-MT」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "translate"
+    ],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -233,11 +451,31 @@
     "date": "2025-07-22",
     "url": "https://qwenlm.github.io/blog/qwen3-coder/",
     "summary": "GITHUB HUGGING FACE MODELSCOPE DISCORD Today, we’re announcing Qwen3-Coder, our most agentic code model to date. Qwen3-Coder is available in multiple sizes, but we’re excited to introduce its most powerful variant first: Qwen3-Coder-480B-A35B-Instruct — a 480B-parameter Mixture-of-Experts model...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2025-07-22T13:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen3-Coder」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "code",
+      "agentic",
+      "open_weight"
+    ],
+    "linked_model": "qwen/qwen3-coder",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -245,11 +483,21 @@
     "date": "2025-06-27",
     "url": "https://qwenlm.github.io/blog/qwen-tts/",
     "summary": "API DISCORD Introduction Here we introduce the latest update of Qwen-TTS (qwen-tts-latest or qwen-tts-2025-05-22) through Qwen API . Trained on a large-scale dataset encompassing over millions of hours of speech, Qwen-TTS achieves human-level naturalness and expressiveness. Notably, Qwen-TTS...",
-    "category": "models",
+    "category": "research",
     "status": "approved",
     "published_at": "2025-06-27T07:01:30+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "research",
+      "confidence": 0.7,
+      "reasons": [
+        "标题含模型名「Qwen-TTS」，但属研究/评测内容"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "Alibaba Qwen",
@@ -257,11 +505,26 @@
     "date": "2025-06-26",
     "url": "https://qwenlm.github.io/blog/qwen-vlo/",
     "summary": "QWEN CHAT DISCORD Introduction The evolution of multimodal large models is continually pushing the boundaries of what we believe technology can achieve. From the initial QwenVL to the latest Qwen2.5 VL, we have made progress in enhancing the model’s ability to understand image content. Today, we...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2025-06-26T14:00:04+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -269,11 +532,26 @@
     "date": "2025-06-05",
     "url": "https://qwenlm.github.io/blog/qwen3-embedding/",
     "summary": "GITHUB HUGGING FACE MODELSCOPE DISCORD We release Qwen3 Embedding series, a new proprietary model of the Qwen model family. These models are specifically designed for text embedding, retrieval, and reranking tasks, built on the Qwen3 foundation model. Leveraging Qwen3’s robust multilingual text...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2025-06-05T13:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen3」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "embedding"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -281,11 +559,29 @@
     "date": "2025-04-28",
     "url": "https://qwenlm.github.io/blog/qwen3/",
     "summary": "QWEN CHAT GitHub Hugging Face ModelScope Kaggle DEMO DISCORD Introduction Today, we are excited to announce the release of Qwen3, the latest addition to the Qwen family of large language models. Our flagship model, Qwen3-235B-A22B, achieves competitive results in benchmark evaluations of coding,...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2025-04-28T20:00:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen3」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "code",
+      "reasoning"
+    ],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -293,11 +589,28 @@
     "date": "2025-03-27",
     "url": "https://qwenlm.github.io/blog/qvq-max-preview/",
     "summary": "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD Introduction Last December, we launched QVQ-72B-Preview as an exploratory model, but it had many issues. Today, we are officially releasing the first version of QVQ-Max, our visual reasoning model. This model can not only “understand” the content...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2025-03-27T16:00:04+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.45,
+      "reasons": [
+        "仅摘要提及模型「QWEN」，标题无模型名，需人工确认"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "reasoning"
+    ],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -305,11 +618,26 @@
     "date": "2025-03-26",
     "url": "https://qwenlm.github.io/blog/qwen2.5-omni/",
     "summary": "QWEN CHAT HUGGING FACE MODELSCOPE DASHSCOPE GITHUB PAPER DEMO DISCORD We release Qwen2.5-Omni, the new flagship end-to-end multimodal model in the Qwen series. Designed for comprehensive multimodal perception, it seamlessly processes diverse inputs including text, images, audio, and video, while...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2025-03-26T16:00:45+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen2.5」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
   },
   {
     "company": "Alibaba Qwen",
@@ -317,11 +645,26 @@
     "date": "2025-03-23",
     "url": "https://qwenlm.github.io/blog/qwen2.5-vl-32b/",
     "summary": "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD Introduction At the end of January this year, we launched the Qwen2.5-VL series of models, which received widespread attention and positive feedback from the community. Building on the Qwen2.5-VL series, we continued to optimize the model using...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2025-03-23T16:00:04+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen2.5-VL」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
   },
   {
     "company": "Alibaba Qwen",
@@ -329,11 +672,28 @@
     "date": "2025-03-05",
     "url": "https://qwenlm.github.io/blog/qwq-32b/",
     "summary": "QWEN CHAT Hugging Face ModelScope DEMO DISCORD Scaling Reinforcement Learning (RL) has the potential to enhance model performance beyond conventional pretraining and post-training methods. Recent studies have demonstrated that RL can significantly improve the reasoning capabilities of models....",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2025-03-05T16:00:04+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.7,
+      "reasons": [
+        "摘要提及模型「QWEN」，属研究/评测内容"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 2
+    },
+    "model_tags": [
+      "reasoning"
+    ],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -341,11 +701,28 @@
     "date": "2025-02-24",
     "url": "https://qwenlm.github.io/blog/qwq-max-preview/",
     "summary": "QWEN CHAT DISCORD This is a blog created by QwQ-Max-Preview. We hope you enjoy it! Introduction Okay, the user wants me to create a title and introduction for their blog announcing the release of QwQ-Max-Preview. Let me start by understanding the key points they mentioned. First, the model is...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2025-02-24T18:00:04+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.45,
+      "reasons": [
+        "仅摘要提及模型「QWEN」，标题无模型名，需人工确认"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "reasoning"
+    ],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -353,11 +730,26 @@
     "date": "2025-01-28",
     "url": "https://qwenlm.github.io/blog/qwen2.5-max/",
     "summary": "QWEN CHAT API DEMO DISCORD It is widely recognized that continuously scaling both data size and model size can lead to significant improvements in model intelligence. However, the research and industry community has limited experience in effectively scaling extremely large models, whether they...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2025-01-28T15:00:04+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen2.5-Max」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -365,11 +757,26 @@
     "date": "2025-01-26",
     "url": "https://qwenlm.github.io/blog/qwen2.5-1m/",
     "summary": "Tech Report HuggingFace ModelScope Qwen Chat HuggingFace Demo ModelScope Demo DISCORD Introduction Two months after upgrading Qwen2.5-Turbo to support context length up to one million tokens, we are back with the open-source Qwen2.5-1M models and the corresponding inference framework support....",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2025-01-26T16:00:03+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen2.5-1M」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -377,11 +784,26 @@
     "date": "2025-01-26",
     "url": "https://qwenlm.github.io/blog/qwen2.5-vl/",
     "summary": "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD We release Qwen2.5-VL, the new flagship vision-language model of Qwen and also a significant leap from the previous Qwen2-VL. To try the latest model, feel free to visit Qwen Chat and choose Qwen2.5-VL-72B-Instruct. Also, we open both base and...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2025-01-26T11:08:30+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen2.5」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
   },
   {
     "company": "Alibaba Qwen",
@@ -389,11 +811,21 @@
     "date": "2025-01-20",
     "url": "https://qwenlm.github.io/blog/global-load-balance/",
     "summary": "GITHUB HUGGING FACE MODELSCOPE DISCORD Background The Mixture-of-Experts (MoEs) architecture has become a popular model-parameter-scale-up technique. Typically, one MoE layer consists of a router (often parameterized as one single Linear layer) and a group of experts (for transformer-based...",
-    "category": "models",
+    "category": "company_news",
     "status": "rejected",
     "published_at": "2025-01-20T16:00:03+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "Alibaba Qwen",
@@ -401,11 +833,21 @@
     "date": "2025-01-13",
     "url": "https://qwenlm.github.io/blog/qwen2.5-math-prm/",
     "summary": "GITHUB HUGGING FACE MODELSCOPE DISCORD Introduction In recent years, Large Language Models (LLMs) have made remarkable advances in mathematical reasoning, yet they can make mistakes, such as miscalculations or logical errors, leading to wrong conclusions. Moreover, even when achieving correct...",
-    "category": "models",
+    "category": "company_news",
     "status": "rejected",
     "published_at": "2025-01-13T16:00:03+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "Alibaba Qwen",
@@ -413,11 +855,29 @@
     "date": "2024-12-24",
     "url": "https://qwenlm.github.io/blog/qvq-72b-preview/",
     "summary": "GITHUB HUGGING FACE MODELSCOPE KAGGLE DEMO DISCORD Language and vision intertwine in the human mind, shaping how we perceive and understand the world around us. Our ability to reason is deeply rooted in both linguistic thought and visual memory - but what happens when we extend these...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2024-12-24T16:00:03+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「QVQ」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:34+08:00",
+      "rule_version": 1,
+      "note": "补齐模型名正则后重判为模型发布"
+    },
+    "model_tags": [
+      "reasoning"
+    ],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
   },
   {
     "company": "Alibaba Qwen",
@@ -425,11 +885,28 @@
     "date": "2024-11-27",
     "url": "https://qwenlm.github.io/blog/qwq-32b-preview/",
     "summary": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD Note: This is the pronunciation of QwQ: /kwju:/ , similar to the word “quill”. What does it mean to think, to question, to understand? These are the deep waters that QwQ (Qwen with Questions) wades into. Like an eternal student of wisdom, it approaches...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2024-11-27T16:00:03+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.45,
+      "reasons": [
+        "仅摘要提及模型「Qwen」，标题无模型名，需人工确认"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "reasoning"
+    ],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -437,11 +914,26 @@
     "date": "2024-11-14",
     "url": "https://qwenlm.github.io/blog/qwen2.5-turbo/",
     "summary": "API Documentation (Chinese) HuggingFace Demo ModelScope Demo Introduction After the release of Qwen2.5, we heard the community’s demand for processing longer contexts. In recent months, we have made many optimizations for the model capabilities and inference performance of extremely long...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2024-11-14T16:00:03+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.45,
+      "reasons": [
+        "仅摘要提及模型「Qwen2.5」，标题无模型名，需人工确认"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -449,11 +941,28 @@
     "date": "2024-11-11",
     "url": "https://qwenlm.github.io/blog/qwen2.5-coder-family/",
     "summary": "GITHUB HUGGING FACE MODELSCOPE KAGGLE DEMO DISCORD Introduction Today, we are excited to open source the “Powerful”, “Diverse”, and “Practical” Qwen2.5-Coder series, dedicated to continuously promoting the development of Open CodeLLMs. Powerful: Qwen2.5-Coder-32B-Instruct has become the current...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2024-11-11T16:00:02+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen2.5-Coder」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "code"
+    ],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -461,11 +970,26 @@
     "date": "2024-09-18",
     "url": "https://qwenlm.github.io/blog/qwen2.5/",
     "summary": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD Introduction In the past three months since Qwen2’s release, numerous developers have built new models on the Qwen2 language models, providing us with valuable feedback. During this period, we have focused on creating smarter and more knowledgeable...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2024-09-18T16:00:04+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen2.5」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -473,11 +997,26 @@
     "date": "2024-09-18",
     "url": "https://qwenlm.github.io/blog/qwen2.5-llm/",
     "summary": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD Introduction In this blog, we delve into the details of our latest Qwen2.5 series language models. We have developed a range of decoder-only dense models, with seven of them open-sourced, spanning from 0.5B to 72B parameters. Our research indicates a...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2024-09-18T16:00:03+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「Qwen2.5-LLM」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -485,11 +1024,28 @@
     "date": "2024-09-18",
     "url": "https://qwenlm.github.io/blog/qwen2.5-coder/",
     "summary": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD Introduction In early April, we introduced CodeQwen1.5, which garnered significant attention from the community. Since then, we have been working to enhance the coding model. Today, we are excited to announce the release of the next generation of...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2024-09-18T16:00:02+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen2.5-Coder」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "code"
+    ],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -497,11 +1053,28 @@
     "date": "2024-09-18",
     "url": "https://qwenlm.github.io/blog/qwen2.5-math/",
     "summary": "GITHUB HUGGING FACE MODELSCOPE DISCORD 🚨 Qwen2.5-Math mainly supports solving English and Chinese math problems through CoT and TIR. We do not recommend using this series of models for other tasks. Introduction A month ago, we released the first series of mathematical LLMs - Qwen2-Math - of our...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2024-09-18T16:00:01+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「Qwen2.5-Math」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "reasoning"
+    ],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "Alibaba Qwen",
@@ -509,11 +1082,26 @@
     "date": "2024-08-28",
     "url": "https://qwenlm.github.io/blog/qwen2-vl/",
     "summary": "DEMO GITHUB HUGGING FACE MODELSCOPE API DISCORD After a year’s relentless efforts, today we are thrilled to release Qwen2-VL! Qwen2-VL is the latest version of the vision language models based on Qwen2 in the Qwen model familities. Compared with Qwen-VL, Qwen2-VL has the capabilities of: SoTA...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2024-08-28T16:24:00+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen2-VL」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
   },
   {
     "company": "Alibaba Qwen",
@@ -521,11 +1109,26 @@
     "date": "2024-08-09",
     "url": "https://qwenlm.github.io/blog/qwen2-audio/",
     "summary": "DEMO PAPER GITHUB HUGGING FACE MODELSCOPE DISCORD To achieve the objective of building an AGI system, the model should be capable of understanding information from different modalities. Thanks to the rapid development of large language models, LLMs are now capable of understanding language and...",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2024-08-09T08:18:19+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Qwen2-Audio」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "speech"
+    ],
+    "multimodal": false
   },
   {
     "company": "Hugging Face (Transformers)",
@@ -533,11 +1136,22 @@
     "date": "2026-11-13",
     "url": "https://github.com/huggingface/transformers/releases/tag/v5.23.0",
     "summary": "Release v5.23.0 New Model additions Inkling2 Inkling 2 Small is a multimodal model from Thinking Machines Lab that accepts text and image inputs and generates text outputs, and it is intended for use in English and other languages and across multiple coding languages. Its language backbone has...",
-    "category": "models",
-    "status": "approved",
+    "category": "tool_release",
+    "status": "rejected",
     "published_at": "2026-11-13T14:10:57+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（Release v5.23.0），且 Hugging Face (Transformers) 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1,
+      "note": "人工原标 approved，按规则层判断纠正为 rejected（库/工具版本号，非模型发布）"
+    }
   },
   {
     "company": "Hugging Face (Transformers)",
@@ -545,11 +1159,21 @@
     "date": "2026-11-06",
     "url": "https://github.com/huggingface/transformers/releases/tag/v5.22.2",
     "summary": "Patch release v5.22.2 Some in between patch for security and distributed fixes. See the included commits 🤗 [Distributed] Set device_id only for NCCL ( #50281 ) by @michaelbenayoun and @3outeille Harden our Jinja sandboxing ( #50431 ) by @Rocketknight1 Full Changelog : v5.22.1...v5.22.2",
-    "category": "models",
+    "category": "tool_release",
     "status": "rejected",
     "published_at": "2026-11-06T15:43:27+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（Patch release v5.22.2），且 Hugging Face (Transformers) 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "Hugging Face (Transformers)",
@@ -557,11 +1181,21 @@
     "date": "2026-10-30",
     "url": "https://github.com/huggingface/transformers/releases/tag/v5.22.1",
     "summary": "Patch release v5.22.1 We just had to fix the documentation! ** [Fix] Remove WIP doc for Ml4 ( #50124 ) from @remi-or",
-    "category": "models",
+    "category": "tool_release",
     "status": "rejected",
     "published_at": "2026-10-30T09:36:03+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（Patch release v5.22.1），且 Hugging Face (Transformers) 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "Hugging Face (Transformers)",
@@ -569,11 +1203,22 @@
     "date": "2026-10-29",
     "url": "https://github.com/huggingface/transformers/releases/tag/v5.22.0",
     "summary": "New Models Mistral Large 4 (Le Chonk) Mistral Large 4 is Mistral's largest and most capable model to date: a 1 trillion-parameter natively multimodal Mixture-of-Experts model with 49 billion active parameters per token (52 billion including embeddings and output layers), trained from scratch on...",
-    "category": "models",
-    "status": "approved",
+    "category": "tool_release",
+    "status": "rejected",
     "published_at": "2026-10-29T14:16:58+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.9,
+      "reasons": [
+        "库版本更新（v5.22.0: Mistral Large 4 (Le Chonk)），未提及模型名"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1,
+      "note": "人工原标 approved，按规则层判断纠正为 rejected（库/工具版本号，非模型发布）"
+    }
   },
   {
     "company": "Hugging Face (Transformers)",
@@ -581,11 +1226,21 @@
     "date": "2026-10-29",
     "url": "https://github.com/huggingface/transformers/releases/tag/v5.21.1",
     "summary": "Patch release v5.21.1 ** Fix rope_scaling setter for configs that assign it during init ( #50080 ) We broke remote code loading in vllm, this fixes it sorry everyone!",
-    "category": "models",
+    "category": "tool_release",
     "status": "rejected",
     "published_at": "2026-10-29T08:35:02+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（Patch release v5.21.1），且 Hugging Face (Transformers) 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "Hugging Face (Transformers)",
@@ -593,11 +1248,22 @@
     "date": "2026-10-26",
     "url": "https://github.com/huggingface/transformers/releases/tag/v5.21",
     "summary": "Release v5.21.0 New Model additions MiniCPM-OCR MiniCPM-OCR is a document-understanding model from OpenBMB's MiniCPM-V family. It keeps the MiniCPM-V 4.6 architecture, which pairs a SigLIP vision encoder and a window-attention merger with a Qwen3.5 language model. It is specialized for reading...",
-    "category": "models",
-    "status": "approved",
+    "category": "tool_release",
+    "status": "rejected",
     "published_at": "2026-10-26T18:21:30+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（Release: v5.21.0），且 Hugging Face (Transformers) 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1,
+      "note": "人工原标 approved，按规则层判断纠正为 rejected（库/工具版本号，非模型发布）"
+    }
   },
   {
     "company": "Hugging Face (Transformers)",
@@ -605,11 +1271,21 @@
     "date": "2026-10-19",
     "url": "https://github.com/huggingface/transformers/releases/tag/v5.20.2",
     "summary": "Patch release: v5.20.2 This patch notably solves an issue where some inputs could loose their original type inside prepare_inputs_for_generation in generate , leading to problems with multimodal models. It also fixes some other issues listed on the below commits. It contains the following...",
-    "category": "models",
+    "category": "tool_release",
     "status": "rejected",
     "published_at": "2026-10-19T17:45:37+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（Patch release v5.20.2），且 Hugging Face (Transformers) 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "Hugging Face (Transformers)",
@@ -617,11 +1293,22 @@
     "date": "2026-10-16",
     "url": "https://github.com/huggingface/transformers/releases/tag/v5.20.1",
     "summary": "Release v5.20.1 Special surprise including the new model Beam from Reflection AI 🥳 Beam is a token-efficient, frontier-scale model focused on coding and agentic use cases. It is built for teams that want to run a powerful model on their own hardware, infrastructure, or cloud, and customize it to...",
-    "category": "models",
-    "status": "approved",
+    "category": "tool_release",
+    "status": "rejected",
     "published_at": "2026-10-16T13:02:29+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（Release v5.20.1），且 Hugging Face (Transformers) 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1,
+      "note": "人工原标 approved，按规则层判断纠正为 rejected（库/工具版本号，非模型发布）"
+    }
   },
   {
     "company": "Hugging Face (Transformers)",
@@ -629,11 +1316,22 @@
     "date": "2026-10-15",
     "url": "https://github.com/huggingface/transformers/releases/tag/v5.20.0",
     "summary": "Release v5.20.0 New Model additions Muse Spark Open Muse Spark Open is a multimodal mixture-of-experts model from Meta that takes text, images, audio, and video as input and generates text. It has 816B total parameters (42B active per token) and a context window of up to 1,048,576 tokens shared...",
-    "category": "models",
-    "status": "approved",
+    "category": "tool_release",
+    "status": "rejected",
     "published_at": "2026-10-15T18:05:36+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（Release v5.20.0），且 Hugging Face (Transformers) 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1,
+      "note": "人工原标 approved，按规则层判断纠正为 rejected（库/工具版本号，非模型发布）"
+    }
   },
   {
     "company": "Hugging Face (Transformers)",
@@ -641,11 +1339,22 @@
     "date": "2026-10-06",
     "url": "https://github.com/huggingface/transformers/releases/tag/v5.19.0",
     "summary": "Release v5.19.0 New Model additions EmbeddingGemma2 EmbeddingGemma 2 is a multimodal embedding model from Google built on the Gemma 4 architecture. It encodes text, images, audio, and video, individually or combined in one input, into a shared 768-dimensional vector space for cross-modal...",
-    "category": "models",
-    "status": "approved",
+    "category": "tool_release",
+    "status": "rejected",
     "published_at": "2026-10-06T16:39:23+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（Release v5.19.0），且 Hugging Face (Transformers) 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1,
+      "note": "人工原标 approved，按规则层判断纠正为 rejected（库/工具版本号，非模型发布）"
+    }
   },
   {
     "company": "Ollama",
@@ -653,11 +1362,21 @@
     "date": "2026-11-16",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.17-rc1",
     "summary": "What's Changed Improve ChatGPT CLI restore and graceful restart by @hoyyeva in #19583 cmd/launch: use thinking metadata for OpenCode settings by @hoyyeva in #19409 llm: use mmap for Vulkan integrated GPUs by @dhiltgen in #19640 rpreslar4765/Ollama by @rpreslar4765 in #17163 mlx: support...",
-    "category": "models",
+    "category": "tool_release",
     "status": "rejected",
     "published_at": "2026-11-16T19:02:48+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（v0.40.17），且 Ollama 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "Ollama",
@@ -665,11 +1384,22 @@
     "date": "2026-11-09",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.16",
     "summary": "Ripple Preview Ripple Preview from Ricursive Intelligence is a 65B dense model built for agentic coding. ollama run ripple-preview What's Changed Qwen3.8 Flash Next uses about 27 GiB less memory on Apple silicon ollama launch claude always routes Claude Code to the selected model ollama launch...",
-    "category": "models",
-    "status": "approved",
+    "category": "tool_release",
+    "status": "rejected",
     "published_at": "2026-11-09T23:45:36+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（v0.40.16），且 Ollama 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1,
+      "note": "人工原标 approved，按规则层判断纠正为 rejected（库/工具版本号，非模型发布）"
+    }
   },
   {
     "company": "Ollama",
@@ -677,11 +1407,21 @@
     "date": "2026-11-08",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.16-rc0",
     "summary": "Add the Ripple model, renderer, parser and import registration. Support per-layer NoPE in DFlash drafts. Fuse MLP activation, value blending and attention gating. Add reference fixtures and model/runner regression tests.",
-    "category": "models",
+    "category": "tool_release",
     "status": "rejected",
     "published_at": "2026-11-08T00:36:53+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.9,
+      "reasons": [
+        "库版本更新（v0.40.16-rc0: Add ripple preview support to the MLX runner (#19592)），未提及模型名"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "Ollama",
@@ -689,11 +1429,22 @@
     "date": "2026-11-06",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.15",
     "summary": "MiMo V2.6 Xiaomi MiMo's mimo-v2.6 , a 9B model built for code and agent workflows, is now supported in Ollama. ollama run mimo-v2.6 AutoTrust decision models AutoTrust decision models read text and return choices, yes or no probabilities, and ratings for the questions you supply. The family...",
-    "category": "models",
-    "status": "approved",
+    "category": "tool_release",
+    "status": "rejected",
     "published_at": "2026-11-06T01:47:18+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（v0.40.15），且 Ollama 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1,
+      "note": "人工原标 approved，按规则层判断纠正为 rejected（库/工具版本号，非模型发布）"
+    }
   },
   {
     "company": "Ollama",
@@ -701,11 +1452,21 @@
     "date": "2026-11-05",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.15-rc2",
     "summary": "cmd/launch: add Kimi Code CLI support ( #19506 )",
-    "category": "models",
+    "category": "tool_release",
     "status": "rejected",
     "published_at": "2026-11-05T21:41:21+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（v0.40.15-rc2），且 Ollama 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "Ollama",
@@ -713,11 +1474,21 @@
     "date": "2026-11-03",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.15-rc0",
     "summary": "model: add MiMo V2.6 renderer for Qwen3.5 ( #19400 )",
-    "category": "models",
+    "category": "tool_release",
     "status": "rejected",
     "published_at": "2026-11-03T15:09:06+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（v0.40.15-rc0），且 Ollama 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "Ollama",
@@ -725,95 +1496,202 @@
     "date": "2026-11-03",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.14",
     "summary": "What's Changed ollama launch claude now applies the model's output token limit for Claude Code, so cloud models no longer run into the 128k default cap Cloud web search responses on /api/chat are now decoded correctly, including compressed responses OpenAI-compatible endpoints no longer override...",
-    "category": "models",
+    "category": "tool_release",
     "status": "rejected",
     "published_at": "2026-11-03T06:57:31+00:00",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（v0.40.14），且 Ollama 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "Anthropic",
     "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
-    "date": null,
+    "date": "2026-11-09",
     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
     "summary": "Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
-    "published_at": "",
+    "published_at": "2026-11-09",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「Claude Fable 5.2」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "long_context"
+    ],
+    "linked_model": "anthropic/claude-fable-5.2",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
   },
   {
     "company": "Anthropic",
     "title": "Introducing Claude Haiku 5.5",
-    "date": null,
+    "date": "2026-10-07",
     "url": "https://www.anthropic.com/claude-haiku-5-5",
     "summary": "Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
-    "published_at": "",
+    "published_at": "2026-10-07",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「Claude Haiku 5.5」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "agentic",
+      "long_context"
+    ],
+    "linked_model": "anthropic/claude-haiku-5.5",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
   },
   {
     "company": "Anthropic",
     "title": "Introducing Claude Opus 5.5",
-    "date": null,
+    "date": "2026-08-31",
     "url": "https://www.anthropic.com/claude-opus-5-5",
     "summary": "Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
-    "published_at": "",
+    "published_at": "2026-08-31",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「Claude Opus 5.5」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "agentic",
+      "long_context"
+    ],
+    "linked_model": "anthropic/claude-opus-5.5",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
   },
   {
     "company": "Anthropic",
     "title": "Anthropic launches roadshow for proposed initial public offering",
-    "date": null,
+    "date": "2026-11-10",
     "url": "https://www.anthropic.com/news/roadshow-launch",
     "summary": "",
-    "category": "models",
+    "category": "company_news",
     "status": "rejected",
-    "published_at": "",
+    "published_at": "2026-11-10",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.85,
+      "reasons": [
+        "无模型名，命中公司新闻信号（合作/政策/客户案例）"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "Anthropic",
     "title": "An update on independent evaluators",
-    "date": null,
+    "date": "2026-10-15",
     "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
     "summary": "",
-    "category": "models",
-    "status": "rejected",
-    "published_at": "",
+    "category": "research",
+    "status": "approved",
+    "published_at": "2026-10-15",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "research",
+      "confidence": 0.78,
+      "reasons": [
+        "无模型名，命中研究/论文/评测信号"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1,
+      "note": "原被 backfill 批量 rejected，按四类全收原则改为 approved（进次级视图）"
+    }
   },
   {
     "company": "Anthropic",
     "title": "Introducing the Anthropic Cyber Mission",
-    "date": null,
+    "date": "2026-10-08",
     "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
     "summary": "",
-    "category": "models",
+    "category": "company_news",
     "status": "rejected",
-    "published_at": "",
+    "published_at": "2026-10-08",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.85,
+      "reasons": [
+        "无模型名，命中公司新闻信号（合作/政策/客户案例）"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "Anthropic",
     "title": "2026 Usage Policy update",
-    "date": null,
+    "date": "2026-10-08",
     "url": "https://www.anthropic.com/news/2026-usage-policy-update",
     "summary": "",
-    "category": "models",
+    "category": "company_news",
     "status": "rejected",
-    "published_at": "",
+    "published_at": "2026-10-08",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.85,
+      "reasons": [
+        "无模型名，命中公司新闻信号（合作/政策/客户案例）"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    }
   },
   {
     "company": "Anthropic",
@@ -821,11 +1699,29 @@
     "date": null,
     "url": "https://www.anthropic.com/claude-sonnet-5-5",
     "summary": "",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「Claude Sonnet 5.5」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "long_context"
+    ],
+    "linked_model": "anthropic/claude-sonnet-5.5",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
   },
   {
     "company": "DeepSeek",
@@ -833,11 +1729,22 @@
     "date": null,
     "url": "https://api-docs.deepseek.com/quick_start/pricing",
     "summary": "",
-    "category": "models",
-    "status": "rejected",
+    "category": "api_change",
+    "status": "approved",
     "published_at": "",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "api_change",
+      "confidence": 0.8,
+      "reasons": [
+        "无模型名，命中定价/API 变更信号"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1,
+      "note": "原被 backfill 批量 rejected，按四类全收原则改为 approved（进次级视图）"
+    }
   },
   {
     "company": "DeepSeek",
@@ -845,11 +1752,29 @@
     "date": null,
     "url": "https://api-docs.deepseek.com/news/news1226",
     "summary": "",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「DeepSeek-V3」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "open_weight"
+    ],
+    "linked_model": "deepseek/deepseek-chat",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "DeepSeek",
@@ -857,11 +1782,30 @@
     "date": "2026-10-17",
     "url": "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1017-update",
     "summary": "",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2026-10-17",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「DeepSeek-V4.1-Flash-1017」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "long_context",
+      "open_weight"
+    ],
+    "linked_model": "deepseek/deepseek-v4.1-flash-1017",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
   },
   {
     "company": "DeepSeek",
@@ -869,11 +1813,30 @@
     "date": "2026-09-10",
     "url": "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-release",
     "summary": "",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2026-09-10",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「DeepSeek-V4.1」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "long_context",
+      "open_weight"
+    ],
+    "linked_model": "deepseek/deepseek-v4.1-flash",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
   },
   {
     "company": "DeepSeek",
@@ -881,11 +1844,31 @@
     "date": "2026-08-21",
     "url": "https://api-docs.deepseek.com/updates/#deepseek-v4-flash-vision-exp-release",
     "summary": "",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2026-08-21",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「DeepSeek-V4」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "agentic",
+      "long_context",
+      "open_weight"
+    ],
+    "linked_model": "deepseek/deepseek-v4-flash-vision-exp",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
   },
   {
     "company": "DeepSeek",
@@ -893,11 +1876,30 @@
     "date": "2026-08-13",
     "url": "https://api-docs.deepseek.com/updates/#deepseek-v4-pro-update",
     "summary": "",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2026-08-13",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「DeepSeek-V4」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "long_context",
+      "open_weight"
+    ],
+    "linked_model": "deepseek/deepseek-v4-pro",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "DeepSeek",
@@ -905,11 +1907,30 @@
     "date": "2026-07-31",
     "url": "https://api-docs.deepseek.com/updates/#deepseek-v4-flash-update",
     "summary": "",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2026-07-31",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「DeepSeek-V4」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "long_context",
+      "open_weight"
+    ],
+    "linked_model": "deepseek/deepseek-v4-flash",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "DeepSeek",
@@ -917,11 +1938,30 @@
     "date": "2024-09-05",
     "url": "https://api-docs.deepseek.com/updates/#deepseek-coder--deepseek-chat-upgraded-to-deepseek-v25-model",
     "summary": "",
-    "category": "models",
+    "category": "model_release",
     "status": "approved",
     "published_at": "2024-09-05",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「deepseek-coder」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:34+08:00",
+      "rule_version": 1,
+      "note": "补齐模型名正则后重判为模型发布"
+    },
+    "model_tags": [
+      "open_weight"
+    ],
+    "linked_model": "deepseek/deepseek-chat",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
   },
   {
     "company": "DeepSeek",
@@ -929,10 +1969,1852 @@
     "date": "2024-08-02",
     "url": "https://api-docs.deepseek.com/updates/#api-launches-context-caching-on-disk-technology",
     "summary": "",
-    "category": "models",
-    "status": "rejected",
+    "category": "api_change",
+    "status": "approved",
     "published_at": "2024-08-02",
     "detected_at": "2026-11-18T01:28:24+08:00",
-    "backfill": true
+    "backfill": true,
+    "agent": {
+      "category": "api_change",
+      "confidence": 0.8,
+      "reasons": [
+        "无模型名，命中定价/API 变更信号"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:19:11+08:00",
+      "rule_version": 1,
+      "note": "原被 backfill 批量 rejected，按四类全收原则改为 approved（进次级视图）"
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "The demand for frontier intelligence",
+    "date": "2026-12-02",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "category": "research",
+    "status": "approved",
+    "published_at": "2026-12-02T20:00:00+00:00",
+    "detected_at": "2026-12-04T15:21:56+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "research",
+      "confidence": 0.78,
+      "reasons": [
+        "无模型名，命中研究/论文/评测信号"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "date": "2026-12-02",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "2026-12-02T01:05:00+00:00",
+    "detected_at": "2026-12-04T15:21:56+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.72,
+      "reasons": [
+        "标题含模型名「dots」，但整体是公司新闻语境"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:39:31+08:00",
+      "rule_version": 2
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "Momentic builds software tests that adapt as products change",
+    "date": "2026-12-02",
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "detected_at": "2026-12-04T15:21:56+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.88,
+      "reasons": [
+        "标题是客户案例句式（某公司用模型做成了什么），不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T18:32:45+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "Bringing dots to more people in ChatGPT",
+    "date": "2026-12-02",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "detected_at": "2026-12-04T15:21:56+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.88,
+      "reasons": [
+        "标题是客户案例句式（某公司用模型做成了什么），不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T18:32:45+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "date": "2026-11-24",
+    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+    "category": "research",
+    "status": "approved",
+    "published_at": "2026-11-24T13:00:00+00:00",
+    "detected_at": "2026-12-04T15:21:56+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "research",
+      "confidence": 0.82,
+      "reasons": [
+        "标题描述模型能力展示/研究成果，非发布公告"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "date": "2026-11-24",
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "2026-11-24T00:00:00+00:00",
+    "detected_at": "2026-12-04T15:21:56+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.88,
+      "reasons": [
+        "标题是客户案例句式（某公司用模型做成了什么），不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "Richpanel helps companies automate 50% of support in 30 days",
+    "date": "2026-11-23",
+    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+    "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "2026-11-23T08:00:00+00:00",
+    "detected_at": "2026-12-04T15:21:56+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.88,
+      "reasons": [
+        "标题是客户案例句式（某公司用模型做成了什么），不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T18:32:45+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "Perplexity and Intelligence",
+    "date": "2026-11-22",
+    "url": "https://openai.com/index/perplexity-and-intelligence",
+    "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
+    "category": "research",
+    "status": "approved",
+    "published_at": "2026-11-22T00:00:00+00:00",
+    "detected_at": "2026-12-04T15:21:56+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "research",
+      "confidence": 0.78,
+      "reasons": [
+        "无模型名，命中研究/论文/评测信号"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "Combatting adversarial distillation",
+    "date": "2026-11-20",
+    "url": "https://openai.com/index/combatting-adversarial-distillation",
+    "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-11-20T10:00:00+00:00",
+    "detected_at": "2026-12-04T15:21:56+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T18:34:02+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+    "date": "2026-11-20",
+    "url": "https://openai.com/business/customer-stories/hebbia",
+    "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "2026-11-20T00:00:00+00:00",
+    "detected_at": "2026-12-04T15:21:56+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.88,
+      "reasons": [
+        "标题是客户案例句式（某公司用模型做成了什么），不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "Can AI help scientists identify promising drug candidates?",
+    "date": "2026-11-20",
+    "url": "https://openai.com/index/introducing-medchembench",
+    "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
+    "category": "research",
+    "status": "approved",
+    "published_at": "2026-11-20T00:00:00+00:00",
+    "detected_at": "2026-12-04T15:21:56+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "research",
+      "confidence": 0.82,
+      "reasons": [
+        "标题描述模型能力展示/研究成果，非发布公告"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+    "date": "2026-11-19",
+    "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+    "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
+    "category": "model_release",
+    "status": "pending",
+    "published_at": "2026-11-19T08:00:00+00:00",
+    "detected_at": "2026-12-04T15:21:56+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.45,
+      "reasons": [
+        "仅摘要提及模型「Codex-powered」，标题无模型名，需人工确认"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T18:34:02+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "Try ChatGPT (opens in a new window)",
+    "date": null,
+    "url": "https://chatgpt.com/",
+    "summary": "",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "",
+    "detected_at": "2026-12-04T15:21:58+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.97,
+      "reasons": [
+        "标题「Try ChatGPT (opens in a new window)」是网页导航/页脚元素，非内容条目"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "Bringing dots to more people in ChatGPT Product Dec 2, 2026",
+    "date": "2026-11-17",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "summary": "",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "2026-11-17",
+    "detected_at": "2026-12-04T15:21:58+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.88,
+      "reasons": [
+        "标题是客户案例句式（某公司用模型做成了什么），不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T18:32:45+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities Science Nov 24, 2026",
+    "date": "2026-11-24",
+    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+    "summary": "",
+    "category": "research",
+    "status": "approved",
+    "published_at": "2026-11-24",
+    "detected_at": "2026-12-04T15:21:58+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "research",
+      "confidence": 0.82,
+      "reasons": [
+        "标题描述模型能力展示/研究成果，非发布公告"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "ChatGPT Business (opens in a new window)",
+    "date": null,
+    "url": "https://chatgpt.com/business/",
+    "summary": "",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "",
+    "detected_at": "2026-12-04T15:21:58+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.97,
+      "reasons": [
+        "标题「ChatGPT Business (opens in a new window)」是网页导航/页脚元素，非内容条目"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "ChatGPT Enterprise (opens in a new window)",
+    "date": null,
+    "url": "https://chatgpt.com/business/enterprise/",
+    "summary": "",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "",
+    "detected_at": "2026-12-04T15:21:58+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.97,
+      "reasons": [
+        "标题「ChatGPT Enterprise (opens in a new window)」是网页导航/页脚元素，非内容条目"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "ChatGPT for Education (opens in a new window)",
+    "date": null,
+    "url": "https://chatgpt.com/business/education/",
+    "summary": "",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "",
+    "detected_at": "2026-12-04T15:21:58+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.97,
+      "reasons": [
+        "标题「ChatGPT for Education (opens in a new window)」是网页导航/页脚元素，非内容条目"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "Models (opens in a new window)",
+    "date": null,
+    "url": "https://developers.openai.com/api/docs/models",
+    "summary": "",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "",
+    "detected_at": "2026-12-04T15:21:58+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.97,
+      "reasons": [
+        "标题「Models (opens in a new window)」是网页导航/页脚元素，非内容条目"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Introducing Gemini 4 Neon",
+    "date": "2026-11-18",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-11-18T21:35:43+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「Gemini 4」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "agentic",
+      "long_context"
+    ],
+    "linked_model": "google/gemini-4-neon",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+    "date": "2026-11-18",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-11-18T21:35:43+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「Gemini 4」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "translate",
+      "realtime"
+    ],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Genie 4 is now available",
+    "date": "2026-11-18",
+    "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-11-18T18:13:42+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「Genie 4」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "world_model"
+    ],
+    "multimodal": false
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Introducing Gemini 4 Hydrogen",
+    "date": "2026-11-12",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-11-12T18:00:50+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「Gemini 4」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "agentic",
+      "long_context"
+    ],
+    "linked_model": "google/gemini-4-hydrogen",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Gemini 4 Carbon is now available",
+    "date": "2026-11-10",
+    "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-11-10T16:03:47+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「Gemini 4」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "agentic",
+      "long_context"
+    ],
+    "linked_model": "google/gemini-4-carbon",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+    "date": "2026-11-10",
+    "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+    "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-11-10T12:02:28+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「AlphaProof」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "code",
+      "agentic"
+    ],
+    "model_types": [
+      "other"
+    ],
+    "multimodal": false
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Opening the datasets behind our AI weather models",
+    "date": "2026-11-10",
+    "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+    "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+    "category": "research",
+    "status": "approved",
+    "published_at": "2026-11-10T11:13:04+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "research",
+      "confidence": 0.82,
+      "reasons": [
+        "标题描述模型能力展示/研究成果，非发布公告"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+    "date": "2026-11-09",
+    "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+    "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-11-09T19:51:47+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Gemini Robotics」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "safety"
+    ],
+    "model_types": [
+      "robotics"
+    ],
+    "multimodal": false
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+    "date": "2026-11-05",
+    "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-11-05T17:05:16+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Gemini Omni」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "linked_model": "google/gemini-omni-1.2-flash",
+    "model_types": [
+      "video_gen",
+      "llm"
+    ],
+    "multimodal": true
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Gemini 4 Carbon: Our next frontier model",
+    "date": "2026-10-28",
+    "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-10-28T17:00:58+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Gemini 4」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "agentic",
+      "long_context"
+    ],
+    "linked_model": "google/gemini-4-carbon",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Genie 4: A new generation of world simulation",
+    "date": "2026-10-27",
+    "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+    "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-10-27T16:01:38+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Genie 4」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "realtime"
+    ],
+    "model_types": [
+      "world_model"
+    ],
+    "multimodal": false
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+    "date": "2026-10-14",
+    "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+    "summary": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "2026-10-14T02:00:14+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.85,
+      "reasons": [
+        "无模型名，命中公司新闻信号（合作/政策/客户案例）"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Developing Gemini 4 Argon responsibly and safely",
+    "date": "2026-10-13",
+    "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
+    "summary": "",
+    "category": "model_release",
+    "status": "pending",
+    "published_at": "2026-10-13T19:43:07+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.55,
+      "reasons": [
+        "标题含模型名「Gemini 4」，但无明确发布动词，需人工确认"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T18:34:02+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Gemini 4 Argon for Robotics",
+    "date": "2026-10-13",
+    "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-10-13T16:01:58+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Gemini 4」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "agentic",
+      "long_context"
+    ],
+    "linked_model": "google/gemini-4-argon",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Gemini 4 Argon: Built to solve your hardest problems",
+    "date": "2026-10-13",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-10-13T16:01:52+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Gemini 4」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "agentic",
+      "long_context"
+    ],
+    "linked_model": "google/gemini-4-argon",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+    "date": "2026-10-06",
+    "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-10-06T19:57:04+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「EmbeddingGemma」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "embedding"
+    ],
+    "multimodal": true
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Gemini 4 Argon: our next era of frontier intelligence",
+    "date": "2026-09-30",
+    "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-09-30T20:01:45+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Gemini 4」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "agentic",
+      "long_context"
+    ],
+    "linked_model": "google/gemini-4-argon",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Introducing SynthID Bio",
+    "date": "2026-09-30",
+    "url": "https://deepmind.google/blog/introducing-synthid-bio/",
+    "summary": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
+    "category": "research",
+    "status": "approved",
+    "published_at": "2026-09-30T15:03:07+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "research",
+      "confidence": 0.78,
+      "reasons": [
+        "无模型名，命中研究/论文/评测信号"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Introducing Gemini 3.8 Live with Live Avatar",
+    "date": "2026-09-24",
+    "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-09-24T16:20:39+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「Gemini 3.8」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "realtime"
+    ],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Advancing Private AI Compute with secure, server-side memory",
+    "date": "2026-09-23",
+    "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
+    "summary": "Introducing private, server-side memory to Private AI Compute for personal AI.",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-09-23T16:00:57+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T18:34:02+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google DeepMind",
+    "title": "Gemini 3.8 text-to-speech says hello",
+    "date": "2026-09-23",
+    "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-09-23T15:25:14+00:00",
+    "detected_at": "2026-12-04T15:22:01+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Gemini 3.8」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "speech"
+    ],
+    "multimodal": false
+  },
+  {
+    "company": "Google AI",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "date": "2026-12-03",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "summary": "Mid-conversation instruction and tool changes preview",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-12-03T18:00:00+00:00",
+    "detected_at": "2026-12-04T15:22:05+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T18:34:02+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google AI",
+    "title": "The latest AI news we announced in November 2026",
+    "date": "2026-12-03",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-12-03T17:00:00+00:00",
+    "detected_at": "2026-12-04T15:22:05+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T18:34:02+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google AI",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "date": "2026-12-03",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-12-03T14:00:00+00:00",
+    "detected_at": "2026-12-04T15:22:05+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T18:34:02+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google AI",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "date": "2026-11-30",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-11-30T15:00:00+00:00",
+    "detected_at": "2026-12-04T15:22:05+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T18:34:02+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google AI",
+    "title": "How Gemini is changing the game for Golden State's organization and fans.",
+    "date": "2026-11-24",
+    "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+    "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "2026-11-24T16:00:00+00:00",
+    "detected_at": "2026-12-04T15:22:05+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.85,
+      "reasons": [
+        "无模型名，命中公司新闻信号（合作/政策/客户案例）"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google AI",
+    "title": "Introducing Tool Retrieval in the Gemini API",
+    "date": "2026-11-19",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+    "summary": "Gemini spark on a space background",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-11-19T18:00:00+00:00",
+    "detected_at": "2026-12-04T15:22:05+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T18:34:02+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google AI",
+    "title": "The Gemini app is now available on lower-memory Android devices.",
+    "date": "2026-11-18",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+    "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-11-18T17:00:00+00:00",
+    "detected_at": "2026-12-04T15:22:05+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T18:34:02+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google AI",
+    "title": "Put Gemini to work for you",
+    "date": "2026-11-17",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+    "summary": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-11-17T17:00:00+00:00",
+    "detected_at": "2026-12-04T15:22:05+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T18:34:02+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google AI",
+    "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+    "date": "2026-11-12",
+    "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+    "summary": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "2026-11-12T18:00:00+00:00",
+    "detected_at": "2026-12-04T15:22:05+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.85,
+      "reasons": [
+        "标题是产品集成公告（模型进入已有产品），不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T17:35:10+08:00",
+      "rule_version": 4
+    }
+  },
+  {
+    "company": "Google AI",
+    "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+    "date": "2026-11-11",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+    "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-11-11T18:00:00+00:00",
+    "detected_at": "2026-12-04T15:22:05+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.8,
+      "reasons": [
+        "摘要明确声明由模型「Gemini Decision」驱动，属于该模型的发布公告"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T18:34:02+08:00",
+      "rule_version": 1
+    },
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true,
+    "model_tags": []
+  },
+  {
+    "company": "Google AI",
+    "title": "Gemini Intelligence: New features, on more devices",
+    "date": "2026-11-10",
+    "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
+    "summary": "A man speaks into a phone. Text on the screen reads 'Gemini Intelligence'",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-11-10T19:00:00+00:00",
+    "detected_at": "2026-12-04T15:22:05+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T18:34:02+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google AI",
+    "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+    "date": "2026-11-10",
+    "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+    "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "2026-11-10T14:00:00+00:00",
+    "detected_at": "2026-12-04T15:22:05+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.85,
+      "reasons": [
+        "无模型名，命中公司新闻信号（合作/政策/客户案例）"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google AI",
+    "title": "Google Cloud launches Gemini for healthcare.",
+    "date": "2026-11-10",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
+    "summary": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "2026-11-10T13:00:00+00:00",
+    "detected_at": "2026-12-04T15:22:05+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.85,
+      "reasons": [
+        "无模型名，命中公司新闻信号（合作/政策/客户案例）"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Google AI",
+    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+    "date": "2026-11-05",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+    "summary": "Text \"Gemini Introducing Gemini Omni 1.2 Flash\" surroudned by images of a beehive, animals in conversation, a squid, and a woman walking down a street",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-11-05T17:00:00+00:00",
+    "detected_at": "2026-12-04T15:22:05+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Gemini Omni」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "linked_model": "google/gemini-omni-1.2-flash",
+    "model_types": [
+      "video_gen",
+      "llm"
+    ],
+    "multimodal": true
+  },
+  {
+    "company": "Hugging Face (Transformers)",
+    "title": "Release v5.26.0",
+    "date": "2026-12-04",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+    "summary": "New Model additions Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, Qwen4ForCausalLM handles text generation, and Qwen4ForConditionalGeneration handles image and...",
+    "category": "tool_release",
+    "status": "rejected",
+    "published_at": "2026-12-04T02:09:29+00:00",
+    "detected_at": "2026-12-04T15:24:55+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（Release v5.26.0），且 Hugging Face (Transformers) 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Hugging Face (Transformers)",
+    "title": "Patch release v5.25.1",
+    "date": "2026-12-02",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+    "summary": "Patch release v5.25.1 A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below: Honor tokenizer-configured control-token sanitization in chat templates ( #51599 ) by @younggyoseo Fix Gemma 4 per-layer inputs under tensor parallelism ( #51566 ) by @dacorvo...",
+    "category": "tool_release",
+    "status": "rejected",
+    "published_at": "2026-12-02T17:30:34+00:00",
+    "detected_at": "2026-12-04T15:24:55+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（Patch release v5.25.1），且 Hugging Face (Transformers) 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Hugging Face (Transformers)",
+    "title": "Release v5.25.0",
+    "date": "2026-12-01",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+    "summary": "Release v5.25.0 New Model additions Ergo Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55...",
+    "category": "tool_release",
+    "status": "rejected",
+    "published_at": "2026-12-01T18:05:19+00:00",
+    "detected_at": "2026-12-04T15:24:55+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（Release v5.25.0），且 Hugging Face (Transformers) 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Hugging Face (Transformers)",
+    "title": "Patch release v5.24.1",
+    "date": "2026-11-24",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.1",
+    "summary": "Patch release v5.24.1 A patch to fix a bunch of stuff for vLLM, a few distributed issues, and some model fixes (llama4, dory); see the full list vLLM related Fix backward compatibility of the cache rename for remote code ( #51085 ) by @hmellor Restore modeling_attn_mask_utils for remote code...",
+    "category": "tool_release",
+    "status": "rejected",
+    "published_at": "2026-11-24T16:13:08+00:00",
+    "detected_at": "2026-12-04T15:24:55+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（Patch release v5.24.1），且 Hugging Face (Transformers) 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Hugging Face (Transformers)",
+    "title": "Release v5.24.0",
+    "date": "2026-11-21",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
+    "summary": "Release v5.24.0 New Model additions Inkling 2 Mini Inkling 2 Mini is a multimodal model from Thinking Machines Lab that accepts text and image inputs and generates text outputs. It is a smaller sibling of Inkling 2 Small, added in v5.23.0. It has 24 decoder layers instead of 48, and compensates...",
+    "category": "tool_release",
+    "status": "rejected",
+    "published_at": "2026-11-21T12:43:39+00:00",
+    "detected_at": "2026-12-04T15:24:55+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（Release v5.24.0），且 Hugging Face (Transformers) 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Ollama",
+    "title": "v0.40.21",
+    "date": "2026-12-04",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+    "summary": "Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. What's Changed build: add sm120 to cuda woa preset by @sarahwu185 in #20138 llama.cpp: version bump b12973 by @dhiltgen in #20145 docs: document licenses field in show api by @mintlify [bot] in #20125 New Contributors @mintlify [bot]...",
+    "category": "tool_release",
+    "status": "rejected",
+    "published_at": "2026-12-04T05:22:25+00:00",
+    "detected_at": "2026-12-04T15:25:40+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（v0.40.21），且 Ollama 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Ollama",
+    "title": "v0.40.20",
+    "date": "2026-12-04",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+    "summary": "Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. ollama run medgemma2 Molmo 3 Molmo 3 is Ai2's open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial understanding, with...",
+    "category": "tool_release",
+    "status": "rejected",
+    "published_at": "2026-12-04T01:22:45+00:00",
+    "detected_at": "2026-12-04T15:25:40+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（v0.40.20），且 Ollama 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Ollama",
+    "title": "v0.40.20-rc2",
+    "date": "2026-12-03",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc2",
+    "summary": "Add molmo3 model to MLX ( #20126 )",
+    "category": "tool_release",
+    "status": "rejected",
+    "published_at": "2026-12-03T16:46:00+00:00",
+    "detected_at": "2026-12-04T15:25:40+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（v0.40.20-rc2），且 Ollama 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Ollama",
+    "title": "v0.40.18",
+    "date": "2026-11-24",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18",
+    "summary": "What's Changed mlx: fuse Inkling residual mixing on Metal by @dhiltgen in #19808 mlxrunner: share tensor helpers and model setup across architectures by @jaingaurav in #19805 llama.cpp: version bump b12651 + remove jetpack5 support by @pdevine in #19865 inkling2: faster Metal decode, prefill and...",
+    "category": "tool_release",
+    "status": "rejected",
+    "published_at": "2026-11-24T08:27:44+00:00",
+    "detected_at": "2026-12-04T15:25:40+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "tool_release",
+      "confidence": 0.95,
+      "reasons": [
+        "标题是纯版本号（v0.40.18），且 Ollama 是库/工具源，不是模型发布"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Anthropic",
+    "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of...",
+    "date": "2026-11-20",
+    "url": "https://www.anthropic.com/news/ipo-close",
+    "summary": "",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-11-20",
+    "detected_at": "2026-12-04T15:25:44+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T18:34:02+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "DeepSeek",
+    "title": "update and adjust API pricing",
+    "date": null,
+    "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+    "summary": "",
+    "category": "api_change",
+    "status": "approved",
+    "published_at": "",
+    "detected_at": "2026-12-04T15:25:47+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "api_change",
+      "confidence": 0.8,
+      "reasons": [
+        "无模型名，命中定价/API 变更信号"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "DeepSeek",
+    "title": "introducing DeepSeek-V3",
+    "date": null,
+    "url": "https://api-docs.deepseek.com/news/news1226/",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "",
+    "detected_at": "2026-12-04T15:25:47+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.92,
+      "reasons": [
+        "标题含模型名「DeepSeek-V3」+ 发布动词"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "open_weight"
+    ],
+    "linked_model": "deepseek/deepseek-chat",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
+  },
+  {
+    "company": "DeepSeek",
+    "title": "Context Caching is Available 2024/08/02",
+    "date": null,
+    "url": "https://api-docs.deepseek.com/news/news0802/",
+    "summary": "",
+    "category": "api_change",
+    "status": "approved",
+    "published_at": "",
+    "detected_at": "2026-12-04T15:25:47+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "api_change",
+      "confidence": 0.8,
+      "reasons": [
+        "无模型名，命中定价/API 变更信号"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Zhipu AI",
+    "title": "GLM-4-Air-250414（高性价比版）",
+    "date": null,
+    "url": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "",
+    "detected_at": "2026-12-04T15:26:33+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「GLM-4-Air-250414」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
+  },
+  {
+    "company": "Zhipu AI",
+    "title": "GLM-4-Flash-250414（免费版）",
+    "date": null,
+    "url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4-flash-250414",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "",
+    "detected_at": "2026-12-04T15:26:33+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「GLM-4-Flash-250414」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": false
+  },
+  {
+    "company": "Moonshot AI",
+    "title": "Kimi K3.1 Pro",
+    "date": "2026-10-24",
+    "url": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+    "summary": "2026-10-24",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-10-24",
+    "detected_at": "2026-12-04T15:26:35+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「Kimi K3.1」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "long_context",
+      "open_weight"
+    ],
+    "linked_model": "moonshotai/kimi-k3.1-pro",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
+  },
+  {
+    "company": "Moonshot AI",
+    "title": "Kimi K3",
+    "date": "2026-07-31",
+    "url": "https://www.kimi.com/en/blog/kimi-k3",
+    "summary": "2026-07-16",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "2026-07-31",
+    "detected_at": "2026-12-04T15:26:35+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.97,
+      "reasons": [
+        "标题「Kimi K3」是网页导航/页脚元素，非内容条目"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "MiniMax",
+    "title": "MiniMax M3.1 Flash NEW",
+    "date": "2026-10-19",
+    "url": "https://www.minimax.cn/blog/minimax-m31f",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-10-19",
+    "detected_at": "2026-12-04T15:26:38+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「MiniMax M3.1」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [
+      "agentic",
+      "long_context",
+      "open_weight"
+    ],
+    "linked_model": "minimax/minimax-m3.1-flash",
+    "model_types": [
+      "llm"
+    ],
+    "multimodal": true
+  },
+  {
+    "company": "MiniMax",
+    "title": "MiniMax H3 Image NEW",
+    "date": "2026-11-10",
+    "url": "https://www.minimax.cn/blog/minimax-h3-image",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-11-10",
+    "detected_at": "2026-12-04T15:26:38+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.82,
+      "reasons": [
+        "标题以模型名「MiniMax H3」开头，符合发布公告惯例"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "image_gen"
+    ],
+    "multimodal": false
+  },
+  {
+    "company": "MiniMax",
+    "title": "MiniMax Speech 2.8 NEW",
+    "date": "2026-01-23",
+    "url": "https://www.minimax.cn/news/minimax-speech-28",
+    "summary": "",
+    "category": "model_release",
+    "status": "approved",
+    "published_at": "2026-01-23",
+    "detected_at": "2026-12-04T15:26:38+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.8,
+      "reasons": [
+        "标题几乎只由模型名「Speech 2.8」构成，符合模型目录式发布公告"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T15:28:14+08:00",
+      "rule_version": 1
+    },
+    "model_tags": [],
+    "model_types": [
+      "speech"
+    ],
+    "multimodal": false
+  },
+  {
+    "company": "Baidu ERNIE",
+    "title": "百度千帆·大模型服务及Agent开发平台",
+    "date": "2026-12-03",
+    "url": "https://cloud.baidu.com/doc/qianfan/index.html",
+    "summary": "",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-12-03",
+    "detected_at": "2026-12-04T15:26:40+08:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T18:34:02+08:00",
+      "rule_version": 1
+    }
   }
 ]

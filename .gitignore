@@ -2,3 +2,12 @@ node_modules/
 .next/
 __pycache__/
 *.zip
+
+# 备份文件（数据迁移时产生）
+data/*.bak
+data/*.bak2
+*.tmp
+
+# 本地截图
+screenshots/
+.screenshots/

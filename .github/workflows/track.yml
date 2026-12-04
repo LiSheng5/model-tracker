@@ -1,0 +1,116 @@
+name: model-tracker
+
+# 无人值守的守夜人：定时抓取 -> agent 分类 -> 提交回仓库。
+# 网站（Vercel）直接读仓库里的 JSON，所以这里提交成功即上线。
+
+on:
+  schedule:
+    # 每 4 小时一次。AI 公司发布不挑时间，但太频繁没意义。
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+    inputs:
+      force_reclassify:
+        description: "重跑全部记录的分类（不只是 pending）"
+        type: boolean
+        default: false
+
+concurrency:
+  # 同一时间只跑一个，避免两个 workflow 同时写 releases.json 打架
+  group: model-tracker
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch release events (monitor.py)
+        # 抓官方博客 / RSS，产出 pending 记录
+        run: python monitor.py
+
+      - name: Fetch structured model catalog (catalog.py)
+        # 抓 OpenRouter，产出 models.json（上下文/定价/开源/模态）
+        run: python catalog.py
+
+      - name: Run review agent (agent.py)
+        # 核心决策点：读 pending，分类并按置信度分流
+        run: python agent.py
+
+      - name: Classify model types (taxonomy.py)
+        # 在 agent 之后跑：agent 决定「是不是模型发布」，
+        # taxonomy 决定「是什么类型的模型」，且需要 models.json 已更新才能借用权威分类
+        run: python taxonomy.py
+
+      - name: Show summary
+        if: always()
+        run: |
+          echo "─── 数据现状 ───"
+          python - <<'PY'
+          import json, collections, pathlib
+          for name in ("releases.json", "models.json"):
+              p = pathlib.Path("data") / name
+              if not p.exists():
+                  print(f"{name}: 缺失")
+                  continue
+              data = json.loads(p.read_text(encoding="utf-8"))
+              if name == "releases.json":
+                  status = collections.Counter(r.get("status") for r in data)
+                  cat = collections.Counter(r.get("category") for r in data)
+                  print(f"releases.json: {len(data)} 条  {dict(status)}")
+                  print(f"  分类: {dict(cat)}")
+                  mtype = collections.Counter(
+                      r.get("model_type") for r in data
+                      if r.get("category") == "model_release" and r.get("status") == "approved"
+                  )
+                  print(f"  模型类型: {dict(mtype)}")
+              else:
+                  models = data.get("models", [])
+                  print(f"models.json: {len(models)} 个模型")
+                  mtype = collections.Counter(m.get("type") for m in models)
+                  print(f"  模型类型: {dict(mtype)}")
+                  pend = [r for r in json.loads((pathlib.Path('data')/'releases.json').read_text(encoding='utf-8')) if r.get('status')=='pending']
+                  print(f"  待人工审核: {len(pend)} 条")
+          PY
+
+      - name: Commit changes
+        id: commit
+        run: |
+          git config user.name  "model-tracker bot"
+          git config user.email "actions@github.com"
+          # data/ 下有变化才提交，避免空跑刷 commit
+          if git diff --quiet -- data/; then
+            echo "无数据变化，跳过提交"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git add data/
+          git commit -m "chore(data): 自动更新模型发布与目录 $(date -u +%Y-%m-%dT%H:%MZ)"
+          # 有人抢先推送时先 rebase 再推，避免 non-fast-forward 失败
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Upload run log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: monitor-log
+          path: logs/
+          retention-days: 14

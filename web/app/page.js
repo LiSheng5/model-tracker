@@ -1,26 +1,335 @@
 import Link from "next/link";
-import ReleaseItem from "../components/ReleaseItem";
-import { getTimeline } from "../lib/data";
+import {
+  OPENNESS_LABEL,
+  formatContext,
+  formatPrice,
+  getModelsFiltered,
+  getStats,
+  getTypeStats,
+  getVendors,
+  isMultimodal,
+  isNew,
+  modelTypes,
+  opennessOf,
+  tagLabel,
+  typeShort,
+} from "../lib/data";
+import { buildHref, parseQuery } from "../lib/query";
+import VendorPicker from "../components/VendorPicker";
+import SavedVendorTags from "../components/SavedVendorTags";
 
 export const dynamic = "force-dynamic";
 
-export default function HomePage() {
-  const items = getTimeline().slice(0, 20);
+const RANGES = [
+  { key: "week", label: "7 天" },
+  { key: "month", label: "30 天" },
+  { key: "quarter", label: "90 天" },
+  { key: "all", label: "全部" },
+];
+
+const SORTS = [
+  { key: "new", label: "最新" },
+  { key: "context", label: "上下文" },
+  { key: "price", label: "价格" },
+];
+
+const OPENNESS = [
+  { key: "all", label: "全部" },
+  { key: "open", label: "开源" },
+  { key: "notyet", label: "未开源" },
+];
+
+const MODALITIES = [
+  { key: "", label: "全部" },
+  { key: "text", label: "文本" },
+  { key: "image", label: "图像" },
+  { key: "video", label: "视频" },
+  { key: "audio", label: "音频" },
+];
+
+// 多模态是能力维度而非品类 —— 一个模型看了图它还是语言模型，
+// 所以单独筛，不和类型混在一起。
+const MULTIMODAL = [
+  { key: "", label: "全部" },
+  { key: "yes", label: "多模态" },
+  { key: "no", label: "纯文本" },
+];
+
+/** 表单提交时要带上的当前条件（搜索框只负责 q）。 */
+function hiddenInputs(current) {
+  const fields = [
+    ["vendors", (current.vendors || []).join(",")],
+    ["type", current.type],
+    ["tag", current.tag],
+    ["openness", current.openness !== "all" ? current.openness : ""],
+    ["modality", current.modality],
+    ["multimodal", current.multimodal],
+    ["range", current.range !== "all" ? current.range : ""],
+    ["sort", current.sort !== "new" ? current.sort : ""],
+  ];
+  return fields
+    .filter(([, value]) => value)
+    .map(([name, value]) => <input key={name} type="hidden" name={name} value={value} />);
+}
+
+export default async function HomePage({ searchParams }) {
+  const sp = await searchParams;
+  const current = parseQuery(sp);
+
+  const vendors = getVendors();
+  const typeStats = getTypeStats();
+  const stats = getStats();
+  const items = getModelsFiltered(current);
+  const activeType = typeStats.find((t) => t.key === current.type);
+  const counts = Object.fromEntries(vendors.map((v) => [v.key, v.models]));
+  const selectedNames = vendors
+    .filter((v) => current.vendors.includes(v.key))
+    .map((v) => v.name);
 
   return (
     <>
-      <h1 className="page-title">大模型 · 最新动态</h1>
-      <p className="page-sub">
-        <Link href="/models">查看完整时间线 →</Link>
-      </p>
-      <div className="timeline">
-        {items.length === 0 ? (
-          <p className="empty">暂无已审核通过的动态。</p>
-        ) : (
-          items.map((item) => (
-            <ReleaseItem key={item.release.url || item.release.title} item={item} />
-          ))
-        )}
+      <div className="page-head">
+        <h1 className="page-title">模型目录</h1>
+        <p className="page-sub">
+          {items.length} 个模型 · {stats.vendors} 家厂商 · 结构化元数据来自 OpenRouter
+          API，含上下文长度、定价、权重开放状态与模态。
+        </p>
+      </div>
+
+      {/* 类型是主维度：按类型筛比按厂商筛更贴近「最近有什么新东西」的意图。
+          末尾是用户自己存的厂商组合标签。 */}
+      <div className="typebar">
+        <Link
+          href={buildHref(current, { type: "", tag: "" })}
+          className={`type-chip ${!current.type ? "active" : ""}`}
+        >
+          <span className="type-name">全部类型</span>
+          <span className="type-count">{stats.totalModels}</span>
+        </Link>
+        {typeStats.map((t) => (
+          <Link
+            key={t.key}
+            href={buildHref(current, { type: t.key, tag: "" })}
+            className={`type-chip ${current.type === t.key ? "active" : ""}`}
+            title={t.desc}
+          >
+            <span className="type-name">{t.label}</span>
+            <span className="type-count">{t.models}</span>
+          </Link>
+        ))}
+        <SavedVendorTags current={current} counts={counts} />
+      </div>
+
+      {activeType && (
+        <p className="type-desc">
+          <strong>{activeType.label}</strong>：{activeType.desc}
+          {activeType.multimodal > 0 && (
+            <span className="type-desc-extra">
+              其中 {activeType.multimodal} 个支持多模态输入（图 / 音 / 视频）
+            </span>
+          )}
+          {activeType.recent > 0 && (
+            <span className="type-desc-extra">近 30 天新增 {activeType.recent} 个</span>
+          )}
+        </p>
+      )}
+
+      <form className="filters" action="/" method="get">
+        {hiddenInputs(current)}
+
+        <div className="filter-group">
+          <span className="filter-label">时间</span>
+          <div className="seg">
+            {RANGES.map((r) => (
+              <Link
+                key={r.key}
+                href={buildHref(current, { range: r.key })}
+                className={current.range === r.key ? "active" : ""}
+              >
+                {r.label}
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        <div className="filter-group">
+          <span className="filter-label">权重</span>
+          <div className="seg">
+            {OPENNESS.map((o) => (
+              <Link
+                key={o.key}
+                href={buildHref(current, { openness: o.key })}
+                className={current.openness === o.key ? "active" : ""}
+              >
+                {o.label}
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        <div className="filter-group">
+          <span className="filter-label">输入模态</span>
+          <div className="seg">
+            {MODALITIES.map((m) => (
+              <Link
+                key={m.key || "all"}
+                href={buildHref(current, { modality: m.key })}
+                className={current.modality === m.key ? "active" : ""}
+              >
+                {m.label}
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        {/* 多模态是能力维度而非品类 —— 和「输入模态」有重叠但不等同：
+            输入模态筛的是「具体支持哪种」，这里筛的是「有没有多模态能力」。 */}
+        <div className="filter-group">
+          <span className="filter-label">能力</span>
+          <div className="seg">
+            {MULTIMODAL.map((m) => (
+              <Link
+                key={m.key || "all"}
+                href={buildHref(current, { multimodal: m.key })}
+                className={current.multimodal === m.key ? "active" : ""}
+              >
+                {m.label}
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        <div className="filter-group">
+          <span className="filter-label">排序</span>
+          <div className="seg">
+            {SORTS.map((s) => (
+              <Link
+                key={s.key}
+                href={buildHref(current, { sort: s.key })}
+                className={current.sort === s.key ? "active" : ""}
+              >
+                {s.label}
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        <div className="filter-row">
+          <input
+            type="search"
+            name="q"
+            className="search"
+            placeholder="搜索模型名 / 厂商 / 描述…"
+            defaultValue={current.q}
+          />
+          <VendorPicker vendors={vendors} selected={current.vendors} current={current} />
+          <button type="submit" className="btn">
+            搜索
+          </button>
+        </div>
+      </form>
+
+      {selectedNames.length > 0 && (
+        <p className="active-vendors">
+          厂商筛选：{selectedNames.join("、")}{" "}
+          <Link href={buildHref(current, { vendors: [] })}>清除</Link>
+        </p>
+      )}
+
+      {items.length === 0 ? (
+        <div className="empty">
+          <p>没有符合条件的模型，试试放宽筛选条件。</p>
+          <p>
+            <Link href="/">重置全部筛选</Link>
+          </p>
+        </div>
+      ) : (
+        <div className="table-wrap">
+          <table className="models">
+            <thead>
+              <tr>
+                <th>发布</th>
+                <th>模型</th>
+                <th>厂商</th>
+                <th>类型</th>
+                <th className="num">上下文</th>
+                <th className="num">输入 $/Mtok</th>
+                <th className="num">输出 $/Mtok</th>
+                <th title="「未开源」= 权重目前不可公开下载，不代表厂商承诺闭源">权重</th>
+              </tr>
+            </thead>
+            <tbody>
+              {items.map(({ model, time }) => (
+                <tr key={model.id}>
+                  <td className="mono" style={{ whiteSpace: "nowrap" }}>
+                    {model.released || "—"}
+                    {isNew(time) && (
+                      <>
+                        {" "}
+                        <span className="tag new">NEW</span>
+                      </>
+                    )}
+                  </td>
+                  <td>
+                    <Link
+                      href={`/models/${encodeURIComponent(model.id)}`}
+                      className="model-name"
+                    >
+                      {model.name}
+                    </Link>
+                    <div className="model-id">{model.id}</div>
+                  </td>
+                  <td className="vendor-cell">{model.vendor}</td>
+                  <td>
+                    <div className="type-cell">
+                      {modelTypes(model).map((t) => (
+                        <span key={t} className={`tag type-${t}`}>
+                          {typeShort(t)}
+                        </span>
+                      ))}
+                      {isMultimodal(model) && (
+                        <span
+                          className="tag mm"
+                          title={`输入模态：${(model.input_modalities || []).join(" / ")}`}
+                        >
+                          多模态
+                        </span>
+                      )}
+                    </div>
+                    {/* 能力标签最多 2 个，放第二行 —— 表格里堆太多标签会把行撑高 */}
+                    {(model.tags || []).filter((t) => t !== "open_weight").length > 0 && (
+                      <div className="type-cell type-cell-sub">
+                        {(model.tags || [])
+                          .filter((t) => t !== "open_weight")
+                          .slice(0, 2)
+                          .map((t) => (
+                            <span key={t} className="tag subtle">
+                              {tagLabel(t)}
+                            </span>
+                          ))}
+                      </div>
+                    )}
+                  </td>
+                  <td className="num">{formatContext(model.context_length)}</td>
+                  <td className="num">{formatPrice(model.pricing?.input_per_mtok)}</td>
+                  <td className="num">{formatPrice(model.pricing?.output_per_mtok)}</td>
+                  <td>
+                    <span className={`tag ${opennessOf(model)}`}>
+                      {OPENNESS_LABEL[opennessOf(model)]}
+                    </span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+
+      <div className="notice">
+        <span>
+          「未开源」表示权重目前不可公开下载，不代表厂商承诺闭源 —— 有些模型只是还没放出权重。
+          数据每 4 小时从 OpenRouter API 同步一次。
+        </span>
       </div>
     </>
   );

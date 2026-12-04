@@ -51,13 +51,23 @@ jobs:
         run: python catalog.py
 
       - name: Run review agent (agent.py)
-        # 核心决策点：读 pending，分类并按置信度分流
-        run: python agent.py
+        # 核心决策点：读 pending，分类并按置信度分流。
+        # 手动触发时勾了 force_reclassify 就重跑全部记录的分类（人工判定过的会跳过）。
+        run: |
+          if [ "${{ inputs.force_reclassify }}" = "true" ]; then
+            python agent.py --force-reclassify
+          else
+            python agent.py
+          fi
 
       - name: Classify model types (taxonomy.py)
         # 在 agent 之后跑：agent 决定「是不是模型发布」，
         # taxonomy 决定「是什么类型的模型」，且需要 models.json 已更新才能借用权威分类
         run: python taxonomy.py
+
+      - name: Validate data (scripts/validate_data.py)
+        # 结构不对就不提交 —— 站点直接读这些 JSON 渲染页面
+        run: python scripts/validate_data.py
 
       - name: Show summary
         if: always()

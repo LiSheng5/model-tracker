@@ -29,6 +29,7 @@
     python agent.py --dry-run      # 只打印判断，不写文件
     python agent.py --limit 20     # 最多处理 20 条
     python agent.py --explain 123  # 解释某条记录为什么被判成这样
+    python agent.py --force-reclassify   # 规则改过后重跑全部记录（跳过人工判定的）
 """
 
 import argparse
@@ -570,17 +571,47 @@ def decide(result):
 
 # ---------------------------------------------------------------- 主流程
 
-def process(data, dry_run=False, limit=None, verbose=True):
-    pending = [r for r in data if r.get("status") == STATUS_PENDING]
+def process(data, dry_run=False, limit=None, verbose=True, force=False):
+    """
+    分类并落定状态。
+
+    force=False（默认）：只处理 status = pending 的记录。
+    force=True（--force-reclassify）：重跑**全部**记录的分类 —— 规则改过了、
+    想让历史数据按新规则重新判一遍时用。人工判定过的不动：本地审核页写入的
+    manual 字段代表「人已经拍过板」，agent 不该覆盖它。
+    """
+    if force:
+        pending = [r for r in data if not r.get("manual")]
+        skipped_manual = len(data) - len(pending)
+    else:
+        pending = [r for r in data if r.get("status") == STATUS_PENDING]
+        skipped_manual = 0
+
     if limit:
         pending = pending[:limit]
 
     if not pending:
         if verbose:
-            print("没有待审核的记录（status = pending）。")
-        return {"approved": 0, "rejected": 0, "kept": 0, "by_category": {}}
+            print(
+                "没有可重跑分类的记录。"
+                if force
+                else "没有待审核的记录（status = pending）。"
+            )
+        return {
+            "approved": 0,
+            "rejected": 0,
+            "kept": 0,
+            "by_category": {},
+            "skipped_manual": skipped_manual,
+        }
 
-    stats = {"approved": 0, "rejected": 0, "kept": 0, "by_category": {}}
+    stats = {
+        "approved": 0,
+        "rejected": 0,
+        "kept": 0,
+        "by_category": {},
+        "skipped_manual": skipped_manual,
+    }
     stamp = now_iso()
 
     for record in pending:
@@ -669,6 +700,11 @@ def main():
     parser.add_argument("--limit", type=int, help="最多处理多少条 pending")
     parser.add_argument("--explain", metavar="KEYWORD", help="解释某条记录的判断依据")
     parser.add_argument("--quiet", action="store_true", help="只输出汇总")
+    parser.add_argument(
+        "--force-reclassify",
+        action="store_true",
+        help="重跑全部记录的分类（不只是 pending）；人工判定过的记录会跳过",
+    )
     args = parser.parse_args()
 
     data = load_releases()
@@ -677,13 +713,21 @@ def main():
         explain(data, args.explain)
         return 0
 
-    stats = process(data, dry_run=args.dry_run, limit=args.limit, verbose=not args.quiet)
+    stats = process(
+        data,
+        dry_run=args.dry_run,
+        limit=args.limit,
+        verbose=not args.quiet,
+        force=args.force_reclassify,
+    )
 
     print()
     print("─── 本次 agent 汇总 ─────────────────────────────")
     print(f"approved : {stats['approved']}")
     print(f"rejected : {stats['rejected']}")
     print(f"待人工   : {stats['kept']}")
+    if stats.get("skipped_manual"):
+        print(f"跳过人工 : {stats['skipped_manual']}（已有人工判定，不覆盖）")
     if stats["by_category"]:
         print("分类分布 :")
         for cat, count in sorted(stats["by_category"].items(), key=lambda kv: -kv[1]):

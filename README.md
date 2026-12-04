@@ -140,6 +140,7 @@ python agent.py --explain "Gemini 4 Neon"   # 解释某条为什么这么判
 python taxonomy.py --dry-run        # 只看类型分布不写文件
 
 python review.py    # 人工复核 pending（命令行）
+python scripts/validate_data.py   # 校验 data/*.json 结构（CI 也会跑）
 
 cd web && npm install && npm run dev   # http://localhost:3000
 # 本地审核页：http://localhost:3000/local-review（只在 dev 下存在）
@@ -197,8 +198,9 @@ npm run cf:preview          # 本地用 workerd 预览（先构建再起预览�
 npm run cf:deploy           # 构建并部署（需要先 wrangler login）
 ```
 
-CI 方式：仓库连到 Cloudflare 的 Workers Builds，构建命令 `npm run cf:build`，
-输出目录 `.open-next`。Actions 每 4 小时提交 `data/` 后会自动触发重新构建。
+**推荐用 GitHub Actions 自动部署**（见下一节）：master 上校验通过后自动构建并发布。
+也可以把仓库连到 Cloudflare 的 Workers Builds（构建命令 `npm run cf:build`），但两者选一个就行，
+否则每次数据提交会触发两次部署。
 
 也可以用 **Vercel**（Next.js 原生，最省事）：导入仓库、Root Directory 设为 `web`，
 构建命令 `npm run build`。缺点是以后做订阅要另找数据库和发信服务。
@@ -206,7 +208,31 @@ CI 方式：仓库连到 Cloudflare 的 Workers Builds，构建命令 `npm run c
 **GitHub Pages 不适用**：它只能托管静态文件，本站的 API 路由（`/api/models`、
 `/llms.txt`、`/models.json`）和服务端筛选都会失效。
 
+## GitHub Actions
+
+| workflow    | 触发                        | 做什么                                                             |
+| ----------- | ------------------------- | --------------------------------------------------------------- |
+| `track.yml` | 每 4 小时 / 手动             | monitor → catalog → agent → taxonomy → **校验数据** → 提交 `data/` |
+| `ci.yml`    | push / PR / 手动           | Python 语法 + 数据结构校验 + 站点构建；master 上通过后部署到 Cloudflare        |
+
+- `track.yml` 提交前会跑 `scripts/validate_data.py`，结构不对就不提交 —— 站点直接读这些 JSON 渲染页面。
+- `track.yml` 手动触发时的 `force_reclassify` 开关已接上 `agent.py --force-reclassify`：
+  重跑全部记录的分类，**人工判定过的记录会跳过**（本地审核页写入的 `manual` 字段不被覆盖）。
+- `ci.yml` 的部署 job 只在 master 的 push 和手动触发时跑，PR 只做校验。
+
+### 部署需要的密钥
+
+在 GitHub 仓库 **Settings → Secrets and variables → Actions** 里加：
+
+| Secret                   | 必需 | 说明                                             |
+| ------------------------ | -- | ---------------------------------------------- |
+| `CLOUDFLARE_API_TOKEN`   | ✅  | Cloudflare → My Profile → API Tokens → Create Custom Token，权限给 **Account: Workers Scripts: Edit** |
+| `CLOUDFLARE_ACCOUNT_ID`  | 建议 | Cloudflare 控制台右侧栏的 Account ID                |
+
+没配 `CLOUDFLARE_API_TOKEN` 时部署步骤会**跳过并给出警告**（不会把 CI 跑红），配好之后下次 push 自动开始部署。
+
 ### 安全
+
 
 - 站点是只读公开数据，没有登录、没有用户输入，攻击面很小。
 - 已加安全响应头：CSP（仅生产）、`X-Content-Type-Options`、`Referrer-Policy`、

@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getCatalogMeta, getStats } from "../../lib/data";
+import { getCatalogAsOf, getStats } from "../../lib/data";
 
 export const dynamic = "force-dynamic";
 
@@ -11,7 +11,7 @@ export const dynamic = "force-dynamic";
  */
 export async function GET() {
   const stats = getStats();
-  const asOf = getCatalogMeta().updated_at || "未知";
+  const asOf = getCatalogAsOf() || "未知";
   const today = new Date().toISOString().slice(0, 10);
 
   const body = `# model-tracker

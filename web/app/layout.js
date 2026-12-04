@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getCatalogMeta } from "../lib/data";
+import { getCatalogAsOf } from "../lib/data";
 import { localReviewEnabled } from "../lib/guard";
 import "./globals.css";
 
@@ -17,10 +17,14 @@ const NAV = [
 // 审核页只在本地开发时出现：线上构建里路由返回 404，导航也不显示。
 const DEV_NAV = [{ href: "/local-review", label: "本地审核" }];
 
-function formatAsOf(value) {
+// 抓取每 4 小时一次。超过 6 小时还没新快照，多半是 Actions 挂了或被禁用，
+// 这时候页脚不能继续装成「一切正常」。
+const STALE_AFTER_MS = 6 * 60 * 60 * 1000;
+
+function asOfInfo(value) {
   const ms = Date.parse(value || "");
-  if (Number.isNaN(ms)) return "未知";
-  return `${new Intl.DateTimeFormat("zh-CN", {
+  if (Number.isNaN(ms)) return { text: "未知", stale: false };
+  const text = `${new Intl.DateTimeFormat("zh-CN", {
     timeZone: "Asia/Shanghai",
     year: "numeric",
     month: "2-digit",
@@ -29,11 +33,12 @@ function formatAsOf(value) {
     minute: "2-digit",
     hour12: false,
   }).format(ms)}（UTC+8）`;
+  return { text, stale: Date.now() - ms > STALE_AFTER_MS };
 }
 
 export default function RootLayout({ children }) {
   const nav = localReviewEnabled() ? [...NAV, ...DEV_NAV] : NAV;
-  const asOf = formatAsOf(getCatalogMeta().updated_at);
+  const asOf = asOfInfo(getCatalogAsOf());
 
   return (
     <html lang="zh-CN">
@@ -62,7 +67,17 @@ export default function RootLayout({ children }) {
               <span>
                 开放数据：<code>/models.json</code> <code>/llms.txt</code>
               </span>
-              <span>数据截至：{asOf} · 每 4 小时同步</span>
+              <span
+                className={asOf.stale ? "asof stale" : "asof"}
+                title={
+                  asOf.stale
+                    ? "快照抓取时间已超过 6 小时，可能同步任务没跑成功"
+                    : "数据快照的抓取时间"
+                }
+              >
+                数据截至：{asOf.text}
+                {asOf.stale && "（可能延迟）"} · 每 4 小时同步
+              </span>
             </div>
           </div>
         </footer>

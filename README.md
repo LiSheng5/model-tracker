@@ -181,8 +181,11 @@ curl 'https://your-site/api/models?multimodal=true'
 ```
 
 响应 `meta` 里带 `available_types` 和 `available_tags`，AI 能自己发现可以怎么筛。
-`/models.json` 和 `/api/models` 的 `meta` 还带 `as_of`（数据快照抓取时间），
-`generated_at` 只是响应生成/文件写入时间，判断数据新旧要看 `as_of`。
+两个接口的 `meta` 都带 `as_of`（数据快照抓取时间）—— **判断数据新旧看它**。
+`/api/models` 另有 `generated_at`（本次响应生成时间）；`/models.json` 不带，
+因为它的正文要缓存复用并配合 ETag 回 304，塞一个每次都变的时间戳会让缓存失效
+（在读不到文件 mtime 的 Cloudflare 上还会被冻结成首次请求的时间）。
+页脚会显示 `as_of`，超过 6 小时没更新就标黄提示「可能延迟」。
 一个模型可以有多个类型，筛选按包含关系匹配 —— `type=image_gen` 会返回
 GPT-5-image（它同时是图像生成和语言模型）。
 

@@ -1304,3 +1304,8 @@ table.models tbody tr:last-child td {
   padding: 0 4px;
   color: var(--fg-3);
 }
+
+/* 页脚的数据快照时间：超过 6 小时没更新就变黄，别让旧数据看起来像新的 */
+.asof.stale {
+  color: var(--warn);
+}

@@ -1,7 +1,54 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T15:20:51+08:00",
+  "updated_at": "2026-12-04T23:02:06+00:00",
   "models": [
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "vendor": "Alibaba Qwen",
+      "released": "2026-12-04",
+      "created": 1796350868,
+      "context_length": 1048576,
+      "max_output": 65536,
+      "is_open_weight": true,
+      "hugging_face_id": "Qwen/Qwen4-35B-A3B",
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.36,
+        "cache_read_per_mtok": 0.003
+      },
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+      "canonical_slug": "qwen/qwen4-35b-a3b-20261203",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "agentic",
+        "long_context",
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image/video",
+        "标签 agentic：命中「agents」",
+        "标签 long_context：上下文 1,048,576"
+      ]
+    },
     {
       "id": "minimax/minimax-m4",
       "name": "MiniMax M4",
@@ -33,6 +80,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/minimax/minimax-m4",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -42,11 +93,7 @@
         "支持多模态输入：image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "z-ai/glm-5.4",
@@ -79,6 +126,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.4",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context",
         "open_weight"
@@ -87,11 +138,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "amazon/ergo-1.0",
@@ -122,6 +169,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/amazon/ergo-1.0",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "long_context",
@@ -131,11 +182,7 @@
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "stepfun/step-5",
@@ -168,6 +215,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/stepfun/step-5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context",
@@ -178,11 +229,7 @@
         "支持多模态输入：image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "inclusionai/lingsante-3.1-air-vl",
@@ -214,17 +261,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/inclusionai/lingsante-3.1-air-vl",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "inclusionai/ling-3.2-air",
@@ -256,17 +303,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/inclusionai/ling-3.2-air",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "upstage/solar-mini-4-5",
@@ -297,14 +344,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/upstage/solar-mini-4-5",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "upstage/solar-pro-4-contributor",
@@ -335,14 +382,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/upstage/solar-pro-4-contributor",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "xiaomi/mimo-v2.6-flash-mopd",
@@ -376,6 +423,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context",
         "open_weight"
@@ -384,11 +435,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：audio/image/video",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "thinkingmachines/inkling-2-mini",
@@ -420,6 +467,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "reasoning",
         "long_context",
@@ -430,11 +481,7 @@
         "支持多模态输入：image",
         "标签 reasoning：模型名含「thinkingmachines」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "radixark/daisyrose-27b",
@@ -466,6 +513,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/radixark/daisyrose-27b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "open_weight"
@@ -474,11 +525,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 agentic：命中「agent」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "mistralai/pixtral-large-2502",
@@ -510,15 +557,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/pixtral-large-2502",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-4-neon",
@@ -553,6 +600,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-4-neon",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -562,11 +613,7 @@
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-6.2-astra-pro",
@@ -599,6 +646,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.2-astra-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -606,11 +657,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-6.2-astra",
@@ -643,6 +690,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.2-astra",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -650,11 +701,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-6.2-sol-pro",
@@ -687,6 +734,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.2-sol-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -694,11 +745,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-6.2-sol",
@@ -731,6 +778,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.2-sol",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -738,11 +789,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "tencent/hy4-flash",
@@ -774,6 +821,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/tencent/hy4-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context",
@@ -784,11 +835,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agent」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen4-max",
@@ -821,6 +868,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen4-max",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -828,11 +879,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-4-hydrogen",
@@ -867,6 +914,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-4-hydrogen",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -876,11 +927,7 @@
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "baidu/ernie-light-dt-1.0-intl",
@@ -911,17 +958,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/baidu/ernie-light-dt-1.0-intl",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "long_context"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 long_context：上下文 1,024,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "google/gemini-4-carbon",
@@ -956,6 +1003,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-4-carbon",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -965,11 +1016,7 @@
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "thinkingmachines/inkling-2-small",
@@ -1001,6 +1048,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/thinkingmachines/inkling-2-small",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "reasoning",
         "long_context",
@@ -1011,11 +1062,7 @@
         "支持多模态输入：image",
         "标签 reasoning：模型名含「thinkingmachines」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "anthropic/claude-fable-5.2",
@@ -1048,6 +1095,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthropic/claude-fable-5.2",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -1055,11 +1106,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "meta/muse-ember",
@@ -1094,6 +1141,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/meta/muse-ember",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -1103,11 +1154,51 @@
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agents」",
         "标签 long_context：上下文 1,048,576"
+      ]
+    },
+    {
+      "id": "anthropic/claude-mythos-5.2",
+      "name": "Claude Mythos 5.2",
+      "vendor": "Anthropic",
+      "released": "2026-11-09",
+      "created": 1794189415,
+      "context_length": 1000000,
+      "max_output": 128000,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
       ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 8.0,
+        "output_per_mtok": 40.0,
+        "cache_read_per_mtok": 0.2
+      },
+      "description": "Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+      "canonical_slug": "anthropic/claude-mythos-5.2-20261109",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/anthropic/claude-mythos-5.2",
       "types": [
         "llm"
       ],
-      "multimodal": true
+      "multimodal": true,
+      "tags": [
+        "long_context"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image",
+        "标签 long_context：上下文 1,000,000"
+      ]
     },
     {
       "id": "liquid/lfm-3-1.7b",
@@ -1138,6 +1229,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/liquid/lfm-3-1.7b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -1145,11 +1240,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agents」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "google/gemini-omni-1.2-flash",
@@ -1183,17 +1274,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-omni-1.2-flash",
+      "types": [
+        "video_gen",
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出模态含 video",
         "输出文本，同时具备生成能力（双修模型）",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "video_gen",
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "kt/midm-k-3.0-pro",
@@ -1224,14 +1315,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/kt/midm-k-3.0-pro",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "google/gemini-omni-1.1-flash",
@@ -1265,17 +1356,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-omni-1.1-flash",
+      "types": [
+        "video_gen",
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出模态含 video",
         "输出文本，同时具备生成能力（双修模型）",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "video_gen",
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "ricursiveai/ripple-65b-preview",
@@ -1306,16 +1397,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/ricursiveai/ripple-65b-preview",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "tencent/hy4",
@@ -1347,6 +1438,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/tencent/hy4",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context",
@@ -1357,11 +1452,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "motif-technologies/motif-3",
@@ -1392,16 +1483,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/motif-technologies/motif-3",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "z-ai/glm-5.3-flashx-legal",
@@ -1434,6 +1525,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.3-flashx-legal",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -1441,11 +1536,135 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 long_context：上下文 1,048,576"
+      ]
+    },
+    {
+      "id": "openai/gpt-5.6-cyber",
+      "name": "GPT-5.6 Cyber",
+      "vendor": "OpenAI",
+      "released": "2026-10-29",
+      "created": 1793287256,
+      "context_length": 400000,
+      "max_output": 128000,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
       ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 12.5,
+        "output_per_mtok": 75.0,
+        "cache_read_per_mtok": 1.25
+      },
+      "description": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It accepts text and image input, produces text, supports reasoning, and...",
+      "canonical_slug": "openai/gpt-5.6-cyber-20260807",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/openai/gpt-5.6-cyber",
       "types": [
         "llm"
       ],
-      "multimodal": true
+      "multimodal": true,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image"
+      ]
+    },
+    {
+      "id": "anthropic/claude-mythos-5",
+      "name": "Claude Mythos 5",
+      "vendor": "Anthropic",
+      "released": "2026-10-29",
+      "created": 1793287254,
+      "context_length": 1000000,
+      "max_output": 128000,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 10.0,
+        "output_per_mtok": 50.0,
+        "cache_read_per_mtok": 1.0
+      },
+      "description": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+      "canonical_slug": "anthropic/claude-mythos-5-20260609",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/anthropic/claude-mythos-5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "long_context"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image",
+        "标签 long_context：上下文 1,000,000"
+      ]
+    },
+    {
+      "id": "anthropic/claude-mythos-5.1",
+      "name": "Claude Mythos 5.1",
+      "vendor": "Anthropic",
+      "released": "2026-10-29",
+      "created": 1793287252,
+      "context_length": 1000000,
+      "max_output": 128000,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 10.0,
+        "output_per_mtok": 50.0,
+        "cache_read_per_mtok": 0.25
+      },
+      "description": "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for defensive cybersecurity...",
+      "canonical_slug": "anthropic/claude-mythos-5.1-20260901",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/anthropic/claude-mythos-5.1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "long_context"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image",
+        "标签 long_context：上下文 1,000,000"
+      ]
     },
     {
       "id": "particle-ai/particle-1",
@@ -1477,6 +1696,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/particle-ai/particle-1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -1486,11 +1709,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-6.1-terra-pro",
@@ -1523,6 +1742,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.1-terra-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -1530,11 +1753,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-6.1-terra",
@@ -1567,6 +1786,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.1-terra",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -1576,11 +1799,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "moonshotai/kimi-k3.1-pro",
@@ -1613,6 +1832,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context",
         "open_weight"
@@ -1621,11 +1844,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "minimax/minimax-m3.1-flash",
@@ -1647,9 +1866,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -1658,6 +1877,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context",
@@ -1668,11 +1891,7 @@
         "支持多模态输入：image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -1704,6 +1923,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context",
         "open_weight"
@@ -1712,11 +1935,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:tee",
@@ -1748,6 +1967,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context",
         "open_weight"
@@ -1756,11 +1979,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "elorian/glimpse",
@@ -1793,15 +2012,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/elorian/glimpse",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "reflection/beam-1.0-501b-a23b",
@@ -1832,6 +2051,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "long_context",
@@ -1841,11 +2064,7 @@
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "prism-ml/ternary-bonsai-2-9b",
@@ -1877,6 +2096,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/prism-ml/ternary-bonsai-2-9b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "open_weight"
@@ -1885,11 +2108,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 agentic：命中「tool use」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "meta/muse-spark-open",
@@ -1924,6 +2143,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/meta/muse-spark-open",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context",
@@ -1934,11 +2157,7 @@
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl",
@@ -1971,6 +2190,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context",
         "open_weight"
@@ -1979,11 +2202,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "liquid/lfm-2.5-24b-a2b",
@@ -2014,6 +2233,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/liquid/lfm-2.5-24b-a2b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -2021,11 +2244,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agents」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "google/gemini-4-argon",
@@ -2060,6 +2279,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-4-argon",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -2069,11 +2292,7 @@
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agents」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "scaledown/summarize",
@@ -2106,6 +2325,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/scaledown/summarize",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -2113,11 +2336,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "scaledown/extract",
@@ -2150,6 +2369,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/scaledown/extract",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -2157,11 +2380,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "meta/muse-wonder",
@@ -2196,6 +2415,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/meta/muse-wonder",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -2205,11 +2428,7 @@
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "anthropic/claude-haiku-5.5",
@@ -2242,6 +2461,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthropic/claude-haiku-5.5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -2251,11 +2474,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「computer use」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-nano-banana-2.1",
@@ -2288,16 +2507,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-nano-banana-2.1",
+      "types": [
+        "image_gen"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出模态含 image",
         "输出文本，但模型名表明是专用生成/识别模型，不归入语言模型",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "image_gen"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "mistralai/mistral-large-4-0",
@@ -2329,6 +2548,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-large-4-0",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context",
@@ -2339,11 +2562,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "inclusionai/ling-3.1-flash",
@@ -2374,6 +2593,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "long_context",
         "open_weight"
@@ -2381,11 +2604,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "openai/gpt-6.1-sol-pro",
@@ -2418,6 +2637,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.1-sol-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -2425,11 +2648,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-6.1-sol",
@@ -2462,6 +2681,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-6.1-sol",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -2471,11 +2694,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "anthropic/claude-sonnet-5.5",
@@ -2508,6 +2727,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5.5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -2515,11 +2738,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "typesafe/jev-router",
@@ -2554,6 +2773,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/typesafe/jev-router",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -2561,11 +2784,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：audio/image/video",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "perceptron/perceptron-mk1.5",
@@ -2599,6 +2818,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/perceptron/perceptron-mk1.5",
+      "types": [
+        "robotics"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic"
       ],
@@ -2607,11 +2830,7 @@
         "输出文本，但属专用模型（世界模型/向量），不归入语言模型",
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agents」"
-      ],
-      "types": [
-        "robotics"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "fireworks/ember-1",
@@ -2643,6 +2862,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/fireworks/ember-1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -2650,11 +2873,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "z-ai/glm-5.3-prime",
@@ -2685,17 +2904,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.3-prime",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "long_context"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "qwen/qwen3.8-max-prime",
@@ -2728,6 +2947,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.8-max-prime",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -2735,11 +2958,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "aion-labs/aion-3.5-mini",
@@ -2770,14 +2989,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/aion-labs/aion-3.5-mini",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "aion-labs/aion-3.5",
@@ -2808,14 +3027,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/aion-labs/aion-3.5",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "cohere/command-a-plus",
@@ -2847,6 +3066,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/cohere/command-a-plus",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "open_weight"
@@ -2855,11 +3078,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-6-luna-pro",
@@ -2892,6 +3111,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-luna-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -2899,11 +3122,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-6-luna",
@@ -2936,6 +3155,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-luna",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -2945,11 +3168,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-6-sol-pro",
@@ -2982,6 +3201,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-sol-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -2989,11 +3212,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-6-sol",
@@ -3026,6 +3245,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-sol",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -3033,11 +3256,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "anthropic/claude-opus-5.5",
@@ -3070,6 +3289,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-5.5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -3079,11 +3302,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "nvidia/switchyard",
@@ -3114,17 +3333,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/nvidia/switchyard",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "long_context"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
@@ -3158,6 +3377,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/xiaomi/mimo-v2.6-pro-ultraspeed",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -3165,11 +3388,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：audio/image/video",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "xiaomi/mimo-v2.6-flash",
@@ -3203,6 +3422,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context",
         "open_weight"
@@ -3211,11 +3434,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：audio/image/video",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "xiaomi/mimo-v2.6-pro",
@@ -3249,6 +3468,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/xiaomi/mimo-v2.6-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context",
         "open_weight"
@@ -3257,11 +3480,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：audio/image/video",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "x-ai/grok-4.7",
@@ -3294,6 +3513,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/x-ai/grok-4.7",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic"
       ],
@@ -3301,11 +3524,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.8-omni-flash",
@@ -3339,6 +3558,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.8-omni-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -3348,11 +3571,7 @@
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "prism-ml/ternary-bonsai-2-27b",
@@ -3384,17 +3603,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/prism-ml/ternary-bonsai-2-27b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "z-ai/glm-5.3-flashx",
@@ -3427,6 +3646,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.3-flashx",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -3434,11 +3657,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "inference-net/schematron-v2-turbo",
@@ -3469,16 +3688,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/inference-net/schematron-v2-turbo",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "inference-net/schematron-v2-small",
@@ -3509,16 +3728,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/inference-net/schematron-v2-small",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "sakana/fugu-ultra-v2",
@@ -3551,6 +3770,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/sakana/fugu-ultra-v2",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -3560,11 +3783,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agent」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "sakana/fugu-max",
@@ -3597,6 +3816,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/sakana/fugu-max",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -3606,11 +3829,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agent」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "inclusionai/ling-3.0-flash-vl",
@@ -3643,17 +3862,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/inclusionai/ling-3.0-flash-vl",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "deepseek/deepseek-v4.1-flash",
@@ -3674,7 +3893,7 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0505,
+        "input_per_mtok": 0.0503,
         "output_per_mtok": 0.48,
         "cache_read_per_mtok": 0.018
       },
@@ -3685,6 +3904,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context",
         "open_weight"
@@ -3693,11 +3916,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-6-astra",
@@ -3730,6 +3949,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-astra",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -3737,11 +3960,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-6-astra-pro",
@@ -3774,6 +3993,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-6-astra-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -3781,11 +4004,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.8-max-0902",
@@ -3818,6 +4037,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.8-max-0902",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -3825,11 +4048,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "meta/muse-spark-1.3-contributor",
@@ -3863,6 +4082,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/meta/muse-spark-1.3-contributor",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -3872,11 +4095,7 @@
         "支持多模态输入：image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "meta/muse-spark-1.3",
@@ -3910,6 +4129,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/meta/muse-spark-1.3",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -3919,11 +4142,7 @@
         "支持多模态输入：image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-3.8-flash",
@@ -3958,6 +4177,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-3.8-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -3967,11 +4190,7 @@
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "anthropic/claude-fable-5.1",
@@ -4004,6 +4223,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthropic/claude-fable-5.1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -4013,11 +4236,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "ibm-granite/granite-4.2-8b",
@@ -4048,6 +4267,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/ibm-granite/granite-4.2-8b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -4055,11 +4278,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "tencent/hy4-preview",
@@ -4079,9 +4298,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.834,
-        "output_per_mtok": 2.501,
-        "cache_read_per_mtok": 0.042
+        "input_per_mtok": 0.7506,
+        "output_per_mtok": 2.2509,
+        "cache_read_per_mtok": 0.0378
       },
       "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
       "canonical_slug": "tencent/hy4-preview-20260827",
@@ -4090,6 +4309,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/tencent/hy4-preview",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "long_context",
@@ -4099,11 +4322,7 @@
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agents」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "qwen/qwen3.8-flash",
@@ -4136,6 +4355,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.8-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context",
@@ -4146,11 +4369,7 @@
         "支持多模态输入：image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "z-ai/glm-5.3-flash",
@@ -4183,6 +4402,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.3-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context",
@@ -4193,11 +4416,7 @@
         "支持多模态输入：image/video",
         "标签 agentic：命中「agent」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "z-ai/glm-5.3-flash:tee",
@@ -4230,6 +4449,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.3-flash:tee",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context",
@@ -4240,11 +4463,7 @@
         "支持多模态输入：image/video",
         "标签 agentic：命中「agent」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "meta/muse-spark-1.2-contributor",
@@ -4278,6 +4497,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/meta/muse-spark-1.2-contributor",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -4285,11 +4508,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "deepseek/deepseek-v4-flash-vision-exp",
@@ -4321,6 +4540,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context",
@@ -4331,11 +4554,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agents」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "tencent/hy-mt2-1.8b",
@@ -4366,6 +4585,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/tencent/hy-mt2-1.8b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "translate",
         "open_weight"
@@ -4373,11 +4596,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 translate：命中「translation」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "tencent/hy-mt2-30b-a3b",
@@ -4408,6 +4627,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/tencent/hy-mt2-30b-a3b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "translate",
         "open_weight"
@@ -4415,11 +4638,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 translate：命中「translation」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "tencent/hy-mt2-7b",
@@ -4450,6 +4669,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/tencent/hy-mt2-7b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "translate",
         "open_weight"
@@ -4457,11 +4680,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 translate：命中「translation」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "z-ai/glm-5.3",
@@ -4492,6 +4711,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.3",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "long_context",
@@ -4501,11 +4724,7 @@
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agent」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "qwen/qwen3.8-27b",
@@ -4538,6 +4757,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.8-27b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context",
@@ -4548,11 +4771,7 @@
         "支持多模态输入：image/video",
         "标签 agentic：命中「agent」",
         "标签 long_context：上下文 1,024,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-3.7-flash",
@@ -4587,6 +4806,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-3.7-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -4596,11 +4819,7 @@
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "bytedance-seed/seed-2-1-turbo",
@@ -4633,6 +4852,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/bytedance-seed/seed-2-1-turbo",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic"
       ],
@@ -4640,11 +4863,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 agentic：命中「agent」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.8-2.4t-a95b",
@@ -4675,6 +4894,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.8-2.4t-a95b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "long_context",
         "open_weight"
@@ -4682,11 +4905,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "deepseek/deepseek-v4-pro-0813",
@@ -4706,9 +4925,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.3,
+        "input_per_mtok": 0.1307,
         "output_per_mtok": 4.4,
-        "cache_read_per_mtok": 0.3
+        "cache_read_per_mtok": 0.13
       },
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
@@ -4717,6 +4936,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "long_context",
         "open_weight"
@@ -4724,11 +4947,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "x-ai/grok-4.6",
@@ -4761,15 +4980,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/x-ai/grok-4.6",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "nvidia/nemotron-3.5-lightning",
@@ -4800,6 +5019,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -4807,11 +5030,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "sakana/sakana-namazu",
@@ -4844,15 +5063,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/sakana/sakana-namazu",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "upstage/solar-pro4",
@@ -4883,17 +5102,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/upstage/solar-pro4",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "meta/muse-glimmer-30b",
@@ -4925,6 +5144,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/meta/muse-glimmer-30b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "open_weight"
@@ -4933,11 +5156,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 agentic：命中「agents」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "meta/muse-spark-1.2",
@@ -4971,6 +5190,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/meta/muse-spark-1.2",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -4980,11 +5203,7 @@
         "支持多模态输入：image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "deepseek/deepseek-v4-flash-0731",
@@ -5015,6 +5234,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "long_context",
@@ -5024,11 +5247,7 @@
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agent」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "thinkingmachines/inkling-small",
@@ -5061,6 +5280,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/thinkingmachines/inkling-small",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "reasoning",
         "open_weight"
@@ -5069,11 +5292,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：audio/image",
         "标签 reasoning：模型名含「thinkingmachines」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.7-flash",
@@ -5106,6 +5325,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.7-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -5115,11 +5338,7 @@
         "支持多模态输入：image/video",
         "标签 agentic：命中「agents」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "anthropic/claude-opus-5",
@@ -5152,6 +5371,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -5161,11 +5384,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "inclusionai/ling-3.0-flash",
@@ -5196,6 +5415,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/inclusionai/ling-3.0-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -5203,11 +5426,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "google/gemini-3.6-flash",
@@ -5242,6 +5461,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-3.6-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -5251,11 +5474,7 @@
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-3.5-flash-lite",
@@ -5290,6 +5509,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-3.5-flash-lite",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -5299,11 +5522,7 @@
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "thinkingmachines/inkling",
@@ -5336,6 +5555,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/thinkingmachines/inkling",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "reasoning",
         "agentic",
@@ -5348,11 +5571,7 @@
         "标签 reasoning：模型名含「thinkingmachines」",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openrouter/auto-beta",
@@ -5388,14 +5607,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openrouter/auto-beta",
-      "tags": [],
-      "type_reasons": [
-        "OpenRouter 路由器条目，非具体模型"
-      ],
       "types": [
         "other"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "OpenRouter 路由器条目，非具体模型"
+      ]
     },
     {
       "id": "moonshotai/kimi-k3",
@@ -5418,7 +5637,7 @@
       ],
       "pricing": {
         "input_per_mtok": 0.192,
-        "output_per_mtok": 16.0,
+        "output_per_mtok": 15.9,
         "cache_read_per_mtok": 0.182
       },
       "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
@@ -5428,6 +5647,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k3",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context",
@@ -5438,11 +5661,7 @@
         "支持多模态输入：image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "meta/muse-spark-1.1",
@@ -5476,6 +5695,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/meta/muse-spark-1.1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -5485,11 +5708,7 @@
         "支持多模态输入：image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.6-luna-pro",
@@ -5522,6 +5741,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-luna-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -5529,11 +5752,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.6-luna",
@@ -5566,6 +5785,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-luna",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -5575,11 +5798,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.6-terra-pro",
@@ -5612,6 +5831,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-terra-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -5619,11 +5842,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.6-terra",
@@ -5656,6 +5875,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-terra",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -5665,11 +5888,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.6-sol-pro",
@@ -5702,6 +5921,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-sol-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -5709,11 +5932,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.6-sol",
@@ -5746,6 +5965,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.6-sol",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -5755,11 +5978,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "x-ai/grok-4.5",
@@ -5792,15 +6011,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/x-ai/grok-4.5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "aion-labs/aion-3.0-mini",
@@ -5831,14 +6050,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/aion-labs/aion-3.0-mini",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "aion-labs/aion-3.0",
@@ -5869,14 +6088,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/aion-labs/aion-3.0",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "tencent/hy3",
@@ -5896,9 +6115,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.132,
-        "output_per_mtok": 0.528,
-        "cache_read_per_mtok": 0.033
+        "input_per_mtok": 0.0825,
+        "output_per_mtok": 0.33,
+        "cache_read_per_mtok": 0.0206
       },
       "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
       "canonical_slug": "tencent/hy3-20260706",
@@ -5907,6 +6126,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/tencent/hy3",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -5914,11 +6137,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "anthropic/claude-sonnet-5",
@@ -5951,6 +6170,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -5960,11 +6183,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agents」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-3.1-flash-lite-image",
@@ -5997,16 +6216,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite-image",
+      "types": [
+        "image_gen"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出模态含 image",
         "输出文本，但模型名表明是专用生成/识别模型，不归入语言模型",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "image_gen"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "sakana/fugu-ultra",
@@ -6038,6 +6257,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/sakana/fugu-ultra",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -6047,11 +6270,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agent」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-3.1-flash-image",
@@ -6084,16 +6303,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-3.1-flash-image",
+      "types": [
+        "image_gen"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出模态含 image",
         "输出文本，但模型名表明是专用生成/识别模型，不归入语言模型",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "image_gen"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-3-pro-image",
@@ -6126,16 +6345,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-3-pro-image",
+      "types": [
+        "image_gen"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出模态含 image",
         "输出文本，但模型名表明是专用生成/识别模型，不归入语言模型",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "image_gen"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "z-ai/glm-5.2",
@@ -6166,6 +6385,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.2",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "long_context",
@@ -6175,11 +6398,7 @@
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agent」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "openrouter/fusion",
@@ -6210,17 +6429,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openrouter/fusion",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "long_context"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "moonshotai/kimi-k2.7-code",
@@ -6252,6 +6471,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k2.7-code",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "code",
         "open_weight"
@@ -6260,11 +6483,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 code：模型名含「code」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "anthropic/claude-fable-5",
@@ -6297,6 +6516,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthropic/claude-fable-5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -6304,11 +6527,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -6339,16 +6558,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "qwen/qwen3.7-plus",
@@ -6380,6 +6599,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.7-plus",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -6387,11 +6610,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "minimax/minimax-m3",
@@ -6424,6 +6643,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/minimax/minimax-m3",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context",
@@ -6434,11 +6657,7 @@
         "支持多模态输入：image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "stepfun/step-3.7-flash",
@@ -6471,17 +6690,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/stepfun/step-3.7-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "anthropic/claude-opus-4.8",
@@ -6514,6 +6733,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-4.8",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -6521,11 +6744,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.7-max",
@@ -6556,6 +6775,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.7-max",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "long_context"
@@ -6564,11 +6787,7 @@
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agent」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "google/gemini-3.5-flash",
@@ -6603,6 +6822,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-3.5-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -6612,11 +6835,7 @@
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "perceptron/perceptron-mk1",
@@ -6649,16 +6868,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/perceptron/perceptron-mk1",
+      "types": [
+        "robotics"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "命中机器人关键词「embodied」",
         "输出文本，但属专用模型（世界模型/向量），不归入语言模型",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "robotics"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-3.1-flash-lite",
@@ -6693,6 +6912,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -6702,11 +6925,7 @@
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "x-ai/grok-4.3",
@@ -6739,6 +6958,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/x-ai/grok-4.3",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -6748,11 +6971,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "mistralai/mistral-medium-3-5",
@@ -6785,6 +7004,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-medium-3-5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "open_weight"
@@ -6793,11 +7016,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.5-plus-20260420",
@@ -6830,6 +7049,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-plus-20260420",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -6837,11 +7060,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.6-flash",
@@ -6874,6 +7093,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.6-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -6881,11 +7104,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.6-35b-a3b",
@@ -6918,17 +7137,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.6-27b",
@@ -6961,17 +7180,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.6-27b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.5-pro",
@@ -7004,6 +7223,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.5-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -7011,11 +7234,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.5",
@@ -7048,6 +7267,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -7055,11 +7278,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "deepseek/deepseek-v4-pro",
@@ -7079,9 +7298,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.89,
-        "output_per_mtok": 1.5069,
-        "cache_read_per_mtok": 0.2
+        "input_per_mtok": 0.6457,
+        "output_per_mtok": 1.578,
+        "cache_read_per_mtok": 0.21
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -7090,6 +7309,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "long_context",
         "open_weight"
@@ -7097,11 +7320,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "deepseek/deepseek-v4-flash",
@@ -7132,6 +7351,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v4-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "long_context",
         "open_weight"
@@ -7139,11 +7362,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "openai/gpt-5.4-image-2",
@@ -7177,17 +7396,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.4-image-2",
+      "types": [
+        "image_gen",
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出模态含 image",
         "输出文本，同时具备生成能力（双修模型）",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "image_gen",
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openrouter/pareto-code",
@@ -7218,6 +7437,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openrouter/pareto-code",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "code",
         "long_context"
@@ -7226,11 +7449,7 @@
         "输出文本，无专用品类标识",
         "标签 code：模型名含「code」",
         "标签 long_context：上下文 2,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "moonshotai/kimi-k2.6",
@@ -7251,9 +7470,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.65,
-        "output_per_mtok": 3.41,
-        "cache_read_per_mtok": 0.15
+        "input_per_mtok": 0.95,
+        "output_per_mtok": 4.0,
+        "cache_read_per_mtok": 0.16
       },
       "description": "Kimi K2.6 is Moonshot AI's next-generation multimodal model, designed for long-horizon coding, coding-driven UI/UX generation, and multi-agent orchestration. It handles complex end-to-end coding tasks across Python, Rust, and Go, and...",
       "canonical_slug": "moonshotai/kimi-k2.6-20260420",
@@ -7262,6 +7481,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k2.6",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "open_weight"
@@ -7270,11 +7493,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 agentic：命中「agent」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "anthropic/claude-opus-4.7",
@@ -7307,6 +7526,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-4.7",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -7316,11 +7539,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agents」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "z-ai/glm-5.1",
@@ -7351,16 +7570,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "google/gemma-4-26b-a4b-it",
@@ -7382,9 +7601,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.09,
-        "output_per_mtok": 0.3,
-        "cache_read_per_mtok": 0.05
+        "input_per_mtok": 0.0675,
+        "output_per_mtok": 0.225,
+        "cache_read_per_mtok": 0.0375
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -7393,17 +7612,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemma-4-31b-it",
@@ -7436,17 +7655,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemma-4-31b-it",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.6-plus",
@@ -7479,6 +7698,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.6-plus",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -7486,11 +7709,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "z-ai/glm-5v-turbo",
@@ -7523,6 +7742,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5v-turbo",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic"
       ],
@@ -7530,11 +7753,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 agentic：命中「agent」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "x-ai/grok-4.20-multi-agent",
@@ -7567,6 +7786,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/x-ai/grok-4.20-multi-agent",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -7576,11 +7799,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agent」",
         "标签 long_context：上下文 2,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "x-ai/grok-4.20",
@@ -7613,6 +7832,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/x-ai/grok-4.20",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -7622,11 +7845,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 2,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/lyria-3-pro-preview",
@@ -7659,6 +7878,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/lyria-3-pro-preview",
+      "types": [
+        "speech"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -7667,11 +7890,7 @@
         "输出文本，但模型名表明是专用生成/识别模型，不归入语言模型",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "speech"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/lyria-3-clip-preview",
@@ -7704,6 +7923,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/lyria-3-clip-preview",
+      "types": [
+        "speech"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -7712,11 +7935,7 @@
         "输出文本，但模型名表明是专用生成/识别模型，不归入语言模型",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "speech"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "rekaai/reka-edge",
@@ -7749,17 +7968,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/rekaai/reka-edge",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "minimax/minimax-m2.7",
@@ -7790,6 +8009,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/minimax/minimax-m2.7",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -7797,11 +8020,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "openai/gpt-5.4-nano",
@@ -7834,15 +8053,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.4-nano",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.4-mini",
@@ -7875,15 +8094,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.4-mini",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "mistralai/mistral-small-2603",
@@ -7915,17 +8134,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-small-2603",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "z-ai/glm-5-turbo",
@@ -7956,17 +8175,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5-turbo",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agent」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "nvidia/nemotron-3-super-120b-a12b",
@@ -7997,6 +8216,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/nvidia/nemotron-3-super-120b-a12b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -8004,11 +8227,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agent」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "bytedance-seed/seed-2.0-lite",
@@ -8041,6 +8260,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/bytedance-seed/seed-2.0-lite",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic"
       ],
@@ -8048,11 +8271,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 agentic：命中「agent」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.5-9b",
@@ -8085,17 +8304,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-9b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.4-pro",
@@ -8128,6 +8347,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.4-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -8135,11 +8358,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.4",
@@ -8172,6 +8391,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.4",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -8179,11 +8402,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,050,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-3.1-flash-lite-preview",
@@ -8218,6 +8437,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-3.1-flash-lite-preview",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -8225,11 +8448,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：audio/image/video",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "bytedance-seed/seed-2.0-mini",
@@ -8262,15 +8481,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/bytedance-seed/seed-2.0-mini",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-3.1-flash-image-preview",
@@ -8303,16 +8522,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-3.1-flash-image-preview",
+      "types": [
+        "image_gen"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出模态含 image",
         "输出文本，但模型名表明是专用生成/识别模型，不归入语言模型",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "image_gen"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.5-35b-a3b",
@@ -8345,17 +8564,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.5-27b",
@@ -8388,17 +8607,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-27b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.5-122b-a10b",
@@ -8431,17 +8650,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-122b-a10b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.5-flash-02-23",
@@ -8474,6 +8693,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-flash-02-23",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -8481,11 +8704,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-3.1-pro-preview-customtools",
@@ -8520,6 +8739,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-3.1-pro-preview-customtools",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -8527,11 +8750,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：audio/image/video",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.3-codex",
@@ -8564,6 +8783,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.3-codex",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "code",
         "agentic"
@@ -8573,11 +8796,7 @@
         "支持多模态输入：image",
         "标签 code：模型名含「codex」",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "aion-labs/aion-2.0",
@@ -8608,14 +8827,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/aion-labs/aion-2.0",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "google/gemini-3.1-pro-preview",
@@ -8650,6 +8869,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-3.1-pro-preview",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -8659,11 +8882,7 @@
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "anthropic/claude-sonnet-4.6",
@@ -8696,6 +8915,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthropic/claude-sonnet-4.6",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -8705,11 +8928,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agents」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.5-plus-02-15",
@@ -8742,6 +8961,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-plus-02-15",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -8749,11 +8972,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3.5-397b-a17b",
@@ -8786,17 +9005,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-397b-a17b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "minimax/minimax-m2.5",
@@ -8827,16 +9046,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/minimax/minimax-m2.5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "z-ai/glm-5",
@@ -8867,6 +9086,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -8874,11 +9097,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agent」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "anthropic/claude-opus-4.6",
@@ -8911,6 +9130,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-4.6",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -8920,11 +9143,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agents」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3-coder-next",
@@ -8955,6 +9174,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-coder-next",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "code",
         "agentic",
@@ -8964,11 +9187,7 @@
         "输出文本，无专用品类标识",
         "标签 code：模型名含「coder」",
         "标签 agentic：命中「agents」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "openrouter/free",
@@ -9000,15 +9219,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openrouter/free",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "moonshotai/kimi-k2.5",
@@ -9040,6 +9259,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k2.5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "open_weight"
@@ -9048,11 +9271,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 agentic：命中「agent」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "writer/palmyra-x5",
@@ -9083,6 +9302,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/writer/palmyra-x5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "long_context"
@@ -9091,11 +9314,7 @@
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agents」",
         "标签 long_context：上下文 1,040,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "openai/gpt-audio",
@@ -9128,16 +9347,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-audio",
+      "types": [
+        "speech"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出模态含 audio",
         "输出文本，但模型名表明是专用生成/识别模型，不归入语言模型",
         "支持多模态输入：audio"
-      ],
-      "types": [
-        "speech"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-audio-mini",
@@ -9170,16 +9389,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-audio-mini",
+      "types": [
+        "speech"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出模态含 audio",
         "输出文本，但模型名表明是专用生成/识别模型，不归入语言模型",
         "支持多模态输入：audio"
-      ],
-      "types": [
-        "speech"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "z-ai/glm-4.7-flash",
@@ -9210,6 +9429,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-4.7-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -9217,11 +9440,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "openai/gpt-5.2-codex",
@@ -9253,6 +9472,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.2-codex",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "code"
       ],
@@ -9260,11 +9483,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 code：模型名含「codex」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "z-ai/glm-4.7",
@@ -9295,6 +9514,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-4.7",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -9302,11 +9525,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agent」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "google/gemini-3-flash-preview",
@@ -9341,6 +9560,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-3-flash-preview",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -9350,11 +9573,7 @@
         "支持多模态输入：audio/image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "nvidia/nemotron-3-nano-30b-a3b",
@@ -9385,6 +9604,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/nvidia/nemotron-3-nano-30b-a3b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -9392,11 +9615,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "openai/gpt-5.2-chat",
@@ -9429,15 +9648,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.2-chat",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.2-pro",
@@ -9470,6 +9689,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.2-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic"
       ],
@@ -9477,11 +9700,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.2",
@@ -9514,6 +9733,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.2",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic"
       ],
@@ -9521,11 +9744,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "mistralai/devstral-2512",
@@ -9557,6 +9776,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/devstral-2512",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -9564,11 +9787,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "relace/relace-search",
@@ -9599,17 +9818,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/relace/relace-search",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "z-ai/glm-4.6v",
@@ -9642,17 +9861,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-4.6v",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.1-codex-max",
@@ -9684,6 +9903,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.1-codex-max",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "code",
         "agentic"
@@ -9693,11 +9916,7 @@
         "支持多模态输入：image",
         "标签 code：模型名含「codex」",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "amazon/nova-2-lite-v1",
@@ -9720,8 +9939,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.3,
-        "output_per_mtok": 2.5,
+        "input_per_mtok": 0.33,
+        "output_per_mtok": 2.75,
         "cache_read_per_mtok": null
       },
       "description": "Nova 2 Lite is a fast, cost-effective reasoning model for everyday workloads that can process text, images, and videos to generate text. Nova 2 Lite demonstrates standout capabilities in processing...",
@@ -9731,6 +9950,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/amazon/nova-2-lite-v1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -9738,11 +9961,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "mistralai/ministral-14b-2512",
@@ -9774,17 +9993,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/ministral-14b-2512",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "mistralai/ministral-8b-2512",
@@ -9816,17 +10035,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/ministral-8b-2512",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "mistralai/ministral-3b-2512",
@@ -9858,17 +10077,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/ministral-3b-2512",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "mistralai/mistral-large-2512",
@@ -9901,17 +10120,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-large-2512",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "deepseek/deepseek-v3.2",
@@ -9942,6 +10161,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v3.2",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -9949,11 +10172,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "anthropic/claude-opus-4.5",
@@ -9986,6 +10205,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-4.5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic"
       ],
@@ -9993,11 +10216,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-3-pro-image-preview",
@@ -10030,16 +10249,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-3-pro-image-preview",
+      "types": [
+        "image_gen"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出模态含 image",
         "输出文本，但模型名表明是专用生成/识别模型，不归入语言模型",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "image_gen"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.1",
@@ -10072,15 +10291,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.1-codex",
@@ -10112,6 +10331,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.1-codex",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "code"
       ],
@@ -10119,11 +10342,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 code：模型名含「codex」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5.1-codex-mini",
@@ -10155,6 +10374,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5.1-codex-mini",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "code"
       ],
@@ -10162,11 +10385,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 code：模型名含「codex」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "amazon/nova-premier-v1",
@@ -10198,6 +10417,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/amazon/nova-premier-v1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -10205,11 +10428,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "perplexity/sonar-pro-search",
@@ -10241,6 +10460,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/perplexity/sonar-pro-search",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic"
       ],
@@ -10248,11 +10471,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "mistralai/voxtral-small-24b-2507",
@@ -10285,6 +10504,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/voxtral-small-24b-2507",
+      "types": [
+        "speech"
+      ],
+      "multimodal": true,
       "tags": [
         "translate",
         "open_weight"
@@ -10294,11 +10517,7 @@
         "输出文本，但模型名表明是专用生成/识别模型，不归入语言模型",
         "支持多模态输入：audio",
         "标签 translate：命中「translation」"
-      ],
-      "types": [
-        "speech"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-oss-safeguard-20b",
@@ -10329,6 +10548,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-oss-safeguard-20b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "safety",
         "open_weight"
@@ -10336,11 +10559,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 safety：模型名含「safeguard」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "anthropic/claude-haiku-4.5",
@@ -10373,15 +10592,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthropic/claude-haiku-4.5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3-vl-8b-instruct",
@@ -10413,17 +10632,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-vl-8b-instruct",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5-image",
@@ -10457,17 +10676,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5-image",
+      "types": [
+        "image_gen",
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出模态含 image",
         "输出文本，同时具备生成能力（双修模型）",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "image_gen",
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-2.5-flash-image",
@@ -10500,16 +10719,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-2.5-flash-image",
+      "types": [
+        "image_gen"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出模态含 image",
         "输出文本，但模型名表明是专用生成/识别模型，不归入语言模型",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "image_gen"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -10541,17 +10760,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-vl-30b-a3b-instruct",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5-pro",
@@ -10584,15 +10803,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "z-ai/glm-4.6",
@@ -10623,16 +10842,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-4.6",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "anthropic/claude-sonnet-4.5",
@@ -10665,6 +10884,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthropic/claude-sonnet-4.5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "long_context"
@@ -10674,11 +10897,7 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agents」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "deepseek/deepseek-v3.2-exp",
@@ -10709,16 +10928,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v3.2-exp",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "thedrummer/cydonia-24b-v4.1",
@@ -10749,16 +10968,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/thedrummer/cydonia-24b-v4.1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "relace/relace-apply-3",
@@ -10789,14 +11008,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/relace/relace-apply-3",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "qwen/qwen3-vl-235b-a22b-instruct",
@@ -10828,17 +11047,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-vl-235b-a22b-instruct",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "deepseek/deepseek-v3.1-terminus",
@@ -10869,6 +11088,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-v3.1-terminus",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -10876,11 +11099,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agent」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "qwen/qwen3-coder-flash",
@@ -10911,6 +11130,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-coder-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "code",
         "agentic",
@@ -10921,11 +11144,7 @@
         "标签 code：模型名含「coder」",
         "标签 agentic：命中「agent」",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "qwen/qwen3-next-80b-a3b-instruct",
@@ -10956,16 +11175,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-next-80b-a3b-instruct",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "nousresearch/hermes-4-405b",
@@ -10996,16 +11215,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/nousresearch/hermes-4-405b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "deepseek/deepseek-chat-v3.1",
@@ -11036,16 +11255,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-chat-v3.1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "z-ai/glm-4.5v",
@@ -11077,6 +11296,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-4.5v",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "open_weight"
@@ -11085,11 +11308,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 agentic：命中「agent」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5",
@@ -11122,15 +11341,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5-mini",
@@ -11163,15 +11382,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5-mini",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-5-nano",
@@ -11204,15 +11423,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-5-nano",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-oss-120b",
@@ -11243,6 +11462,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-oss-120b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -11250,11 +11473,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "openai/gpt-oss-20b",
@@ -11285,16 +11504,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-oss-20b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "anthropic/claude-opus-4.1",
@@ -11327,6 +11546,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthropic/claude-opus-4.1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic"
       ],
@@ -11334,11 +11557,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "mistralai/codestral-2508",
@@ -11370,14 +11589,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/codestral-2508",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "qwen/qwen3-coder-30b-a3b-instruct",
@@ -11408,6 +11627,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "code",
         "agentic",
@@ -11417,11 +11640,7 @@
         "输出文本，无专用品类标识",
         "标签 code：模型名含「coder」",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "qwen/qwen3-30b-a3b-instruct-2507",
@@ -11452,16 +11671,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "z-ai/glm-4.5",
@@ -11492,6 +11711,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-4.5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -11499,11 +11722,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agent」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "z-ai/glm-4.5-air",
@@ -11534,6 +11753,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-4.5-air",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -11541,11 +11764,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agent」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "qwen/qwen3-coder",
@@ -11576,6 +11795,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-coder",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "code",
         "agentic",
@@ -11585,11 +11808,7 @@
         "输出文本，无专用品类标识",
         "标签 code：模型名含「coder」",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "bytedance/ui-tars-1.5-7b",
@@ -11621,6 +11840,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/bytedance/ui-tars-1.5-7b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "open_weight"
@@ -11629,11 +11852,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 agentic：命中「agent」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-2.5-flash-lite",
@@ -11668,6 +11887,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-2.5-flash-lite",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -11675,11 +11898,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：audio/image/video",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3-235b-a22b-2507",
@@ -11710,16 +11929,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
@@ -11750,16 +11969,56 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
+      ]
+    },
+    {
+      "id": "tngtech/deepseek-r1t2-chimera",
+      "name": "DeepSeek R1T2 Chimera",
+      "vendor": "TNG Tech",
+      "released": "2025-07-08",
+      "created": 1751986985,
+      "context_length": 131072,
+      "max_output": 32768,
+      "is_open_weight": true,
+      "hugging_face_id": "tngtech/DeepSeek-TNG-R1T2-Chimera",
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
       ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 1.0,
+        "output_per_mtok": 2.625,
+        "cache_read_per_mtok": 0.02
+      },
+      "description": "DeepSeek-TNG-R1T2-Chimera is the second-generation Chimera model from TNG Tech. It is a 671 B-parameter mixture-of-experts text-generation model assembled from DeepSeek-AI’s R1-0528, R1, and V3-0324 checkpoints with an Assembly-of-Experts merge. The...",
+      "canonical_slug": "tngtech/deepseek-r1t2-chimera",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/tngtech/deepseek-r1t2-chimera",
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "morph/morph-v3-large",
@@ -11790,14 +12049,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/morph/morph-v3-large",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "morph/morph-v3-fast",
@@ -11828,14 +12087,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/morph/morph-v3-fast",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "mistralai/mistral-small-3.2-24b-instruct",
@@ -11867,6 +12126,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-small-3.2-24b-instruct",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "agentic",
         "open_weight"
@@ -11875,11 +12138,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 agentic：命中「function calling」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/o3-pro",
@@ -11912,6 +12171,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/o3-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "reasoning"
       ],
@@ -11919,11 +12182,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 reasoning：模型名含「o3-pro」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemini-2.5-pro-preview",
@@ -11957,6 +12216,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemini-2.5-pro-preview",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -11964,11 +12227,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：audio/image",
         "标签 long_context：上下文 1,048,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "deepseek/deepseek-r1-0528",
@@ -11999,16 +12258,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-r1-0528",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "meta-llama/llama-guard-4-12b",
@@ -12040,6 +12299,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/meta-llama/llama-guard-4-12b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "safety",
         "open_weight"
@@ -12048,11 +12311,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 safety：模型名含「guard」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen3-30b-a3b",
@@ -12083,6 +12342,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-30b-a3b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -12090,11 +12353,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agent」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "qwen/qwen3-14b",
@@ -12125,16 +12384,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-14b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "qwen/qwen3-32b",
@@ -12165,16 +12424,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-32b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "openai/o3",
@@ -12207,6 +12466,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/o3",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "reasoning"
       ],
@@ -12214,11 +12477,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 reasoning：模型名含「o3」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-4.1",
@@ -12251,6 +12510,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-4.1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -12258,11 +12521,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,047,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-4.1-mini",
@@ -12295,6 +12554,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-4.1-mini",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -12302,11 +12565,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,047,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-4.1-nano",
@@ -12339,6 +12598,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-4.1-nano",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context"
       ],
@@ -12346,11 +12609,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,047,576"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "meta-llama/llama-4-maverick",
@@ -12382,17 +12641,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/meta-llama/llama-4-maverick",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "meta-llama/llama-4-scout",
@@ -12424,6 +12683,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/meta-llama/llama-4-scout",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "long_context",
         "open_weight"
@@ -12432,11 +12695,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 long_context：上下文 1,310,720"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "deepseek/deepseek-chat-v3-0324",
@@ -12467,16 +12726,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-chat-v3-0324",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "mistralai/mistral-small-3.1-24b-instruct",
@@ -12508,17 +12767,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-small-3.1-24b-instruct",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemma-3-4b-it",
@@ -12550,17 +12809,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemma-3-4b-it",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemma-3-12b-it",
@@ -12592,17 +12851,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemma-3-12b-it",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "cohere/command-a",
@@ -12633,6 +12892,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/cohere/command-a",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -12640,11 +12903,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「agentic」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "rekaai/reka-flash-3",
@@ -12675,6 +12934,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/rekaai/reka-flash-3",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -12682,11 +12945,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「function calling」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "google/gemma-3-27b-it",
@@ -12718,17 +12977,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemma-3-27b-it",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "thedrummer/skyfall-36b-v2",
@@ -12759,16 +13018,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/thedrummer/skyfall-36b-v2",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "perplexity/sonar-reasoning-pro",
@@ -12800,6 +13059,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/perplexity/sonar-reasoning-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "reasoning"
       ],
@@ -12807,11 +13070,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 reasoning：模型名含「reasoning」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "perplexity/sonar-pro",
@@ -12843,15 +13102,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/perplexity/sonar-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "perplexity/sonar-deep-research",
@@ -12882,14 +13141,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/perplexity/sonar-deep-research",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "mistralai/mistral-saba",
@@ -12921,14 +13180,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-saba",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "aion-labs/aion-rp-llama-3.1-8b",
@@ -12959,16 +13218,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/aion-labs/aion-rp-llama-3.1-8b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "qwen/qwen2.5-vl-72b-instruct",
@@ -13000,17 +13259,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen2.5-vl-72b-instruct",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "qwen/qwen-plus",
@@ -13041,17 +13300,17 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen-plus",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "long_context"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 long_context：上下文 1,000,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "mistralai/mistral-small-24b-instruct-2501",
@@ -13082,16 +13341,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-small-24b-instruct-2501",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "perplexity/sonar",
@@ -13123,15 +13382,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/perplexity/sonar",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "microsoft/phi-4",
@@ -13162,16 +13421,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/microsoft/phi-4",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "deepseek/deepseek-chat",
@@ -13202,16 +13461,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/deepseek/deepseek-chat",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "cohere/command-r7b-12-2024",
@@ -13242,6 +13501,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/cohere/command-r7b-12-2024",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -13249,11 +13512,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「tool use」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "meta-llama/llama-3.3-70b-instruct",
@@ -13284,16 +13543,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/meta-llama/llama-3.3-70b-instruct",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "amazon/nova-lite-v1",
@@ -13325,15 +13584,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/amazon/nova-lite-v1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "amazon/nova-micro-v1",
@@ -13364,14 +13623,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/amazon/nova-micro-v1",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "amazon/nova-pro-v1",
@@ -13403,15 +13662,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/amazon/nova-pro-v1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-4o-2024-11-20",
@@ -13444,15 +13703,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-4o-2024-11-20",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "mistralai/mistral-large-2407",
@@ -13484,16 +13743,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-large-2407",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "qwen/qwen-2.5-coder-32b-instruct",
@@ -13524,6 +13783,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen-2.5-coder-32b-instruct",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "code",
         "open_weight"
@@ -13531,11 +13794,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 code：模型名含「coder」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "thedrummer/unslopnemo-12b",
@@ -13566,6 +13825,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/thedrummer/unslopnemo-12b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "long_context",
         "open_weight"
@@ -13573,11 +13836,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 long_context：上下文 1,024,000"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "anthracite-org/magnum-v4-72b",
@@ -13608,16 +13867,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/anthracite-org/magnum-v4-72b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "meta-llama/llama-3.2-3b-instruct",
@@ -13648,16 +13907,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/meta-llama/llama-3.2-3b-instruct",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "qwen/qwen-2.5-72b-instruct",
@@ -13688,16 +13947,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen-2.5-72b-instruct",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "cohere/command-r-08-2024",
@@ -13728,6 +13987,10 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/cohere/command-r-08-2024",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "agentic",
         "open_weight"
@@ -13735,11 +13998,7 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "标签 agentic：命中「tool use」"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "cohere/command-r-plus-08-2024",
@@ -13770,16 +14029,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/cohere/command-r-plus-08-2024",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "sao10k/l3-lunaris-8b",
@@ -13810,16 +14069,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/sao10k/l3-lunaris-8b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "openai/gpt-4o-2024-08-06",
@@ -13852,15 +14111,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-4o-2024-08-06",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "meta-llama/llama-3.1-70b-instruct",
@@ -13891,16 +14150,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/meta-llama/llama-3.1-70b-instruct",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "meta-llama/llama-3.1-8b-instruct",
@@ -13931,16 +14190,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "mistralai/mistral-nemo",
@@ -13971,16 +14230,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-nemo",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "openai/gpt-4o-mini",
@@ -14013,15 +14272,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-4o-mini",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-4o-mini-2024-07-18",
@@ -14054,15 +14313,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-4o-mini-2024-07-18",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "google/gemma-2-27b-it",
@@ -14093,16 +14352,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemma-2-27b-it",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "openai/gpt-4o",
@@ -14135,15 +14394,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-4o",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "openai/gpt-4o-2024-05-13",
@@ -14176,15 +14435,15 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-4o-2024-05-13",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
       "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": true
+      ]
     },
     {
       "id": "mistralai/mixtral-8x22b-instruct",
@@ -14216,16 +14475,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/mixtral-8x22b-instruct",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "mistralai/mistral-large",
@@ -14257,14 +14516,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mistralai/mistral-large",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "openai/gpt-3.5-turbo-0613",
@@ -14295,14 +14554,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-3.5-turbo-0613",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "openai/gpt-3.5-turbo-16k",
@@ -14333,14 +14592,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-3.5-turbo-16k",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "mancer/weaver",
@@ -14371,14 +14630,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/mancer/weaver",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     },
     {
       "id": "undi95/remm-slerp-l2-13b",
@@ -14409,16 +14668,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/undi95/remm-slerp-l2-13b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "gryphe/mythomax-l2-13b",
@@ -14449,16 +14708,16 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/gryphe/mythomax-l2-13b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
       "tags": [
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ],
-      "types": [
-        "llm"
-      ],
-      "multimodal": false
+      ]
     },
     {
       "id": "openai/gpt-4",
@@ -14489,14 +14748,14 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/openai/gpt-4",
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ],
       "types": [
         "llm"
       ],
-      "multimodal": false
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
     }
   ],
   "source": "https://openrouter.ai/api/v1/models",

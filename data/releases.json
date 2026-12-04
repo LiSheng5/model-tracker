@@ -1536,7 +1536,7 @@
     "model_tags": [
       "long_context"
     ],
-    "linked_model": "anthropic/claude-fable-5.2",
+    "linked_model": "anthropic/claude-mythos-5.2",
     "model_types": [
       "llm"
     ],
@@ -2180,7 +2180,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-04T18:34:02+08:00",
+      "decided_at": "2026-12-04T23:02:07+00:00",
       "rule_version": 1
     }
   },
@@ -2246,19 +2246,19 @@
         "仅摘要提及模型「Codex-powered」，标题无模型名，需人工确认"
       ],
       "auto": false,
-      "decided_at": "2026-12-04T18:34:02+08:00",
+      "decided_at": "2026-12-04T23:02:07+00:00",
       "rule_version": 1
     }
   },
   {
     "company": "OpenAI",
     "title": "Try ChatGPT (opens in a new window)",
-    "date": null,
+    "date": "2026-08-14",
     "url": "https://chatgpt.com/",
     "summary": "",
     "category": "company_news",
     "status": "rejected",
-    "published_at": "",
+    "published_at": "2026-08-14",
     "detected_at": "2026-12-04T15:21:58+08:00",
     "backfill": false,
     "agent": {
@@ -2319,12 +2319,12 @@
   {
     "company": "OpenAI",
     "title": "ChatGPT Business (opens in a new window)",
-    "date": null,
+    "date": "2025-06-13",
     "url": "https://chatgpt.com/business/",
     "summary": "",
     "category": "company_news",
     "status": "rejected",
-    "published_at": "",
+    "published_at": "2025-06-13",
     "detected_at": "2026-12-04T15:21:58+08:00",
     "backfill": false,
     "agent": {
@@ -2341,12 +2341,12 @@
   {
     "company": "OpenAI",
     "title": "ChatGPT Enterprise (opens in a new window)",
-    "date": null,
+    "date": "2025-11-19",
     "url": "https://chatgpt.com/business/enterprise/",
     "summary": "",
     "category": "company_news",
     "status": "rejected",
-    "published_at": "",
+    "published_at": "2025-11-19",
     "detected_at": "2026-12-04T15:21:58+08:00",
     "backfill": false,
     "agent": {
@@ -2363,12 +2363,12 @@
   {
     "company": "OpenAI",
     "title": "ChatGPT for Education (opens in a new window)",
-    "date": null,
+    "date": "2025-06-13",
     "url": "https://chatgpt.com/business/education/",
     "summary": "",
     "category": "company_news",
     "status": "rejected",
-    "published_at": "",
+    "published_at": "2025-06-13",
     "detected_at": "2026-12-04T15:21:58+08:00",
     "backfill": false,
     "agent": {
@@ -2764,7 +2764,7 @@
         "标题含模型名「Gemini 4」，但无明确发布动词，需人工确认"
       ],
       "auto": false,
-      "decided_at": "2026-12-04T18:34:02+08:00",
+      "decided_at": "2026-12-04T23:02:07+00:00",
       "rule_version": 1
     }
   },
@@ -2957,7 +2957,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-04T18:34:02+08:00",
+      "decided_at": "2026-12-04T23:02:07+00:00",
       "rule_version": 1
     }
   },
@@ -3006,7 +3006,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-04T18:34:02+08:00",
+      "decided_at": "2026-12-04T23:02:07+00:00",
       "rule_version": 1
     }
   },
@@ -3028,7 +3028,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-04T18:34:02+08:00",
+      "decided_at": "2026-12-04T23:02:07+00:00",
       "rule_version": 1
     }
   },
@@ -3050,7 +3050,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-04T18:34:02+08:00",
+      "decided_at": "2026-12-04T23:02:07+00:00",
       "rule_version": 1
     }
   },
@@ -3072,7 +3072,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-04T18:34:02+08:00",
+      "decided_at": "2026-12-04T23:02:07+00:00",
       "rule_version": 1
     }
   },
@@ -3116,7 +3116,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-04T18:34:02+08:00",
+      "decided_at": "2026-12-04T23:02:07+00:00",
       "rule_version": 1
     }
   },
@@ -3138,7 +3138,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-04T18:34:02+08:00",
+      "decided_at": "2026-12-04T23:02:07+00:00",
       "rule_version": 1
     }
   },
@@ -3160,7 +3160,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-04T18:34:02+08:00",
+      "decided_at": "2026-12-04T23:02:07+00:00",
       "rule_version": 1
     }
   },
@@ -3231,7 +3231,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-04T18:34:02+08:00",
+      "decided_at": "2026-12-04T23:02:07+00:00",
       "rule_version": 1
     }
   },
@@ -3524,7 +3524,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-04T18:34:02+08:00",
+      "decided_at": "2026-12-04T23:02:07+00:00",
       "rule_version": 1
     }
   },
@@ -3813,7 +3813,249 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-04T18:34:02+08:00",
+      "decided_at": "2026-12-04T23:02:07+00:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "Expanding AI access for California’s public servants",
+    "date": "2026-12-04",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-12-04T16:00:00+00:00",
+    "detected_at": "2026-12-04T23:00:14+00:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T23:02:07+00:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "xAI",
+    "title": "Read post : Introducing Grok 4.7",
+    "date": "2026-09-21",
+    "url": "https://spacexsi.com/news/grok-4-7",
+    "summary": "",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-09-21",
+    "detected_at": "2026-12-04T23:00:51+00:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T23:02:07+00:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "xAI",
+    "title": "Read post : Introducing the SpaceX Super Intelligence Partner Network",
+    "date": "2026-10-22",
+    "url": "https://spacexsi.com/news/partnernetworkannouncement",
+    "summary": "",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "2026-10-22",
+    "detected_at": "2026-12-04T23:00:51+00:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.85,
+      "reasons": [
+        "无模型名，命中公司新闻信号（合作/政策/客户案例）"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T23:02:07+00:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "xAI",
+    "title": "Product Aug 21, 2026 Grok 4.6 on Gemini Enterprise Agent Platform svg]:size-4 bg-background text-primary/60 group-hover:text-primary...",
+    "date": "2026-08-21",
+    "url": "https://spacexsi.com/news/grok-4-6-vertex-ai",
+    "summary": "",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-08-21",
+    "detected_at": "2026-12-04T23:00:51+00:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T23:02:07+00:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "xAI",
+    "title": "Product Aug 12, 2026 Introducing Grok 4.6 svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary...",
+    "date": "2026-08-12",
+    "url": "https://spacexsi.com/news/grok-4-6",
+    "summary": "",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-08-12",
+    "detected_at": "2026-12-04T23:00:51+00:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T23:02:07+00:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "xAI",
+    "title": "Product Jul 29, 2026 Introducing Grok Voice 2.0 svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary...",
+    "date": "2026-07-29",
+    "url": "https://spacexsi.com/news/grok-voice-think-fast-2",
+    "summary": "",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-07-29",
+    "detected_at": "2026-12-04T23:00:51+00:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T23:02:07+00:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "xAI",
+    "title": "Product Jul 16, 2026 Introducing Grok 4.5 svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary...",
+    "date": "2026-07-16",
+    "url": "https://spacexsi.com/news/grok-4-5",
+    "summary": "",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-07-16",
+    "detected_at": "2026-12-04T23:00:51+00:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T23:02:07+00:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Tencent Hunyuan",
+    "title": "产品概述 提供腾讯混元大模型简介、功能介绍等说明",
+    "date": "2026-11-24",
+    "url": "https://cloud.tencent.com/document/product/1729/104753",
+    "summary": "",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-11-24",
+    "detected_at": "2026-12-04T23:01:10+00:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T23:02:07+00:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Tencent Hunyuan",
+    "title": "快速入门 提供如何快速接入腾讯混元大模型介绍说明",
+    "date": "2026-04-27",
+    "url": "https://cloud.tencent.com/document/product/1729/97730",
+    "summary": "",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-04-27",
+    "detected_at": "2026-12-04T23:01:10+00:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T23:02:07+00:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Tencent Hunyuan",
+    "title": "购买指南 提供腾讯混元大模型相关资源的计费方式、产品价格等说明",
+    "date": "2026-06-26",
+    "url": "https://cloud.tencent.com/document/product/1729/97731",
+    "summary": "",
+    "category": "company_news",
+    "status": "pending",
+    "published_at": "2026-06-26",
+    "detected_at": "2026-12-04T23:01:10+00:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.3,
+      "reasons": [
+        "未命中任何模型名或分类信号，无法判断"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-04T23:02:07+00:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "Tencent Hunyuan",
+    "title": "腾讯混元大模型",
+    "date": null,
+    "url": "https://cloud.tencent.com/document/product/1729",
+    "summary": "",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "",
+    "detected_at": "2026-12-04T23:01:10+00:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.97,
+      "reasons": [
+        "标题「腾讯混元大模型」是网页导航/页脚元素，非内容条目"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-04T23:02:07+00:00",
       "rule_version": 1
     }
   }

@@ -1,1 +1,2085 @@
-{"version":1,"updated_at":"2026-12-04T15:26:42+08:00","sources":{"OpenAI::rss::https://openai.com/news/rss.xml":{"company":"OpenAI","type":"rss","url":"https://openai.com/news/rss.xml","checked_at":"2026-12-04T15:21:56+08:00","items":{"b8403734b9e4d76e":{"title":"Strengthening NATO and allied cyber defenses with AI","url":"https://openai.com/index/strengthening-nato-allied-cyber-defences-ai","date":"2026-11-17"},"8a3663750f879225":{"title":"Introducing OpenAI for Chile","url":"https://openai.com/index/introducing-openai-for-chile","date":"2026-11-17"},"76ecc3d3d9141702":{"title":"Broadening access to AI for scientists","url":"https://openai.com/index/expanding-chatgpt-for-academic-researchers","date":"2026-11-16"},"617e360efce0f802":{"title":"Strengthening the fight against online child sexual abuse with new tools and support","url":"https://openai.com/index/strengthening-online-child-safety","date":"2026-11-16"},"46497d870d02517f":{"title":"Science at the Frontier: How scientists use ChatGPT","url":"https://openai.com/index/science-at-the-frontier","date":"2026-11-16"},"24ae4d88437df69d":{"title":"How Revolut raises ambition without lowering the bar","url":"https://openai.com/business/customer-stories/revolut","date":"2026-11-16"},"6a932b32a989c345":{"title":"LVMH’s Media Division announces strategic partnership with OpenAI","url":"https://openai.com/index/lvmh-media-division-partnership","date":"2026-11-16"},"990bf96c7c88786e":{"title":"Our first phase of embedded assessments","url":"https://openai.com/index/our-first-phase-of-embedded-assessments","date":"2026-11-16"},"aa20a4f8d70fb1ee":{"title":"More ways to move care forward with ChatGPT for Healthcare","url":"https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare","date":"2026-11-16"},"bd01ec0e650b24a8":{"title":"Advancing computer-use agents for healthcare teams","url":"https://openai.com/index/advancing-computer-use-for-healthcare-teams","date":"2026-11-16"},"e58d2af0ebd2fe21":{"title":"The King’s Trust and OpenAI launch £1m partnership","url":"https://openai.com/index/the-kings-trust-and-openai","date":"2026-11-16"},"9de77c2128f69261":{"title":"At Holiday Extras, dots get to work before anyone asks","url":"https://openai.com/business/customer-stories/holiday-extras-dots","date":"2026-11-16"},"13174958076e6fdf":{"title":"A step toward defining the Standard Model on a lattice","url":"https://openai.com/index/step-toward-defining-the-standard-model","date":"2026-11-15"},"250cb208537e2663":{"title":"Our new blog for science","url":"https://openai.com/index/our-new-blog-for-science","date":"2026-11-15"},"9ea0e740cedca8da":{"title":"Introducing ChatGPT Wallet","url":"https://openai.com/index/introducing-chatgpt-wallet","date":"2026-11-13"},"e5dbbd801ab8ec27":{"title":"Shield helps technicians hand off legacy portal work with OpenAI","url":"https://openai.com/business/customer-stories/shield","date":"2026-11-13"},"77cb1dc6807628a4":{"title":"How Amplitude ships product improvements in 1–2 days with OpenAI","url":"https://openai.com/business/customer-stories/amplitude","date":"2026-11-12"},"2a6f6b16afdf4c62":{"title":"Gondola doubles revenue as its team builds more with Codex","url":"https://openai.com/business/customer-stories/gondola","date":"2026-11-12"},"da146c4ec6c24f29":{"title":"Holiday Extras is rethinking what it can build with Codex","url":"https://openai.com/business/customer-stories/holidays-extras-codex","date":"2026-11-12"},"2c99c3fb5f8050e8":{"title":"Supporting research on AI and children’s safety","url":"https://openai.com/index/children-first-declaration","date":"2026-11-12"},"c05ed74e41ab3054":{"title":"Gilbert + Tobin rethinks the business of law with AI","url":"https://openai.com/index/gilbert-tobin-sam-nickless","date":"2026-11-12"},"1aa8e6de910fb10c":{"title":"ChatGPT Plus for veterans and servicemembers","url":"https://openai.com/index/chatgpt-plus-for-veterans","date":"2026-11-11"},"87730cf416668f98":{"title":"JioStar’s chief architect on AI discovery at 500M-user scale","url":"https://openai.com/index/jiostar-vijay-seshadri","date":"2026-11-11"},"e0b56f2e6a68baee":{"title":"Helping caregivers use AI in everyday life","url":"https://openai.com/index/helping-caregivers-use-ai-in-everyday-life","date":"2026-11-10"},"d8750c226a3bc96b":{"title":"Introducing Businesses in ChatGPT","url":"https://openai.com/index/introducing-businesses-chatgpt","date":"2026-11-10"},"41ac0e11cbc3bfcc":{"title":"Closing the AI guidance gap in education","url":"https://openai.com/index/closing-ai-guidance-gap-education","date":"2026-11-10"},"8403cda0dbd6d3eb":{"title":"Singapore Airlines elevates travel & work with OpenAI technology","url":"https://openai.com/index/singapore-airlines-travel-work","date":"2026-11-10"},"a2aa97dcf77babb4":{"title":"Work at the Frontier: AI’s effect on freelance work","url":"https://openai.com/index/ai-effect-on-freelance-work","date":"2026-11-10"},"b989a4b7db472e67":{"title":"Cogent and OpenAI build cyber defense factories for enterprises","url":"https://openai.com/index/cogent-security","date":"2026-11-10"},"5dbeac63048e82e2":{"title":"ChatGPT Enterprise now available in AWS Marketplace","url":"https://openai.com/index/chatgpt-enterprise-aws-marketplace","date":"2026-11-09"},"c5c4f22499e7b3cb":{"title":"How we measure alignment","url":"https://openai.com/index/how-we-measure-alignment","date":"2026-12-03"},"b75504c87a069e86":{"title":"Intuit and OpenAI build NightFalcon to secure complex workflows","url":"https://openai.com/business/customer-stories/intuit","date":"2026-12-03"},"18f89dffa4ce5165":{"title":"Pillsbury is rethinking access to its collective legal knowledge","url":"https://openai.com/business/customer-stories/pillsbury","date":"2026-12-03"},"66490fbfc602d730":{"title":"The demand for frontier intelligence","url":"https://openai.com/index/the-demand-for-frontier-intelligence","date":"2026-12-02"},"cc68a45106029142":{"title":"How Leave a Nest’s CIO caught an outdated slide with his dot","url":"https://openai.com/business/customer-stories/leave-a-nest","date":"2026-12-02"},"111f8d17add082a8":{"title":"OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots","url":"https://openai.com/index/expanding-our-salesforce-partnership","date":"2026-12-02"},"a4322bb5b744d5ac":{"title":"Joint statement on transition to post-quantum cryptography","url":"https://openai.com/index/joint-statement-post-quantum-cryptography","date":"2026-12-02"},"e30dde3eb3f9a01d":{"title":"How GoDaddy brings OpenAI Daybreak into everyday security work","url":"https://openai.com/business/customer-stories/godaddy","date":"2026-12-02"},"2cdaf69a9603ce87":{"title":"Momentic builds software tests that adapt as products change","url":"https://openai.com/business/customer-stories/momentic","date":"2026-12-02"},"48effaf4549723fc":{"title":"Bringing dots to more people in ChatGPT","url":"https://openai.com/index/bringing-dots-to-more-people-in-chatgpt","date":"2026-12-02"},"921527e14b4c6fcd":{"title":"OpenAI and AWS expand partnership at re:Invent","url":"https://openai.com/index/openai-aws-reinvent-2026","date":"2026-12-01"},"e371650823c49f21":{"title":"Netomi unlocks the agentic web for the enterprise","url":"https://openai.com/business/customer-stories/netomi-2026","date":"2026-11-30"},"484f3ccbddbe3ebb":{"title":"People must remain in control of the future","url":"https://openai.com/index/people-must-remain-in-control-of-the-future","date":"2026-11-30"},"ff7e5a3a870c6d52":{"title":"Smart Biz iT builds a cyber coach for small businesses with dots","url":"https://openai.com/business/customer-stories/smart-biz-it-dots","date":"2026-11-30"},"36d4fe258b3f4df5":{"title":"GPT-6 models demonstrate intrinsic protein-design capabilities","url":"https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities","date":"2026-11-24"},"f9628b898d11ed96":{"title":"Searching for distant planets with Astra","url":"https://openai.com/index/searching-for-distant-planets-with-astra","date":"2026-11-24"},"3c4ae0099b92eb06":{"title":"Clay helps sales teams win with Codex and ChatGPT","url":"https://openai.com/business/customer-stories/clay-plugins-openai","date":"2026-11-24"},"423c135630702192":{"title":"How iFood scales coding agents across 15,000 repositories","url":"https://openai.com/business/customer-stories/ifood","date":"2026-11-24"},"9bb6047f6f042cab":{"title":"How Intentful uses dots to make more time for growth","url":"https://openai.com/business/customer-stories/intentful-dots","date":"2026-11-24"},"1c46def03a64d3f2":{"title":"OpenAI and Cisco introduce Shirudo","url":"https://openai.com/index/introducing-shirudo","date":"2026-11-23"},"431ad022923c0424":{"title":"Connected intelligence for in-house legal","url":"https://openai.com/business/learn/connected-intelligence-for-in-house-legal","date":"2026-11-23"},"b4f87d322cba8405":{"title":"Richpanel helps companies automate 50% of support in 30 days","url":"https://openai.com/business/customer-stories/richpanel-ai-customer-support","date":"2026-11-23"},"3e5805ea10afd74d":{"title":"Perplexity and Intelligence","url":"https://openai.com/index/perplexity-and-intelligence","date":"2026-11-22"},"3fbbdd40f013d614":{"title":"Combatting adversarial distillation","url":"https://openai.com/index/combatting-adversarial-distillation","date":"2026-11-20"},"de41c6c5dcc53f6c":{"title":"Hebbia sees improvements in financial research with GPT-6 Astra","url":"https://openai.com/business/customer-stories/hebbia","date":"2026-11-20"},"0de2d634fe53b92f":{"title":"Can AI help scientists identify promising drug candidates?","url":"https://openai.com/index/introducing-medchembench","date":"2026-11-20"},"7b5580ecd6f440a3":{"title":"How OpenAI’s Performance Factory keeps ChatGPT fast","url":"https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast","date":"2026-11-19"},"3b0a325b74fee049":{"title":"Get started with Daybreak Blue","url":"https://openai.com/business/learn/daybreak-blue-onboarding-demo","date":"2026-11-19"},"ebc4b95204e078d8":{"title":"Deploying Daybreak Red","url":"https://openai.com/business/learn/deploying-daybreak-red","date":"2026-11-19"},"5a909596c72e1e3d":{"title":"Explore the Codex Security Plugin","url":"https://openai.com/business/learn/codex-security-plugin-demo","date":"2026-11-19"}}},"Alibaba Qwen::rss::https://qwenlm.github.io/blog/index.xml":{"company":"Alibaba Qwen","type":"rss","url":"https://qwenlm.github.io/blog/index.xml","checked_at":"2026-12-04T15:22:09+08:00","items":{"5cb4f6bea2a29d52":{"title":"Qwen3Guard: Real-time Safety for Your Token Stream","url":"https://qwenlm.github.io/blog/qwen3guard/","date":"2025-09-22"},"1d120dfda5470807":{"title":"Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency","url":"https://qwenlm.github.io/blog/qwen-image-edit/","date":"2025-08-18"},"8defe18728f9b399":{"title":"Qwen-Image: Crafting with Native Text Rendering","url":"https://qwenlm.github.io/blog/qwen-image/","date":"2025-08-04"},"709a27c1f95e298c":{"title":"GSPO: Towards Scalable Reinforcement Learning for Language Models","url":"https://qwenlm.github.io/blog/gspo/","date":"2025-07-27"},"45f49598086c9efe":{"title":"Qwen-MT: Where Speed Meets Smart Translation","url":"https://qwenlm.github.io/blog/qwen-mt/","date":"2025-07-24"},"1878b0cf0acd5c09":{"title":"Qwen3-Coder: Agentic Coding in the World","url":"https://qwenlm.github.io/blog/qwen3-coder/","date":"2025-07-22"},"fdc4b9816eddf778":{"title":"Time to Speak Some Dialects, Qwen-TTS!","url":"https://qwenlm.github.io/blog/qwen-tts/","date":"2025-06-27"},"edaf4c0fa30e084e":{"title":"Qwen VLo: From \"Understanding\" the World to \"Depicting\" It","url":"https://qwenlm.github.io/blog/qwen-vlo/","date":"2025-06-26"},"62a9d6c4964664b3":{"title":"Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models","url":"https://qwenlm.github.io/blog/qwen3-embedding/","date":"2025-06-05"},"d98b66e3ffcf4247":{"title":"Qwen3: Think Deeper, Act Faster","url":"https://qwenlm.github.io/blog/qwen3/","date":"2025-04-28"},"df8746acacdd0c5f":{"title":"QVQ-Max: Think with Evidence","url":"https://qwenlm.github.io/blog/qvq-max-preview/","date":"2025-03-27"},"4aa999b027dbacd2":{"title":"Qwen2.5 Omni: See, Hear, Talk, Write, Do It All!","url":"https://qwenlm.github.io/blog/qwen2.5-omni/","date":"2025-03-26"},"c95e4373137a2588":{"title":"Qwen2.5-VL-32B: Smarter and Lighter","url":"https://qwenlm.github.io/blog/qwen2.5-vl-32b/","date":"2025-03-23"},"9d7510c6353ec805":{"title":"QwQ-32B: Embracing the Power of Reinforcement Learning","url":"https://qwenlm.github.io/blog/qwq-32b/","date":"2025-03-05"},"5878cfe39753eb41":{"title":"... QwQ-Max-Preview","url":"https://qwenlm.github.io/blog/qwq-max-preview/","date":"2025-02-24"},"79d5b3f66afebcba":{"title":"Qwen2.5-Max: Exploring the Intelligence of Large-scale MoE Model","url":"https://qwenlm.github.io/blog/qwen2.5-max/","date":"2025-01-28"},"6e6cd57f44655b70":{"title":"Qwen2.5-1M: Deploy Your Own Qwen with Context Length up to 1M Tokens","url":"https://qwenlm.github.io/blog/qwen2.5-1m/","date":"2025-01-26"},"3d7b3e3b428a2161":{"title":"Qwen2.5 VL! Qwen2.5 VL! Qwen2.5 VL!","url":"https://qwenlm.github.io/blog/qwen2.5-vl/","date":"2025-01-26"},"d6d30cdf44615f75":{"title":"Global-batch load balance almost free lunch to improve your MoE LLM training","url":"https://qwenlm.github.io/blog/global-load-balance/","date":"2025-01-20"},"484340abfab63bb8":{"title":"Towards Effective Process Supervision in Mathematical Reasoning","url":"https://qwenlm.github.io/blog/qwen2.5-math-prm/","date":"2025-01-13"},"76cce98289ac2709":{"title":"QVQ: To See the World with Wisdom","url":"https://qwenlm.github.io/blog/qvq-72b-preview/","date":"2024-12-24"},"690ed9cee2a95988":{"title":"QwQ: Reflect Deeply on the Boundaries of the Unknown","url":"https://qwenlm.github.io/blog/qwq-32b-preview/","date":"2024-11-27"},"d13ded6d3f173a80":{"title":"Extending the Context Length to 1M Tokens!","url":"https://qwenlm.github.io/blog/qwen2.5-turbo/","date":"2024-11-14"},"4021c8e2e8110a77":{"title":"Qwen2.5-Coder Series: Powerful, Diverse, Practical.","url":"https://qwenlm.github.io/blog/qwen2.5-coder-family/","date":"2024-11-11"},"29d008c0a0bc6bf8":{"title":"Qwen2.5: A Party of Foundation Models!","url":"https://qwenlm.github.io/blog/qwen2.5/","date":"2024-09-18"},"6769c892231b9574":{"title":"Qwen2.5-LLM: Extending the boundary of LLMs","url":"https://qwenlm.github.io/blog/qwen2.5-llm/","date":"2024-09-18"},"a62a52a6658b131c":{"title":"Qwen2.5-Coder: Code More, Learn More!","url":"https://qwenlm.github.io/blog/qwen2.5-coder/","date":"2024-09-18"},"4fe3e7321447ef15":{"title":"Qwen2.5-Math: The world's leading open-sourced mathematical LLMs","url":"https://qwenlm.github.io/blog/qwen2.5-math/","date":"2024-09-18"},"d0da6cf6b3f1218b":{"title":"Qwen2-VL: To See the World More Clearly","url":"https://qwenlm.github.io/blog/qwen2-vl/","date":"2024-08-28"},"7c61e3d59807631c":{"title":"Qwen2-Audio: Chat with Your Voice!","url":"https://qwenlm.github.io/blog/qwen2-audio/","date":"2024-08-09"}}},"Hugging Face (Transformers)::github_releases::https://github.com/huggingface/transformers/releases.atom":{"company":"Hugging Face (Transformers)","type":"github_releases","url":"https://github.com/huggingface/transformers/releases.atom","checked_at":"2026-12-04T15:24:55+08:00","items":{"5697744b8031b154":{"title":"Release v5.23.0","url":"https://github.com/huggingface/transformers/releases/tag/v5.23.0","date":"2026-11-13"},"88d8b990f230977a":{"title":"Patch release v5.22.2","url":"https://github.com/huggingface/transformers/releases/tag/v5.22.2","date":"2026-11-06"},"a7dfa5abc4e99df9":{"title":"Patch release v5.22.1","url":"https://github.com/huggingface/transformers/releases/tag/v5.22.1","date":"2026-10-30"},"566208b19bf1a27c":{"title":"v5.22.0: Mistral Large 4 (Le Chonk)","url":"https://github.com/huggingface/transformers/releases/tag/v5.22.0","date":"2026-10-29"},"0d8b343ea64e3b31":{"title":"Patch release v5.21.1","url":"https://github.com/huggingface/transformers/releases/tag/v5.21.1","date":"2026-10-29"},"851eca0ef3b791dd":{"title":"Release: v5.21.0","url":"https://github.com/huggingface/transformers/releases/tag/v5.21","date":"2026-10-26"},"f0a5865ea2a2ae4e":{"title":"Patch release v5.20.2","url":"https://github.com/huggingface/transformers/releases/tag/v5.20.2","date":"2026-10-19"},"b09f86110c6a3826":{"title":"Release v5.20.1","url":"https://github.com/huggingface/transformers/releases/tag/v5.20.1","date":"2026-10-16"},"675bdb263c408b13":{"title":"Release v5.20.0","url":"https://github.com/huggingface/transformers/releases/tag/v5.20.0","date":"2026-10-15"},"9040a135ae1a19f7":{"title":"Release v5.19.0","url":"https://github.com/huggingface/transformers/releases/tag/v5.19.0","date":"2026-10-06"},"1e33d104f6f4622c":{"title":"Release v5.26.0","url":"https://github.com/huggingface/transformers/releases/tag/v5.26.0","date":"2026-12-04"},"288d9fbe30a7e63b":{"title":"Patch release v5.25.1","url":"https://github.com/huggingface/transformers/releases/tag/v5.25.1","date":"2026-12-02"},"da7fd228d49d1555":{"title":"Release v5.25.0","url":"https://github.com/huggingface/transformers/releases/tag/v5.25.0","date":"2026-12-01"},"f420ad0e951cf72f":{"title":"Patch release v5.24.1","url":"https://github.com/huggingface/transformers/releases/tag/v5.24.1","date":"2026-11-24"},"21e964e2b51e1e50":{"title":"Release v5.24.0","url":"https://github.com/huggingface/transformers/releases/tag/v5.24.0","date":"2026-11-21"}}},"Ollama::github_releases::https://github.com/ollama/ollama/releases.atom":{"company":"Ollama","type":"github_releases","url":"https://github.com/ollama/ollama/releases.atom","checked_at":"2026-12-04T15:25:40+08:00","items":{"4637a93f9cf25386":{"title":"v0.40.17","url":"https://github.com/ollama/ollama/releases/tag/v0.40.17-rc1","date":"2026-11-16"},"511eee9e608f1bc8":{"title":"v0.40.17-rc0","url":"https://github.com/ollama/ollama/releases/tag/v0.40.17-rc0","date":"2026-11-10"},"8e5f4369bd7232f0":{"title":"v0.40.16","url":"https://github.com/ollama/ollama/releases/tag/v0.40.16","date":"2026-11-09"},"26a50881a341b180":{"title":"v0.40.16-rc0: Add ripple preview support to the MLX runner (#19592)","url":"https://github.com/ollama/ollama/releases/tag/v0.40.16-rc0","date":"2026-11-08"},"e6ec4be2832c13d9":{"title":"v0.40.15","url":"https://github.com/ollama/ollama/releases/tag/v0.40.15","date":"2026-11-06"},"8d711c2c39689831":{"title":"v0.40.15-rc2","url":"https://github.com/ollama/ollama/releases/tag/v0.40.15-rc2","date":"2026-11-05"},"3926bedba106be1d":{"title":"v0.40.15-rc1: llama.cpp: version bump b12111 (#19530)","url":"https://github.com/ollama/ollama/releases/tag/v0.40.15-rc1","date":"2026-11-05"},"6dae78570ceddbf5":{"title":"v0.40.15-rc0","url":"https://github.com/ollama/ollama/releases/tag/v0.40.15-rc0","date":"2026-11-03"},"38643d3648d8a119":{"title":"v0.40.14","url":"https://github.com/ollama/ollama/releases/tag/v0.40.14","date":"2026-11-03"},"f2fbd659230a72f9":{"title":"v0.40.14-rc0","url":"https://github.com/ollama/ollama/releases/tag/v0.40.14-rc0","date":"2026-11-03"},"ed7083c622a2b0be":{"title":"v0.40.21","url":"https://github.com/ollama/ollama/releases/tag/v0.40.21","date":"2026-12-04"},"b1f3d9243477beb1":{"title":"v0.40.21-rc0","url":"https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0","date":"2026-12-04"},"0791b9639e617ce7":{"title":"v0.40.20","url":"https://github.com/ollama/ollama/releases/tag/v0.40.20","date":"2026-12-04"},"a4493ca05a9ff736":{"title":"v0.40.20-rc3","url":"https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3","date":"2026-12-03"},"c8046e0c9a0001d1":{"title":"v0.40.20-rc2","url":"https://github.com/ollama/ollama/releases/tag/v0.40.20-rc2","date":"2026-12-03"},"3e2aedd3518254fa":{"title":"v0.40.20-rc1","url":"https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1","date":"2026-12-02"},"302edeee92191d6f":{"title":"v0.40.20-rc0","url":"https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0","date":"2026-11-27"},"d8375961dab19150":{"title":"v0.40.19","url":"https://github.com/ollama/ollama/releases/tag/v0.40.19","date":"2026-11-27"},"91ba2e40e6d2c756":{"title":"v0.40.19-rc0","url":"https://github.com/ollama/ollama/releases/tag/v0.40.19-rc0","date":"2026-11-26"},"47fb8005d6a87b9e":{"title":"v0.40.18","url":"https://github.com/ollama/ollama/releases/tag/v0.40.18","date":"2026-11-24"}}},"Anthropic::web::https://www.anthropic.com/news":{"company":"Anthropic","type":"web","url":"https://www.anthropic.com/news","checked_at":"2026-12-04T15:25:44+08:00","items":{"edbc45ff0bcbb723":{"title":"Introducing Claude Fable 5.2 and Claude Mythos 5.2","url":"https://www.anthropic.com/claude-fable-and-mythos-5-2","date":null},"cd6974bb6d65c5f3":{"title":"Investing in the public benefit","url":"https://www.anthropic.com/news/public-benefit-fund","date":null},"fd06928137545285":{"title":"Anthropic files S-1 with the SEC for proposed initial public offering","url":"https://www.anthropic.com/news/s1-sec","date":null},"d5998e12d16962d6":{"title":"Early progress on accelerating drug development with Claude","url":"https://www.anthropic.com/research/early-progress-drug-development","date":null},"a65c3bbf5a1ad44d":{"title":"Introducing Claude Haiku 5.5","url":"https://www.anthropic.com/claude-haiku-5-5","date":null},"3c59d64dfa735430":{"title":"Introducing Claude Opus 5.5","url":"https://www.anthropic.com/claude-opus-5-5","date":null},"5de8450ad19a02df":{"title":"The Situation Report","url":"https://www.anthropic.com/features/ebola-response","date":null},"c36be73ccc68de4c":{"title":"Scenarios for our economic future","url":"https://www.anthropic.com/institute/econ-scenarios","date":null},"70be108a4366b8f3":{"title":"The making of Claude Code","url":"https://www.anthropic.com/features/making-of-claude-code","date":null},"bc44f5a02b5175c0":{"title":"Project Deal: our Claude-run marketplace experiment","url":"https://www.anthropic.com/features/project-deal","date":null},"235a7ab3b39bf40e":{"title":"The first AI-planned drive on Mars","url":"https://www.anthropic.com/features/claude-on-mars","date":null},"0fa19f011bf6ce4d":{"title":"Anthropic launches roadshow for proposed initial public offering","url":"https://www.anthropic.com/news/roadshow-launch","date":null},"6cfdd6d8aaa2a7c5":{"title":"AI for Science expands to foundations and research institutions","url":"https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions","date":null},"f627e761ed740fb0":{"title":"Expanding our partnership with GSA to bring Claude to all levels of government","url":"https://www.anthropic.com/news/expanding-partnership-gsa","date":null},"8508e5dea7b655e6":{"title":"Donating Agent Skills to the Agentic AI Foundation","url":"https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation","date":null},"0f1434665f717adb":{"title":"Open call for guest investigators in the life sciences","url":"https://www.anthropic.com/news/open-call-guest-investigators-life-sciences","date":null},"fcabcefcfdff5d5a":{"title":"Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust","url":"https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust","date":null},"7e2a263d53795157":{"title":"An update on independent evaluators","url":"https://www.anthropic.com/news/an-update-on-independent-evaluators","date":null},"06f0ec3ac2158f32":{"title":"Preparing for the 2026 US midterms","url":"https://www.anthropic.com/news/2026-us-midterms","date":null},"b6c6aa0699e77d41":{"title":"Anthropic opens Singapore office and signs MOU with the Government of Singapore","url":"https://www.anthropic.com/news/singapore-office-opening","date":null},"76e5dd47c205260b":{"title":"Strengthening our defenses against distillation attacks","url":"https://www.anthropic.com/news/distillation-defenses","date":null},"1dff6ed454e47880":{"title":"Introducing the Anthropic Cyber Mission","url":"https://www.anthropic.com/news/anthropic-cyber-mission","date":null},"e2c72f1652a9ac8e":{"title":"2026 Usage Policy update","url":"https://www.anthropic.com/news/2026-usage-policy-update","date":null},"b1c42549b0c86fe9":{"title":"Building on our commitment to American scientific discovery","url":"https://www.anthropic.com/news/genesis-mission-commitment","date":null},"c101057a1eae6bad":{"title":"Expanding the Cyber Verification Program","url":"https://www.anthropic.com/news/cyber-verification-program","date":null},"55e06242787985a9":{"title":"Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap","url":"https://www.anthropic.com/news/claude-frontier-academy","date":null},"91da2dcec0eab8cf":{"title":"Barclays scales Claude to upgrade operations and improve client experience","url":"https://www.anthropic.com/news/barclays-scales-claude","date":null},"5acf4854523e80ce":{"title":"Introducing Claude Sonnet 5.5","url":"https://www.anthropic.com/claude-sonnet-5-5","date":null},"94797724809bd72e":{"title":"Partnering with Accenture on embedded evaluation","url":"https://www.anthropic.com/news/accenture-embedded-evaluation","date":null},"435160b471ea99de":{"title":"All news","url":"https://www.anthropic.com/news","date":null},"0d3de368ccd7a8e3":{"title":"Joint statement on transition to post-quantum cryptography","url":"https://www.anthropic.com/news/joint-statement-post-quantum-cryptography","date":null},"d52d0ef75c887dbc":{"title":"Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of...","url":"https://www.anthropic.com/news/ipo-close","date":null},"51dcda3f64a764f9":{"title":"Anthropic prices initial public offering","url":"https://www.anthropic.com/news/anthropic-prices-initial-public-offering","date":null}}},"DeepSeek::web::https://api-docs.deepseek.com/updates":{"company":"DeepSeek","type":"web","url":"https://api-docs.deepseek.com/updates","checked_at":"2026-12-04T15:25:47+08:00","items":{"395764be1390d155":{"title":"Click here to view the guide","url":"https://api-docs.deepseek.com/guides/build_a_chatbot","date":null},"97bd27de7c66693a":{"title":"Deep thinking search","url":"https://api-docs.deepseek.com/guides/web_tools#search-while-thinking","date":null},"72962ea38d2fc209":{"title":"Search & Fetch guide","url":"https://api-docs.deepseek.com/guides/search","date":null},"61efb438e5e81972":{"title":"official documentation","url":"https://api-docs.deepseek.com/quick_start/agent_integrations/codex","date":null},"1281daa42a36086e":{"title":"update and adjust API pricing","url":"https://api-docs.deepseek.com/quick_start/pricing","date":null},"1694395bf3be99d5":{"title":"https://api.deepseek.com/v3.2_speciale_expires_on_20251215","url":"https://api.deepseek.com/v3.2_speciale_expires_on_20251215","date":null},"4e83e93babb78f82":{"title":"introducing DeepSeek-V3","url":"https://api-docs.deepseek.com/news/news1226","date":null},"4a7be8cdabb55e3e":{"title":"Context Caching is Available 2024/08/02","url":"https://api-docs.deepseek.com/news/news0802","date":null},"e088856f28c11ef0":{"title":"New API Features 2024/07/25","url":"https://api-docs.deepseek.com/news/news0725","date":null},"24322b017f7a9d2f":{"title":"Change Log","url":"https://api-docs.deepseek.com/updates/","date":null},"7c4e7148d827ff31":{"title":"Releasing the full suite of application APIs","url":"https://api-docs.deepseek.com/updates/#releasing-the-full-suite-of-application-apis","date":"2026-11-13"},"38e761c598c7a6c3":{"title":"Opening up the in-house search API","url":"https://api-docs.deepseek.com/updates/#opening-up-the-in-house-search-api","date":"2026-10-17"},"6ca429fcb368511b":{"title":"DeepSeek-V4.1-Flash-1017 Update","url":"https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1017-update","date":"2026-10-17"},"e0f989669077735f":{"title":"DeepSeek-V4.1-Flash Release","url":"https://api-docs.deepseek.com/updates/#deepseek-v41-flash-release","date":"2026-09-10"},"2388fab273cc79b3":{"title":"DeepSeek-V4-Flash-Vision-Exp Release","url":"https://api-docs.deepseek.com/updates/#deepseek-v4-flash-vision-exp-release","date":"2026-08-21"},"b67a980ad8821756":{"title":"DeepSeek-V4-Pro Update","url":"https://api-docs.deepseek.com/updates/#deepseek-v4-pro-update","date":"2026-08-13"},"f9e0573e3fb3875c":{"title":"DeepSeek-V4-Flash Update","url":"https://api-docs.deepseek.com/updates/#deepseek-v4-flash-update","date":"2026-07-31"},"19acba7545d632d1":{"title":"DeepSeek-V4","url":"https://api-docs.deepseek.com/updates/#deepseek-v4","date":"2026-04-24"},"bf7dab88636d86c1":{"title":"DeepSeek-V3.2","url":"https://api-docs.deepseek.com/updates/#deepseek-v32","date":"2025-12-01"},"fd8a42834ac670c4":{"title":"DeepSeek-V3.2-Speciale","url":"https://api-docs.deepseek.com/updates/#deepseek-v32-speciale","date":"2025-12-01"},"31b3624b362c2e80":{"title":"DeepSeek-V3.2-Exp","url":"https://api-docs.deepseek.com/updates/#deepseek-v32-exp","date":"2025-09-29"},"aad55699c8b4fba9":{"title":"DeepSeek-V3.1-Terminus","url":"https://api-docs.deepseek.com/updates/#deepseek-v31-terminus","date":"2025-09-22"},"5474ac85fe762657":{"title":"DeepSeek-V3.1","url":"https://api-docs.deepseek.com/updates/#deepseek-v31","date":"2025-08-21"},"3019b40adf0aaa0f":{"title":"deepseek-reasoner","url":"https://api-docs.deepseek.com/updates/#deepseek-reasoner","date":"2025-05-28"},"26711b4ab474d265":{"title":"deepseek-chat","url":"https://api-docs.deepseek.com/updates/#deepseek-chat","date":"2025-03-24"},"b663bfb4aca903af":{"title":"deepseek-reasoner","url":"https://api-docs.deepseek.com/updates/#deepseek-reasoner-1","date":"2025-01-20"},"f6450a81320d54fb":{"title":"deepseek-chat","url":"https://api-docs.deepseek.com/updates/#deepseek-chat-1","date":"2024-12-26"},"3c4d3a3d6ef590fe":{"title":"deepseek-chat","url":"https://api-docs.deepseek.com/updates/#deepseek-chat-2","date":"2024-12-10"},"2f3b3c1abf15d04a":{"title":"deepseek-coder & deepseek-chat Upgraded to DeepSeek V2.5 Model","url":"https://api-docs.deepseek.com/updates/#deepseek-coder--deepseek-chat-upgraded-to-deepseek-v25-model","date":"2024-09-05"},"fa67799e458f276c":{"title":"API Launches Context Caching on Disk Technology","url":"https://api-docs.deepseek.com/updates/#api-launches-context-caching-on-disk-technology","date":"2024-08-02"},"eecc19df249a1c47":{"title":"Click here to view the guide","url":"https://api-docs.deepseek.com/guides/build_a_chatbot/","date":null},"da4e23048efa40f1":{"title":"Deep thinking search","url":"https://api-docs.deepseek.com/guides/web_tools/#search-while-thinking","date":null},"9b4378dc9540e31b":{"title":"Search & Fetch guide","url":"https://api-docs.deepseek.com/guides/search/","date":null},"f12ba14d648e0a86":{"title":"official documentation","url":"https://api-docs.deepseek.com/quick_start/agent_integrations/codex/","date":null},"842d4430274c421e":{"title":"update and adjust API pricing","url":"https://api-docs.deepseek.com/quick_start/pricing/","date":null},"662883879d992702":{"title":"introducing DeepSeek-V3","url":"https://api-docs.deepseek.com/news/news1226/","date":null},"f5393ff097ba891b":{"title":"Context Caching is Available 2024/08/02","url":"https://api-docs.deepseek.com/news/news0802/","date":null},"892521b8622f5a6c":{"title":"New API Features 2024/07/25","url":"https://api-docs.deepseek.com/news/news0725/","date":null}}},"OpenAI::web::https://openai.com/index/":{"company":"OpenAI","type":"web","url":"https://openai.com/index/","checked_at":"2026-12-04T15:21:58+08:00","items":{"3d396a13cd5a10b6":{"title":"Foundation (opens in a new window)","url":"https://openaifoundation.org","date":null},"05a441dacdd2122d":{"title":"Try ChatGPT (opens in a new window)","url":"https://chatgpt.com/","date":null},"8c05bf4f4a608819":{"title":"Safety and Alignment","url":"https://openai.com/news/safety-alignment/","date":null},"6a4da368da74b766":{"title":"How we measure alignment Safety and Alignment Dec 3, 2026","url":"https://openai.com/index/how-we-measure-alignment/","date":null},"9adbd3faed04ff15":{"title":"The demand for frontier intelligence Research Dec 2, 2026","url":"https://openai.com/index/the-demand-for-frontier-intelligence/","date":null},"13d941bae2c30f47":{"title":"OpenAI and Salesforce expand their partnership Company Dec 2, 2026","url":"https://openai.com/index/expanding-our-salesforce-partnership/","date":null},"d1ea210860fa5e0c":{"title":"Joint statement on transition to post-quantum cryptography Security Dec 2, 2026","url":"https://openai.com/index/joint-statement-post-quantum-cryptography/","date":null},"06daffb17b856bbd":{"title":"Bringing dots to more people in ChatGPT Product Dec 2, 2026","url":"https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/","date":null},"e14dd8fe2e747c5c":{"title":"OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026","url":"https://openai.com/index/openai-aws-reinvent-2026/","date":null},"32f8be95e3a6e5e7":{"title":"People must remain in control of the future Company Nov 30, 2026","url":"https://openai.com/index/people-must-remain-in-control-of-the-future/","date":null},"2e45e1fd812f3692":{"title":"GPT-6 models demonstrate intrinsic protein-design capabilities Science Nov 24, 2026","url":"https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/","date":null},"057a8f2cbb767dbb":{"title":"Searching for distant planets with Astra Science Nov 24, 2026","url":"https://openai.com/index/searching-for-distant-planets-with-astra/","date":null},"14fe3f5fdbc85624":{"title":"Deployment Safety (opens in a new window)","url":"https://deploymentsafety.openai.com/","date":null},"0d44a9a73c90db8a":{"title":"Trust & Transparency","url":"https://openai.com/trust-and-transparency/","date":null},"eb0daad1560d3d08":{"title":"ChatGPT Business (opens in a new window)","url":"https://chatgpt.com/business/","date":null},"24873cda078a8c23":{"title":"ChatGPT Enterprise (opens in a new window)","url":"https://chatgpt.com/business/enterprise/","date":null},"b4deba38175444b0":{"title":"ChatGPT for Education (opens in a new window)","url":"https://chatgpt.com/business/education/","date":null},"ea5521f9a2b1a960":{"title":"Dots (opens in a new window)","url":"https://chatgpt.com/features/dots","date":null},"62bbec18036908db":{"title":"API Log In (opens in a new window)","url":"https://platform.openai.com/login","date":null},"b4ab22a54b531bd9":{"title":"Docs (opens in a new window)","url":"https://developers.openai.com/api/docs","date":null},"5b538e4571c62a04":{"title":"Plugins (opens in a new window)","url":"https://developers.openai.com/plugins","date":null},"016d1fc05564db7b":{"title":"Models (opens in a new window)","url":"https://developers.openai.com/api/docs/models","date":null},"3f6b5997343500fb":{"title":"Docs (opens in a new window)","url":"https://developers.openai.com/","date":null},"36524d7081ef1a24":{"title":"Resources (opens in a new window)","url":"https://developers.openai.com/learn","date":null},"e9e5072d8f15274f":{"title":"Developer Forum (opens in a new window)","url":"https://community.openai.com/","date":null},"998c4735c4985cce":{"title":"Help Center (opens in a new window)","url":"https://help.openai.com/","date":null},"2b7b7dd91412d39a":{"title":"OpenAI Status (opens in a new window)","url":"https://status.openai.com","date":null},"af566de901e5f0f1":{"title":"(opens in a new window)","url":"https://x.com/OpenAI","date":null},"3bab5dac02cc9aa1":{"title":"(opens in a new window)","url":"https://www.youtube.com/OpenAI","date":null},"999022f9c0ee6870":{"title":"(opens in a new window)","url":"https://www.linkedin.com/company/openai","date":null}}},"Google DeepMind::rss::https://deepmind.google/blog/rss.xml":{"company":"Google DeepMind","type":"rss","url":"https://deepmind.google/blog/rss.xml","checked_at":"2026-12-04T15:22:01+08:00","items":{"b2b7e14225b71300":{"title":"CellGemma: Predicting cell responses to help accelerate cancer research","url":"https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/","date":"2026-12-01"},"7300d7512b43ba8a":{"title":"Accurate scientific data curation and citation verification with Google Antigravity","url":"https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/","date":"2026-12-01"},"0e846a04df315444":{"title":"From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity","url":"https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/","date":"2026-11-24"},"7a6fdd137c6a04b3":{"title":"Finding faster quantum algorithms with agents and formal verification","url":"https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/","date":"2026-11-23"},"2b162d072afaae9e":{"title":"Introducing Gemini 4 Neon","url":"https://deepmind.google/blog/introducing-gemini-4-neon/","date":"2026-11-18"},"f1e4bbe2801a9bf9":{"title":"Introducing Gemini 4 Live & Gemini 4 Live Translate","url":"https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/","date":"2026-11-18"},"4d6871b43489f429":{"title":"Genie 4 is now available","url":"https://deepmind.google/blog/genie-4-is-now-available/","date":"2026-11-18"},"b510317579927c4e":{"title":"Introducing Gemini 4 Hydrogen","url":"https://deepmind.google/blog/introducing-gemini-4-hydrogen/","date":"2026-11-12"},"7c12dd2b479ae402":{"title":"AlphaGenome 2: Deciphering how cells read DNA to better understand disease","url":"https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/","date":"2026-11-11"},"906fc0942b3aabf5":{"title":"Gemini 4 Carbon is now available","url":"https://deepmind.google/blog/gemini-4-carbon-is-now-available/","date":"2026-11-10"},"f75e929a237474a6":{"title":"Introducing AlphaProof Code: a breakthrough in verifying complex software at depth","url":"https://deepmind.google/blog/introducing-alphaproof-code/","date":"2026-11-10"},"540e4ab9649c7775":{"title":"Opening the datasets behind our AI weather models","url":"https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/","date":"2026-11-10"},"92b82571bb0aa1a0":{"title":"Gemini Robotics 2.5 accelerates real-world general dexterity","url":"https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/","date":"2026-11-09"},"17c9622b4837fa40":{"title":"Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips","url":"https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/","date":"2026-11-05"},"7bfd4547705688fa":{"title":"Agentic cheminformatics with Google Antigravity","url":"https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/","date":"2026-11-03"},"0b15556cc534dcc4":{"title":"Speeding up planning decisions with AI","url":"https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/","date":"2026-10-30"},"f91231e8db691a79":{"title":"Gemini 4 Carbon: Our next frontier model","url":"https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/","date":"2026-10-28"},"3281687725a8f472":{"title":"Genie 4: A new generation of world simulation","url":"https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/","date":"2026-10-27"},"58ded51364fa6175":{"title":"Beyond tree cover: mapping the world’s forest types","url":"https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/","date":"2026-10-22"},"217f38a472ffe9ff":{"title":"Accelerating the search for antimicrobial peptides with Google Antigravity","url":"https://deepmind.google/blog/accelerating-antimicrobial-discovery/","date":"2026-10-15"},"3c2c39d34ab96af5":{"title":"Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection","url":"https://deepmind.google/blog/on-device-ai-scam-detection-mddi/","date":"2026-10-14"},"edfd9777332cb62d":{"title":"Developing Gemini 4 Argon responsibly and safely","url":"https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/","date":"2026-10-13"},"ff38ec4969cbefd8":{"title":"Gemini 4 Argon for Robotics","url":"https://deepmind.google/blog/gemini-4-argon-for-robotics/","date":"2026-10-13"},"806ce3b9b48cfb27":{"title":"Gemini 4 Argon: Built to solve your hardest problems","url":"https://deepmind.google/blog/introducing-gemini-4-argon/","date":"2026-10-13"},"73f0d4102e9f6978":{"title":"EmbeddingGemma 2: an open, lightweight multimodal embedding model","url":"https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/","date":"2026-10-06"},"2c4e23671376b29b":{"title":"Gemini 4 Argon: our next era of frontier intelligence","url":"https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/","date":"2026-09-30"},"ee6c9ccfd7fd9acd":{"title":"Introducing SynthID Bio","url":"https://deepmind.google/blog/introducing-synthid-bio/","date":"2026-09-30"},"398f7a28f1679be5":{"title":"Introducing Gemini 3.8 Live with Live Avatar","url":"https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/","date":"2026-09-24"},"d22634dcf6e61228":{"title":"Advancing Private AI Compute with secure, server-side memory","url":"https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/","date":"2026-09-23"},"852ca5faedbe0290":{"title":"Gemini 3.8 text-to-speech says hello","url":"https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/","date":"2026-09-23"}}},"Google AI::rss::https://blog.google/technology/ai/rss/":{"company":"Google AI","type":"rss","url":"https://blog.google/technology/ai/rss/","checked_at":"2026-12-04T15:22:05+08:00","items":{"c8f8256405cbd725":{"title":"Introducing mid-conversation instructions in the Gemini API","url":"https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/","date":"2026-12-03"},"466eae5529735121":{"title":"The latest AI news we announced in November 2026","url":"https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/","date":"2026-12-03"},"68ba48fb081dda95":{"title":"3 Gemini holiday trends — and prompts to try","url":"https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/","date":"2026-12-03"},"1189c02add6c452a":{"title":"How agents are reshaping software engineering","url":"https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/","date":"2026-11-30"},"d80f0bef3e72ab64":{"title":"We're rolling out a new model training control for Search Services History.","url":"https://blog.google/products-and-platforms/products/search/search-services-history-controls/","date":"2026-11-30"},"bf4588e528eb9b10":{"title":"How Gemini is changing the game for Golden State's organization and fans.","url":"https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/","date":"2026-11-24"},"13959d93cc4ae89e":{"title":"A more tailored Google Search that’s uniquely yours","url":"https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/","date":"2026-11-23"},"dddc58485b883459":{"title":"Introducing Tool Retrieval in the Gemini API","url":"https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/","date":"2026-11-19"},"98ad35152f827313":{"title":"Walter Isaacson on curiosity and creativity in the AI age.","url":"https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/","date":"2026-11-19"},"d311e714f11570f1":{"title":"The Gemini app is now available on lower-memory Android devices.","url":"https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/","date":"2026-11-18"},"d2e9e19409ffd4f9":{"title":"Put Gemini to work for you","url":"https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/","date":"2026-11-17"},"1918e79221668adc":{"title":"New Ask Maps features to help with holiday travel and prep","url":"https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/","date":"2026-11-16"},"c3086294cf314dc3":{"title":"Google Search gets a major upgrade with Gemini 4 Hydrogen","url":"https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/","date":"2026-11-12"},"333ff3cbbbc77846":{"title":"Gemini Decisions API: Fast, calibrated multimodal decisions","url":"https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/","date":"2026-11-11"},"a48938eae70fc764":{"title":"Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.","url":"https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/","date":"2026-11-11"},"22ebcf9de17d8bb2":{"title":"Experience the art and legacy of Dr. Esther Mahlangu","url":"https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/","date":"2026-11-11"},"1d0dd7e4cb92d452":{"title":"Gemini Intelligence: New features, on more devices","url":"https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/","date":"2026-11-10"},"c348d9d2a5e2ca7d":{"title":"We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.","url":"https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/","date":"2026-11-10"},"37ac50222c6ade70":{"title":"Google Cloud launches Gemini for healthcare.","url":"https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/","date":"2026-11-10"},"bf42c48f869f0498":{"title":"Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips","url":"https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/","date":"2026-11-05"}}},"Zhipu AI::web::https://docs.bigmodel.cn/cn/update":{"company":"Zhipu AI","type":"web","url":"https://docs.bigmodel.cn/cn/update","checked_at":"2026-12-04T15:26:33+08:00","items":{"c4b1ea89c7b446bf":{"title":"Managed Agents (Beta)","url":"https://docs.bigmodel.cn/cn/managed-agents/overview","date":null},"7419062f8f0cec24":{"title":"GLM-4-Air-250414（高性价比版）","url":"https://docs.bigmodel.cn/cn/guide/models/text/glm-4","date":null},"90a2d5303b17087f":{"title":"GLM-4-Flash-250414（免费版）","url":"https://docs.bigmodel.cn/cn/guide/models/free/glm-4-flash-250414","date":null},"fd267810ff92e1c6":{"title":"Powered by This documentation is built and hosted on Mintlify, a developer documentation platform","url":"https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed","date":null},"59766ccdbb37d7c9":{"title":"Documentation Index","url":"https://docs.bigmodel.cn/cn/update/new-releases","date":null},"70dc3470b7a948b8":{"title":"On this page","url":"https://docs.bigmodel.cn/cn/update/new-releases#mi-mint-1-TableOfContents","date":null}}},"Moonshot AI::web::https://www.moonshot.cn/news":{"company":"Moonshot AI","type":"web","url":"https://www.moonshot.cn/news","checked_at":"2026-12-04T15:26:35+08:00","items":{"fafc19fd9ecd35a7":{"title":"Kimi K3.1 Pro","url":"https://www.kimi.com/en/blog/kimi-k3-1-pro","date":null},"f7c49c9cf106d255":{"title":"Kimi K3","url":"https://www.kimi.com/en/blog/kimi-k3","date":null},"fd7e6beb8aa85bb9":{"title":"PerceptionBench","url":"https://www.kimi.com/en/blog/perception-bench","date":null},"1795e22c85cc9851":{"title":"京公网安备11010802043150号","url":"http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802043150","date":null},"172f1c56308adecd":{"title":"轻松解决复杂难题","url":"https://www.moonshot.cn/","date":null}}},"MiniMax::web::https://www.minimaxi.com/news":{"company":"MiniMax","type":"web","url":"https://www.minimaxi.com/news","checked_at":"2026-12-04T15:26:38+08:00","items":{"52abff887ce65983":{"title":"MiniMax M3.1 Flash NEW","url":"https://www.minimax.cn/blog/minimax-m31f","date":null},"331c92c64a739a5d":{"title":"MiniMax H3 Image NEW","url":"https://www.minimax.cn/blog/minimax-h3-image","date":null},"6d423f65ee2e4cdc":{"title":"MiniMax Speech 2.8 NEW","url":"https://www.minimax.cn/news/minimax-speech-28","date":null},"74a55458571c43cf":{"title":"沪公网安备 31010402337149 号","url":"https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402337149","date":null},"1c4e66e5146f740d":{"title":"沪 ICP 备2023003282 号-48","url":"https://beian.miit.gov.cn/","date":null}}},"Baidu ERNIE::web::https://cloud.baidu.com/doc/WENXINWORKSHOP/s/":{"company":"Baidu ERNIE","type":"web","url":"https://cloud.baidu.com/doc/WENXINWORKSHOP/s/","checked_at":"2026-12-04T15:26:40+08:00","items":{"25af7eb4fb5ce904":{"title":"云数据库 DocDB for MongoDB","url":"https://cloud.baidu.com/doc/MONGODB/index.html","date":null},"b3d8fd98e6df4781":{"title":"Prometheus监控服务 CProm","url":"https://cloud.baidu.com/doc/CProm/index.html","date":null},"c4509369a36a6ffa":{"title":"千帆数据智能平台 DataBuilder","url":"https://cloud.baidu.com/doc/DataBuilder/index.html","date":null},"14c76f9174c06c6c":{"title":"百度千帆·大模型服务及Agent开发平台","url":"https://cloud.baidu.com/doc/qianfan/index.html","date":null}}}}}
+{
+  "version": 1,
+  "updated_at": "2026-12-04T23:01:10+00:00",
+  "sources": {
+    "OpenAI::rss::https://openai.com/news/rss.xml": {
+      "company": "OpenAI",
+      "type": "rss",
+      "url": "https://openai.com/news/rss.xml",
+      "checked_at": "2026-12-04T23:00:14+00:00",
+      "items": {
+        "b8403734b9e4d76e": {
+          "title": "Strengthening NATO and allied cyber defenses with AI",
+          "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+          "date": "2026-11-17"
+        },
+        "8a3663750f879225": {
+          "title": "Introducing OpenAI for Chile",
+          "url": "https://openai.com/index/introducing-openai-for-chile",
+          "date": "2026-11-17"
+        },
+        "76ecc3d3d9141702": {
+          "title": "Broadening access to AI for scientists",
+          "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+          "date": "2026-11-16"
+        },
+        "617e360efce0f802": {
+          "title": "Strengthening the fight against online child sexual abuse with new tools and support",
+          "url": "https://openai.com/index/strengthening-online-child-safety",
+          "date": "2026-11-16"
+        },
+        "46497d870d02517f": {
+          "title": "Science at the Frontier: How scientists use ChatGPT",
+          "url": "https://openai.com/index/science-at-the-frontier",
+          "date": "2026-11-16"
+        },
+        "24ae4d88437df69d": {
+          "title": "How Revolut raises ambition without lowering the bar",
+          "url": "https://openai.com/business/customer-stories/revolut",
+          "date": "2026-11-16"
+        },
+        "6a932b32a989c345": {
+          "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
+          "url": "https://openai.com/index/lvmh-media-division-partnership",
+          "date": "2026-11-16"
+        },
+        "990bf96c7c88786e": {
+          "title": "Our first phase of embedded assessments",
+          "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+          "date": "2026-11-16"
+        },
+        "aa20a4f8d70fb1ee": {
+          "title": "More ways to move care forward with ChatGPT for Healthcare",
+          "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+          "date": "2026-11-16"
+        },
+        "bd01ec0e650b24a8": {
+          "title": "Advancing computer-use agents for healthcare teams",
+          "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+          "date": "2026-11-16"
+        },
+        "e58d2af0ebd2fe21": {
+          "title": "The King’s Trust and OpenAI launch £1m partnership",
+          "url": "https://openai.com/index/the-kings-trust-and-openai",
+          "date": "2026-11-16"
+        },
+        "9de77c2128f69261": {
+          "title": "At Holiday Extras, dots get to work before anyone asks",
+          "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
+          "date": "2026-11-16"
+        },
+        "13174958076e6fdf": {
+          "title": "A step toward defining the Standard Model on a lattice",
+          "url": "https://openai.com/index/step-toward-defining-the-standard-model",
+          "date": "2026-11-15"
+        },
+        "250cb208537e2663": {
+          "title": "Our new blog for science",
+          "url": "https://openai.com/index/our-new-blog-for-science",
+          "date": "2026-11-15"
+        },
+        "9ea0e740cedca8da": {
+          "title": "Introducing ChatGPT Wallet",
+          "url": "https://openai.com/index/introducing-chatgpt-wallet",
+          "date": "2026-11-13"
+        },
+        "e5dbbd801ab8ec27": {
+          "title": "Shield helps technicians hand off legacy portal work with OpenAI",
+          "url": "https://openai.com/business/customer-stories/shield",
+          "date": "2026-11-13"
+        },
+        "77cb1dc6807628a4": {
+          "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
+          "url": "https://openai.com/business/customer-stories/amplitude",
+          "date": "2026-11-12"
+        },
+        "2a6f6b16afdf4c62": {
+          "title": "Gondola doubles revenue as its team builds more with Codex",
+          "url": "https://openai.com/business/customer-stories/gondola",
+          "date": "2026-11-12"
+        },
+        "da146c4ec6c24f29": {
+          "title": "Holiday Extras is rethinking what it can build with Codex",
+          "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
+          "date": "2026-11-12"
+        },
+        "2c99c3fb5f8050e8": {
+          "title": "Supporting research on AI and children’s safety",
+          "url": "https://openai.com/index/children-first-declaration",
+          "date": "2026-11-12"
+        },
+        "c05ed74e41ab3054": {
+          "title": "Gilbert + Tobin rethinks the business of law with AI",
+          "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
+          "date": "2026-11-12"
+        },
+        "1aa8e6de910fb10c": {
+          "title": "ChatGPT Plus for veterans and servicemembers",
+          "url": "https://openai.com/index/chatgpt-plus-for-veterans",
+          "date": "2026-11-11"
+        },
+        "87730cf416668f98": {
+          "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
+          "url": "https://openai.com/index/jiostar-vijay-seshadri",
+          "date": "2026-11-11"
+        },
+        "e0b56f2e6a68baee": {
+          "title": "Helping caregivers use AI in everyday life",
+          "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
+          "date": "2026-11-10"
+        },
+        "d8750c226a3bc96b": {
+          "title": "Introducing Businesses in ChatGPT",
+          "url": "https://openai.com/index/introducing-businesses-chatgpt",
+          "date": "2026-11-10"
+        },
+        "41ac0e11cbc3bfcc": {
+          "title": "Closing the AI guidance gap in education",
+          "url": "https://openai.com/index/closing-ai-guidance-gap-education",
+          "date": "2026-11-10"
+        },
+        "8403cda0dbd6d3eb": {
+          "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+          "url": "https://openai.com/index/singapore-airlines-travel-work",
+          "date": "2026-11-10"
+        },
+        "a2aa97dcf77babb4": {
+          "title": "Work at the Frontier: AI’s effect on freelance work",
+          "url": "https://openai.com/index/ai-effect-on-freelance-work",
+          "date": "2026-11-10"
+        },
+        "b989a4b7db472e67": {
+          "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+          "url": "https://openai.com/index/cogent-security",
+          "date": "2026-11-10"
+        },
+        "5dbeac63048e82e2": {
+          "title": "ChatGPT Enterprise now available in AWS Marketplace",
+          "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
+          "date": "2026-11-09"
+        },
+        "c5c4f22499e7b3cb": {
+          "title": "How we measure alignment",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "date": "2026-12-03",
+          "published_at": "2026-12-03T12:00:00+00:00"
+        },
+        "b75504c87a069e86": {
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "date": "2026-12-03",
+          "published_at": "2026-12-03T14:00:00+00:00"
+        },
+        "18f89dffa4ce5165": {
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "url": "https://openai.com/business/customer-stories/pillsbury",
+          "date": "2026-12-03",
+          "published_at": "2026-12-03T08:00:00+00:00"
+        },
+        "66490fbfc602d730": {
+          "title": "The demand for frontier intelligence",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T20:00:00+00:00"
+        },
+        "cc68a45106029142": {
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest",
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T20:00:00+00:00"
+        },
+        "111f8d17add082a8": {
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T01:05:00+00:00"
+        },
+        "a4322bb5b744d5ac": {
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T08:00:00+00:00"
+        },
+        "e30dde3eb3f9a01d": {
+          "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+          "url": "https://openai.com/business/customer-stories/godaddy",
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T00:00:00+00:00"
+        },
+        "2cdaf69a9603ce87": {
+          "title": "Momentic builds software tests that adapt as products change",
+          "url": "https://openai.com/business/customer-stories/momentic",
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T00:00:00+00:00"
+        },
+        "48effaf4549723fc": {
+          "title": "Bringing dots to more people in ChatGPT",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T00:00:00+00:00"
+        },
+        "921527e14b4c6fcd": {
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "date": "2026-12-01",
+          "published_at": "2026-12-01T16:30:00+00:00"
+        },
+        "e371650823c49f21": {
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T08:00:00+00:00"
+        },
+        "484f3ccbddbe3ebb": {
+          "title": "People must remain in control of the future",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T00:00:00+00:00"
+        },
+        "ff7e5a3a870c6d52": {
+          "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+          "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T00:00:00+00:00"
+        },
+        "36d4fe258b3f4df5": {
+          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+          "date": "2026-11-24",
+          "published_at": "2026-11-24T13:00:00+00:00"
+        },
+        "f9628b898d11ed96": {
+          "title": "Searching for distant planets with Astra",
+          "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+          "date": "2026-11-24",
+          "published_at": "2026-11-24T11:00:00+00:00"
+        },
+        "3c4ae0099b92eb06": {
+          "title": "Clay helps sales teams win with Codex and ChatGPT",
+          "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+          "date": "2026-11-24",
+          "published_at": "2026-11-24T00:00:00+00:00"
+        },
+        "423c135630702192": {
+          "title": "How iFood scales coding agents across 15,000 repositories",
+          "url": "https://openai.com/business/customer-stories/ifood",
+          "date": "2026-11-24",
+          "published_at": "2026-11-24T00:00:00+00:00"
+        },
+        "9bb6047f6f042cab": {
+          "title": "How Intentful uses dots to make more time for growth",
+          "url": "https://openai.com/business/customer-stories/intentful-dots",
+          "date": "2026-11-24",
+          "published_at": "2026-11-24T00:00:00+00:00"
+        },
+        "1c46def03a64d3f2": {
+          "title": "OpenAI and Cisco introduce Shirudo",
+          "url": "https://openai.com/index/introducing-shirudo",
+          "date": "2026-11-23",
+          "published_at": "2026-11-23T21:20:00+00:00"
+        },
+        "431ad022923c0424": {
+          "title": "Connected intelligence for in-house legal",
+          "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+          "date": "2026-11-23",
+          "published_at": "2026-11-23T08:00:00+00:00"
+        },
+        "b4f87d322cba8405": {
+          "title": "Richpanel helps companies automate 50% of support in 30 days",
+          "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+          "date": "2026-11-23",
+          "published_at": "2026-11-23T08:00:00+00:00"
+        },
+        "3e5805ea10afd74d": {
+          "title": "Perplexity and Intelligence",
+          "url": "https://openai.com/index/perplexity-and-intelligence",
+          "date": "2026-11-22",
+          "published_at": "2026-11-22T00:00:00+00:00"
+        },
+        "3fbbdd40f013d614": {
+          "title": "Combatting adversarial distillation",
+          "url": "https://openai.com/index/combatting-adversarial-distillation",
+          "date": "2026-11-20",
+          "published_at": "2026-11-20T10:00:00+00:00"
+        },
+        "de41c6c5dcc53f6c": {
+          "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+          "url": "https://openai.com/business/customer-stories/hebbia",
+          "date": "2026-11-20",
+          "published_at": "2026-11-20T00:00:00+00:00"
+        },
+        "0de2d634fe53b92f": {
+          "title": "Can AI help scientists identify promising drug candidates?",
+          "url": "https://openai.com/index/introducing-medchembench",
+          "date": "2026-11-20",
+          "published_at": "2026-11-20T00:00:00+00:00"
+        },
+        "7b5580ecd6f440a3": {
+          "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+          "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+          "date": "2026-11-19",
+          "published_at": "2026-11-19T08:00:00+00:00"
+        },
+        "3b0a325b74fee049": {
+          "title": "Get started with Daybreak Blue",
+          "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+          "date": "2026-11-19",
+          "published_at": "2026-11-19T00:00:00+00:00"
+        },
+        "ebc4b95204e078d8": {
+          "title": "Deploying Daybreak Red",
+          "url": "https://openai.com/business/learn/deploying-daybreak-red",
+          "date": "2026-11-19"
+        },
+        "5a909596c72e1e3d": {
+          "title": "Explore the Codex Security Plugin",
+          "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+          "date": "2026-11-19",
+          "published_at": "2026-11-19T00:00:00+00:00"
+        },
+        "8dc07eacaa37e2bd": {
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T16:00:00+00:00"
+        }
+      }
+    },
+    "Alibaba Qwen::rss::https://qwenlm.github.io/blog/index.xml": {
+      "company": "Alibaba Qwen",
+      "type": "rss",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "checked_at": "2026-12-04T23:00:22+00:00",
+      "items": {
+        "5cb4f6bea2a29d52": {
+          "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
+          "url": "https://qwenlm.github.io/blog/qwen3guard/",
+          "date": "2025-09-22",
+          "published_at": "2025-09-22T20:00:00+00:00"
+        },
+        "1d120dfda5470807": {
+          "title": "Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency",
+          "url": "https://qwenlm.github.io/blog/qwen-image-edit/",
+          "date": "2025-08-18",
+          "published_at": "2025-08-18T17:30:00+00:00"
+        },
+        "8defe18728f9b399": {
+          "title": "Qwen-Image: Crafting with Native Text Rendering",
+          "url": "https://qwenlm.github.io/blog/qwen-image/",
+          "date": "2025-08-04",
+          "published_at": "2025-08-04T14:08:30+00:00"
+        },
+        "709a27c1f95e298c": {
+          "title": "GSPO: Towards Scalable Reinforcement Learning for Language Models",
+          "url": "https://qwenlm.github.io/blog/gspo/",
+          "date": "2025-07-27",
+          "published_at": "2025-07-27T07:00:00+00:00"
+        },
+        "45f49598086c9efe": {
+          "title": "Qwen-MT: Where Speed Meets Smart Translation",
+          "url": "https://qwenlm.github.io/blog/qwen-mt/",
+          "date": "2025-07-24",
+          "published_at": "2025-07-24T14:00:00+00:00"
+        },
+        "1878b0cf0acd5c09": {
+          "title": "Qwen3-Coder: Agentic Coding in the World",
+          "url": "https://qwenlm.github.io/blog/qwen3-coder/",
+          "date": "2025-07-22",
+          "published_at": "2025-07-22T13:00:00+00:00"
+        },
+        "fdc4b9816eddf778": {
+          "title": "Time to Speak Some Dialects, Qwen-TTS!",
+          "url": "https://qwenlm.github.io/blog/qwen-tts/",
+          "date": "2025-06-27",
+          "published_at": "2025-06-27T07:01:30+00:00"
+        },
+        "edaf4c0fa30e084e": {
+          "title": "Qwen VLo: From \"Understanding\" the World to \"Depicting\" It",
+          "url": "https://qwenlm.github.io/blog/qwen-vlo/",
+          "date": "2025-06-26",
+          "published_at": "2025-06-26T14:00:04+00:00"
+        },
+        "62a9d6c4964664b3": {
+          "title": "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models",
+          "url": "https://qwenlm.github.io/blog/qwen3-embedding/",
+          "date": "2025-06-05",
+          "published_at": "2025-06-05T13:00:00+00:00"
+        },
+        "d98b66e3ffcf4247": {
+          "title": "Qwen3: Think Deeper, Act Faster",
+          "url": "https://qwenlm.github.io/blog/qwen3/",
+          "date": "2025-04-28",
+          "published_at": "2025-04-28T20:00:00+00:00"
+        },
+        "df8746acacdd0c5f": {
+          "title": "QVQ-Max: Think with Evidence",
+          "url": "https://qwenlm.github.io/blog/qvq-max-preview/",
+          "date": "2025-03-27",
+          "published_at": "2025-03-27T16:00:04+00:00"
+        },
+        "4aa999b027dbacd2": {
+          "title": "Qwen2.5 Omni: See, Hear, Talk, Write, Do It All!",
+          "url": "https://qwenlm.github.io/blog/qwen2.5-omni/",
+          "date": "2025-03-26",
+          "published_at": "2025-03-26T16:00:45+00:00"
+        },
+        "c95e4373137a2588": {
+          "title": "Qwen2.5-VL-32B: Smarter and Lighter",
+          "url": "https://qwenlm.github.io/blog/qwen2.5-vl-32b/",
+          "date": "2025-03-23",
+          "published_at": "2025-03-23T16:00:04+00:00"
+        },
+        "9d7510c6353ec805": {
+          "title": "QwQ-32B: Embracing the Power of Reinforcement Learning",
+          "url": "https://qwenlm.github.io/blog/qwq-32b/",
+          "date": "2025-03-05",
+          "published_at": "2025-03-05T16:00:04+00:00"
+        },
+        "5878cfe39753eb41": {
+          "title": "... QwQ-Max-Preview",
+          "url": "https://qwenlm.github.io/blog/qwq-max-preview/",
+          "date": "2025-02-24",
+          "published_at": "2025-02-24T18:00:04+00:00"
+        },
+        "79d5b3f66afebcba": {
+          "title": "Qwen2.5-Max: Exploring the Intelligence of Large-scale MoE Model",
+          "url": "https://qwenlm.github.io/blog/qwen2.5-max/",
+          "date": "2025-01-28",
+          "published_at": "2025-01-28T15:00:04+00:00"
+        },
+        "6e6cd57f44655b70": {
+          "title": "Qwen2.5-1M: Deploy Your Own Qwen with Context Length up to 1M Tokens",
+          "url": "https://qwenlm.github.io/blog/qwen2.5-1m/",
+          "date": "2025-01-26",
+          "published_at": "2025-01-26T16:00:03+00:00"
+        },
+        "3d7b3e3b428a2161": {
+          "title": "Qwen2.5 VL! Qwen2.5 VL! Qwen2.5 VL!",
+          "url": "https://qwenlm.github.io/blog/qwen2.5-vl/",
+          "date": "2025-01-26",
+          "published_at": "2025-01-26T11:08:30+00:00"
+        },
+        "d6d30cdf44615f75": {
+          "title": "Global-batch load balance almost free lunch to improve your MoE LLM training",
+          "url": "https://qwenlm.github.io/blog/global-load-balance/",
+          "date": "2025-01-20",
+          "published_at": "2025-01-20T16:00:03+00:00"
+        },
+        "484340abfab63bb8": {
+          "title": "Towards Effective Process Supervision in Mathematical Reasoning",
+          "url": "https://qwenlm.github.io/blog/qwen2.5-math-prm/",
+          "date": "2025-01-13",
+          "published_at": "2025-01-13T16:00:03+00:00"
+        },
+        "76cce98289ac2709": {
+          "title": "QVQ: To See the World with Wisdom",
+          "url": "https://qwenlm.github.io/blog/qvq-72b-preview/",
+          "date": "2024-12-24",
+          "published_at": "2024-12-24T16:00:03+00:00"
+        },
+        "690ed9cee2a95988": {
+          "title": "QwQ: Reflect Deeply on the Boundaries of the Unknown",
+          "url": "https://qwenlm.github.io/blog/qwq-32b-preview/",
+          "date": "2024-11-27",
+          "published_at": "2024-11-27T16:00:03+00:00"
+        },
+        "d13ded6d3f173a80": {
+          "title": "Extending the Context Length to 1M Tokens!",
+          "url": "https://qwenlm.github.io/blog/qwen2.5-turbo/",
+          "date": "2024-11-14",
+          "published_at": "2024-11-14T16:00:03+00:00"
+        },
+        "4021c8e2e8110a77": {
+          "title": "Qwen2.5-Coder Series: Powerful, Diverse, Practical.",
+          "url": "https://qwenlm.github.io/blog/qwen2.5-coder-family/",
+          "date": "2024-11-11",
+          "published_at": "2024-11-11T16:00:02+00:00"
+        },
+        "29d008c0a0bc6bf8": {
+          "title": "Qwen2.5: A Party of Foundation Models!",
+          "url": "https://qwenlm.github.io/blog/qwen2.5/",
+          "date": "2024-09-18",
+          "published_at": "2024-09-18T16:00:04+00:00"
+        },
+        "6769c892231b9574": {
+          "title": "Qwen2.5-LLM: Extending the boundary of LLMs",
+          "url": "https://qwenlm.github.io/blog/qwen2.5-llm/",
+          "date": "2024-09-18",
+          "published_at": "2024-09-18T16:00:03+00:00"
+        },
+        "a62a52a6658b131c": {
+          "title": "Qwen2.5-Coder: Code More, Learn More!",
+          "url": "https://qwenlm.github.io/blog/qwen2.5-coder/",
+          "date": "2024-09-18",
+          "published_at": "2024-09-18T16:00:02+00:00"
+        },
+        "4fe3e7321447ef15": {
+          "title": "Qwen2.5-Math: The world's leading open-sourced mathematical LLMs",
+          "url": "https://qwenlm.github.io/blog/qwen2.5-math/",
+          "date": "2024-09-18",
+          "published_at": "2024-09-18T16:00:01+00:00"
+        },
+        "d0da6cf6b3f1218b": {
+          "title": "Qwen2-VL: To See the World More Clearly",
+          "url": "https://qwenlm.github.io/blog/qwen2-vl/",
+          "date": "2024-08-28",
+          "published_at": "2024-08-28T16:24:00+00:00"
+        },
+        "7c61e3d59807631c": {
+          "title": "Qwen2-Audio: Chat with Your Voice!",
+          "url": "https://qwenlm.github.io/blog/qwen2-audio/",
+          "date": "2024-08-09",
+          "published_at": "2024-08-09T08:18:19+00:00"
+        }
+      }
+    },
+    "Hugging Face (Transformers)::github_releases::https://github.com/huggingface/transformers/releases.atom": {
+      "company": "Hugging Face (Transformers)",
+      "type": "github_releases",
+      "url": "https://github.com/huggingface/transformers/releases.atom",
+      "checked_at": "2026-12-04T23:00:41+00:00",
+      "items": {
+        "5697744b8031b154": {
+          "title": "Release v5.23.0",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.23.0",
+          "date": "2026-11-13",
+          "published_at": "2026-11-13T14:10:57+00:00"
+        },
+        "88d8b990f230977a": {
+          "title": "Patch release v5.22.2",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.22.2",
+          "date": "2026-11-06",
+          "published_at": "2026-11-06T15:43:27+00:00"
+        },
+        "a7dfa5abc4e99df9": {
+          "title": "Patch release v5.22.1",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.22.1",
+          "date": "2026-10-30",
+          "published_at": "2026-10-30T09:36:03+00:00"
+        },
+        "566208b19bf1a27c": {
+          "title": "v5.22.0: Mistral Large 4 (Le Chonk)",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.22.0",
+          "date": "2026-10-29",
+          "published_at": "2026-10-29T14:16:58+00:00"
+        },
+        "0d8b343ea64e3b31": {
+          "title": "Patch release v5.21.1",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.21.1",
+          "date": "2026-10-29",
+          "published_at": "2026-10-29T08:35:02+00:00"
+        },
+        "851eca0ef3b791dd": {
+          "title": "Release: v5.21.0",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.21",
+          "date": "2026-10-26"
+        },
+        "f0a5865ea2a2ae4e": {
+          "title": "Patch release v5.20.2",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.20.2",
+          "date": "2026-10-19"
+        },
+        "b09f86110c6a3826": {
+          "title": "Release v5.20.1",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.20.1",
+          "date": "2026-10-16"
+        },
+        "675bdb263c408b13": {
+          "title": "Release v5.20.0",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.20.0",
+          "date": "2026-10-15"
+        },
+        "9040a135ae1a19f7": {
+          "title": "Release v5.19.0",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.19.0",
+          "date": "2026-10-06"
+        },
+        "1e33d104f6f4622c": {
+          "title": "Release v5.26.0",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T12:19:57+00:00"
+        },
+        "288d9fbe30a7e63b": {
+          "title": "Patch release v5.25.1",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T17:30:34+00:00"
+        },
+        "da7fd228d49d1555": {
+          "title": "Release v5.25.0",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+          "date": "2026-12-01",
+          "published_at": "2026-12-01T18:05:19+00:00"
+        },
+        "f420ad0e951cf72f": {
+          "title": "Patch release v5.24.1",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.1",
+          "date": "2026-11-24",
+          "published_at": "2026-11-24T16:13:08+00:00"
+        },
+        "21e964e2b51e1e50": {
+          "title": "Release v5.24.0",
+          "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
+          "date": "2026-11-21",
+          "published_at": "2026-11-21T12:43:39+00:00"
+        }
+      }
+    },
+    "Ollama::github_releases::https://github.com/ollama/ollama/releases.atom": {
+      "company": "Ollama",
+      "type": "github_releases",
+      "url": "https://github.com/ollama/ollama/releases.atom",
+      "checked_at": "2026-12-04T23:00:43+00:00",
+      "items": {
+        "4637a93f9cf25386": {
+          "title": "v0.40.17",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.17-rc1",
+          "date": "2026-11-16"
+        },
+        "511eee9e608f1bc8": {
+          "title": "v0.40.17-rc0",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.17-rc0",
+          "date": "2026-11-10"
+        },
+        "8e5f4369bd7232f0": {
+          "title": "v0.40.16",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.16",
+          "date": "2026-11-09"
+        },
+        "26a50881a341b180": {
+          "title": "v0.40.16-rc0: Add ripple preview support to the MLX runner (#19592)",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.16-rc0",
+          "date": "2026-11-08"
+        },
+        "e6ec4be2832c13d9": {
+          "title": "v0.40.15",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.15",
+          "date": "2026-11-06"
+        },
+        "8d711c2c39689831": {
+          "title": "v0.40.15-rc2",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.15-rc2",
+          "date": "2026-11-05"
+        },
+        "3926bedba106be1d": {
+          "title": "v0.40.15-rc1: llama.cpp: version bump b12111 (#19530)",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.15-rc1",
+          "date": "2026-11-05"
+        },
+        "6dae78570ceddbf5": {
+          "title": "v0.40.15-rc0",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.15-rc0",
+          "date": "2026-11-03"
+        },
+        "38643d3648d8a119": {
+          "title": "v0.40.14",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.14",
+          "date": "2026-11-03"
+        },
+        "f2fbd659230a72f9": {
+          "title": "v0.40.14-rc0",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.14-rc0",
+          "date": "2026-11-03"
+        },
+        "ed7083c622a2b0be": {
+          "title": "v0.40.21",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T05:22:25+00:00"
+        },
+        "b1f3d9243477beb1": {
+          "title": "v0.40.21-rc0",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T00:29:06+00:00"
+        },
+        "0791b9639e617ce7": {
+          "title": "v0.40.20",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+          "date": "2026-12-04",
+          "published_at": "2026-12-04T01:22:45+00:00"
+        },
+        "a4493ca05a9ff736": {
+          "title": "v0.40.20-rc3",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3",
+          "date": "2026-12-03",
+          "published_at": "2026-12-03T19:31:14+00:00"
+        },
+        "c8046e0c9a0001d1": {
+          "title": "v0.40.20-rc2",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc2",
+          "date": "2026-12-03",
+          "published_at": "2026-12-03T16:46:00+00:00"
+        },
+        "3e2aedd3518254fa": {
+          "title": "v0.40.20-rc1",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T02:51:56+00:00"
+        },
+        "302edeee92191d6f": {
+          "title": "v0.40.20-rc0",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+          "date": "2026-11-27",
+          "published_at": "2026-11-27T21:06:59+00:00"
+        },
+        "d8375961dab19150": {
+          "title": "v0.40.19",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+          "date": "2026-11-27",
+          "published_at": "2026-11-27T21:47:32+00:00"
+        },
+        "91ba2e40e6d2c756": {
+          "title": "v0.40.19-rc0",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19-rc0",
+          "date": "2026-11-26",
+          "published_at": "2026-11-26T06:20:48+00:00"
+        },
+        "47fb8005d6a87b9e": {
+          "title": "v0.40.18",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18",
+          "date": "2026-11-24",
+          "published_at": "2026-11-24T08:27:44+00:00"
+        }
+      }
+    },
+    "Anthropic::web::https://www.anthropic.com/news": {
+      "company": "Anthropic",
+      "type": "web",
+      "url": "https://www.anthropic.com/news",
+      "checked_at": "2026-12-04T23:00:45+00:00",
+      "items": {
+        "edbc45ff0bcbb723": {
+          "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+          "date": null,
+          "published_at": ""
+        },
+        "cd6974bb6d65c5f3": {
+          "title": "Investing in the public benefit",
+          "url": "https://www.anthropic.com/news/public-benefit-fund",
+          "date": null,
+          "published_at": ""
+        },
+        "fd06928137545285": {
+          "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+          "url": "https://www.anthropic.com/news/s1-sec",
+          "date": null,
+          "published_at": ""
+        },
+        "d5998e12d16962d6": {
+          "title": "Early progress on accelerating drug development with Claude",
+          "url": "https://www.anthropic.com/research/early-progress-drug-development",
+          "date": null,
+          "published_at": ""
+        },
+        "a65c3bbf5a1ad44d": {
+          "title": "Introducing Claude Haiku 5.5",
+          "url": "https://www.anthropic.com/claude-haiku-5-5",
+          "date": null,
+          "published_at": ""
+        },
+        "3c59d64dfa735430": {
+          "title": "Introducing Claude Opus 5.5",
+          "url": "https://www.anthropic.com/claude-opus-5-5",
+          "date": null,
+          "published_at": ""
+        },
+        "5de8450ad19a02df": {
+          "title": "The Situation Report",
+          "url": "https://www.anthropic.com/features/ebola-response",
+          "date": null,
+          "published_at": ""
+        },
+        "c36be73ccc68de4c": {
+          "title": "Scenarios for our economic future",
+          "url": "https://www.anthropic.com/institute/econ-scenarios",
+          "date": null,
+          "published_at": ""
+        },
+        "70be108a4366b8f3": {
+          "title": "The making of Claude Code",
+          "url": "https://www.anthropic.com/features/making-of-claude-code",
+          "date": null,
+          "published_at": ""
+        },
+        "bc44f5a02b5175c0": {
+          "title": "Project Deal: our Claude-run marketplace experiment",
+          "url": "https://www.anthropic.com/features/project-deal",
+          "date": null,
+          "published_at": ""
+        },
+        "235a7ab3b39bf40e": {
+          "title": "The first AI-planned drive on Mars",
+          "url": "https://www.anthropic.com/features/claude-on-mars",
+          "date": null,
+          "published_at": ""
+        },
+        "0fa19f011bf6ce4d": {
+          "title": "Anthropic launches roadshow for proposed initial public offering",
+          "url": "https://www.anthropic.com/news/roadshow-launch",
+          "date": null,
+          "published_at": ""
+        },
+        "6cfdd6d8aaa2a7c5": {
+          "title": "AI for Science expands to foundations and research institutions",
+          "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+          "date": null,
+          "published_at": ""
+        },
+        "f627e761ed740fb0": {
+          "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+          "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+          "date": null,
+          "published_at": ""
+        },
+        "8508e5dea7b655e6": {
+          "title": "Donating Agent Skills to the Agentic AI Foundation",
+          "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+          "date": null,
+          "published_at": ""
+        },
+        "0f1434665f717adb": {
+          "title": "Open call for guest investigators in the life sciences",
+          "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+          "date": null,
+          "published_at": ""
+        },
+        "fcabcefcfdff5d5a": {
+          "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+          "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+          "date": null,
+          "published_at": ""
+        },
+        "7e2a263d53795157": {
+          "title": "An update on independent evaluators",
+          "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+          "date": null,
+          "published_at": ""
+        },
+        "06f0ec3ac2158f32": {
+          "title": "Preparing for the 2026 US midterms",
+          "url": "https://www.anthropic.com/news/2026-us-midterms",
+          "date": null,
+          "published_at": ""
+        },
+        "b6c6aa0699e77d41": {
+          "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
+          "url": "https://www.anthropic.com/news/singapore-office-opening",
+          "date": null,
+          "published_at": ""
+        },
+        "76e5dd47c205260b": {
+          "title": "Strengthening our defenses against distillation attacks",
+          "url": "https://www.anthropic.com/news/distillation-defenses",
+          "date": null,
+          "published_at": ""
+        },
+        "1dff6ed454e47880": {
+          "title": "Introducing the Anthropic Cyber Mission",
+          "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
+          "date": null,
+          "published_at": ""
+        },
+        "e2c72f1652a9ac8e": {
+          "title": "2026 Usage Policy update",
+          "url": "https://www.anthropic.com/news/2026-usage-policy-update",
+          "date": null,
+          "published_at": ""
+        },
+        "b1c42549b0c86fe9": {
+          "title": "Building on our commitment to American scientific discovery",
+          "url": "https://www.anthropic.com/news/genesis-mission-commitment",
+          "date": null,
+          "published_at": ""
+        },
+        "c101057a1eae6bad": {
+          "title": "Expanding the Cyber Verification Program",
+          "url": "https://www.anthropic.com/news/cyber-verification-program",
+          "date": null,
+          "published_at": ""
+        },
+        "55e06242787985a9": {
+          "title": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
+          "url": "https://www.anthropic.com/news/claude-frontier-academy",
+          "date": null,
+          "published_at": ""
+        },
+        "91da2dcec0eab8cf": {
+          "title": "Barclays scales Claude to upgrade operations and improve client experience",
+          "url": "https://www.anthropic.com/news/barclays-scales-claude",
+          "date": null,
+          "published_at": ""
+        },
+        "5acf4854523e80ce": {
+          "title": "Introducing Claude Sonnet 5.5",
+          "url": "https://www.anthropic.com/claude-sonnet-5-5",
+          "date": null
+        },
+        "94797724809bd72e": {
+          "title": "Partnering with Accenture on embedded evaluation",
+          "url": "https://www.anthropic.com/news/accenture-embedded-evaluation",
+          "date": null
+        },
+        "435160b471ea99de": {
+          "title": "All news",
+          "url": "https://www.anthropic.com/news",
+          "date": null
+        },
+        "0d3de368ccd7a8e3": {
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "date": null,
+          "published_at": ""
+        },
+        "d52d0ef75c887dbc": {
+          "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of...",
+          "url": "https://www.anthropic.com/news/ipo-close",
+          "date": null,
+          "published_at": ""
+        },
+        "51dcda3f64a764f9": {
+          "title": "Anthropic prices initial public offering",
+          "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+          "date": null,
+          "published_at": ""
+        }
+      }
+    },
+    "DeepSeek::web::https://api-docs.deepseek.com/updates": {
+      "company": "DeepSeek",
+      "type": "web",
+      "url": "https://api-docs.deepseek.com/updates",
+      "checked_at": "2026-12-04T23:00:48+00:00",
+      "items": {
+        "395764be1390d155": {
+          "title": "Click here to view the guide",
+          "url": "https://api-docs.deepseek.com/guides/build_a_chatbot",
+          "date": null
+        },
+        "97bd27de7c66693a": {
+          "title": "Deep thinking search",
+          "url": "https://api-docs.deepseek.com/guides/web_tools#search-while-thinking",
+          "date": null
+        },
+        "72962ea38d2fc209": {
+          "title": "Search & Fetch guide",
+          "url": "https://api-docs.deepseek.com/guides/search",
+          "date": null
+        },
+        "61efb438e5e81972": {
+          "title": "official documentation",
+          "url": "https://api-docs.deepseek.com/quick_start/agent_integrations/codex",
+          "date": null
+        },
+        "1281daa42a36086e": {
+          "title": "update and adjust API pricing",
+          "url": "https://api-docs.deepseek.com/quick_start/pricing",
+          "date": null
+        },
+        "1694395bf3be99d5": {
+          "title": "https://api.deepseek.com/v3.2_speciale_expires_on_20251215",
+          "url": "https://api.deepseek.com/v3.2_speciale_expires_on_20251215",
+          "date": null,
+          "published_at": ""
+        },
+        "4e83e93babb78f82": {
+          "title": "introducing DeepSeek-V3",
+          "url": "https://api-docs.deepseek.com/news/news1226",
+          "date": null
+        },
+        "4a7be8cdabb55e3e": {
+          "title": "Context Caching is Available 2024/08/02",
+          "url": "https://api-docs.deepseek.com/news/news0802",
+          "date": null
+        },
+        "e088856f28c11ef0": {
+          "title": "New API Features 2024/07/25",
+          "url": "https://api-docs.deepseek.com/news/news0725",
+          "date": null
+        },
+        "24322b017f7a9d2f": {
+          "title": "Change Log",
+          "url": "https://api-docs.deepseek.com/updates/",
+          "date": null,
+          "published_at": ""
+        },
+        "7c4e7148d827ff31": {
+          "title": "Releasing the full suite of application APIs",
+          "url": "https://api-docs.deepseek.com/updates/#releasing-the-full-suite-of-application-apis",
+          "date": "2026-11-13",
+          "published_at": "2026-11-13"
+        },
+        "38e761c598c7a6c3": {
+          "title": "Opening up the in-house search API",
+          "url": "https://api-docs.deepseek.com/updates/#opening-up-the-in-house-search-api",
+          "date": "2026-10-17",
+          "published_at": "2026-10-17"
+        },
+        "6ca429fcb368511b": {
+          "title": "DeepSeek-V4.1-Flash-1017 Update",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1017-update",
+          "date": "2026-10-17",
+          "published_at": "2026-10-17"
+        },
+        "e0f989669077735f": {
+          "title": "DeepSeek-V4.1-Flash Release",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-release",
+          "date": "2026-09-10",
+          "published_at": "2026-09-10"
+        },
+        "2388fab273cc79b3": {
+          "title": "DeepSeek-V4-Flash-Vision-Exp Release",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-v4-flash-vision-exp-release",
+          "date": "2026-08-21",
+          "published_at": "2026-08-21"
+        },
+        "b67a980ad8821756": {
+          "title": "DeepSeek-V4-Pro Update",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-v4-pro-update",
+          "date": "2026-08-13",
+          "published_at": "2026-08-13"
+        },
+        "f9e0573e3fb3875c": {
+          "title": "DeepSeek-V4-Flash Update",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-v4-flash-update",
+          "date": "2026-07-31",
+          "published_at": "2026-07-31"
+        },
+        "19acba7545d632d1": {
+          "title": "DeepSeek-V4",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-v4",
+          "date": "2026-04-24",
+          "published_at": "2026-04-24"
+        },
+        "bf7dab88636d86c1": {
+          "title": "DeepSeek-V3.2",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-v32",
+          "date": "2025-12-01",
+          "published_at": "2025-12-01"
+        },
+        "fd8a42834ac670c4": {
+          "title": "DeepSeek-V3.2-Speciale",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-v32-speciale",
+          "date": "2025-12-01",
+          "published_at": "2025-12-01"
+        },
+        "31b3624b362c2e80": {
+          "title": "DeepSeek-V3.2-Exp",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-v32-exp",
+          "date": "2025-09-29",
+          "published_at": "2025-09-29"
+        },
+        "aad55699c8b4fba9": {
+          "title": "DeepSeek-V3.1-Terminus",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-v31-terminus",
+          "date": "2025-09-22",
+          "published_at": "2025-09-22"
+        },
+        "5474ac85fe762657": {
+          "title": "DeepSeek-V3.1",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-v31",
+          "date": "2025-08-21",
+          "published_at": "2025-08-21"
+        },
+        "3019b40adf0aaa0f": {
+          "title": "deepseek-reasoner",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-reasoner",
+          "date": "2025-05-28",
+          "published_at": "2025-05-28"
+        },
+        "26711b4ab474d265": {
+          "title": "deepseek-chat",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-chat",
+          "date": "2025-03-24",
+          "published_at": "2025-03-24"
+        },
+        "b663bfb4aca903af": {
+          "title": "deepseek-reasoner",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-reasoner-1",
+          "date": "2025-01-20",
+          "published_at": "2025-01-20"
+        },
+        "f6450a81320d54fb": {
+          "title": "deepseek-chat",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-chat-1",
+          "date": "2024-12-26",
+          "published_at": "2024-12-26"
+        },
+        "3c4d3a3d6ef590fe": {
+          "title": "deepseek-chat",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-chat-2",
+          "date": "2024-12-10",
+          "published_at": "2024-12-10"
+        },
+        "2f3b3c1abf15d04a": {
+          "title": "deepseek-coder & deepseek-chat Upgraded to DeepSeek V2.5 Model",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-coder--deepseek-chat-upgraded-to-deepseek-v25-model",
+          "date": "2024-09-05",
+          "published_at": "2024-09-05"
+        },
+        "fa67799e458f276c": {
+          "title": "API Launches Context Caching on Disk Technology",
+          "url": "https://api-docs.deepseek.com/updates/#api-launches-context-caching-on-disk-technology",
+          "date": "2024-08-02",
+          "published_at": "2024-08-02"
+        },
+        "eecc19df249a1c47": {
+          "title": "Click here to view the guide",
+          "url": "https://api-docs.deepseek.com/guides/build_a_chatbot/",
+          "date": null,
+          "published_at": ""
+        },
+        "da4e23048efa40f1": {
+          "title": "Deep thinking search",
+          "url": "https://api-docs.deepseek.com/guides/web_tools/#search-while-thinking",
+          "date": null,
+          "published_at": ""
+        },
+        "9b4378dc9540e31b": {
+          "title": "Search & Fetch guide",
+          "url": "https://api-docs.deepseek.com/guides/search/",
+          "date": null,
+          "published_at": ""
+        },
+        "f12ba14d648e0a86": {
+          "title": "official documentation",
+          "url": "https://api-docs.deepseek.com/quick_start/agent_integrations/codex/",
+          "date": null,
+          "published_at": ""
+        },
+        "842d4430274c421e": {
+          "title": "update and adjust API pricing",
+          "url": "https://api-docs.deepseek.com/quick_start/pricing/",
+          "date": null,
+          "published_at": ""
+        },
+        "662883879d992702": {
+          "title": "introducing DeepSeek-V3",
+          "url": "https://api-docs.deepseek.com/news/news1226/",
+          "date": null,
+          "published_at": ""
+        },
+        "f5393ff097ba891b": {
+          "title": "Context Caching is Available 2024/08/02",
+          "url": "https://api-docs.deepseek.com/news/news0802/",
+          "date": null,
+          "published_at": ""
+        },
+        "892521b8622f5a6c": {
+          "title": "New API Features 2024/07/25",
+          "url": "https://api-docs.deepseek.com/news/news0725/",
+          "date": null,
+          "published_at": ""
+        }
+      }
+    },
+    "OpenAI::web::https://openai.com/index/": {
+      "company": "OpenAI",
+      "type": "web",
+      "url": "https://openai.com/index/",
+      "checked_at": "2026-12-04T23:00:16+00:00",
+      "items": {
+        "3d396a13cd5a10b6": {
+          "title": "Foundation (opens in a new window)",
+          "url": "https://openaifoundation.org",
+          "date": null,
+          "published_at": ""
+        },
+        "05a441dacdd2122d": {
+          "title": "Try ChatGPT (opens in a new window)",
+          "url": "https://chatgpt.com/",
+          "date": null,
+          "published_at": ""
+        },
+        "8c05bf4f4a608819": {
+          "title": "Safety and Alignment",
+          "url": "https://openai.com/news/safety-alignment/",
+          "date": null,
+          "published_at": ""
+        },
+        "6a4da368da74b766": {
+          "title": "How we measure alignment Safety and Alignment Dec 3, 2026",
+          "url": "https://openai.com/index/how-we-measure-alignment/",
+          "date": null,
+          "published_at": ""
+        },
+        "9adbd3faed04ff15": {
+          "title": "The demand for frontier intelligence Research Dec 2, 2026",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+          "date": null,
+          "published_at": ""
+        },
+        "13d941bae2c30f47": {
+          "title": "OpenAI and Salesforce expand their partnership Company Dec 2, 2026",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+          "date": null,
+          "published_at": ""
+        },
+        "d1ea210860fa5e0c": {
+          "title": "Joint statement on transition to post-quantum cryptography Security Dec 2, 2026",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+          "date": null,
+          "published_at": ""
+        },
+        "06daffb17b856bbd": {
+          "title": "Bringing dots to more people in ChatGPT Product Dec 2, 2026",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "date": null,
+          "published_at": ""
+        },
+        "e14dd8fe2e747c5c": {
+          "title": "OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+          "date": null,
+          "published_at": ""
+        },
+        "32f8be95e3a6e5e7": {
+          "title": "People must remain in control of the future Company Nov 30, 2026",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+          "date": null,
+          "published_at": ""
+        },
+        "2e45e1fd812f3692": {
+          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities Science Nov 24, 2026",
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+          "date": null,
+          "published_at": ""
+        },
+        "057a8f2cbb767dbb": {
+          "title": "Searching for distant planets with Astra Science Nov 24, 2026",
+          "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+          "date": null,
+          "published_at": ""
+        },
+        "14fe3f5fdbc85624": {
+          "title": "Deployment Safety (opens in a new window)",
+          "url": "https://deploymentsafety.openai.com/",
+          "date": null,
+          "published_at": ""
+        },
+        "0d44a9a73c90db8a": {
+          "title": "Trust & Transparency",
+          "url": "https://openai.com/trust-and-transparency/",
+          "date": null,
+          "published_at": ""
+        },
+        "eb0daad1560d3d08": {
+          "title": "ChatGPT Business (opens in a new window)",
+          "url": "https://chatgpt.com/business/",
+          "date": null,
+          "published_at": ""
+        },
+        "24873cda078a8c23": {
+          "title": "ChatGPT Enterprise (opens in a new window)",
+          "url": "https://chatgpt.com/business/enterprise/",
+          "date": null,
+          "published_at": ""
+        },
+        "b4deba38175444b0": {
+          "title": "ChatGPT for Education (opens in a new window)",
+          "url": "https://chatgpt.com/business/education/",
+          "date": null,
+          "published_at": ""
+        },
+        "ea5521f9a2b1a960": {
+          "title": "Dots (opens in a new window)",
+          "url": "https://chatgpt.com/features/dots",
+          "date": null,
+          "published_at": ""
+        },
+        "62bbec18036908db": {
+          "title": "API Log In (opens in a new window)",
+          "url": "https://platform.openai.com/login",
+          "date": null,
+          "published_at": ""
+        },
+        "b4ab22a54b531bd9": {
+          "title": "Docs (opens in a new window)",
+          "url": "https://developers.openai.com/api/docs",
+          "date": null,
+          "published_at": ""
+        },
+        "5b538e4571c62a04": {
+          "title": "Plugins (opens in a new window)",
+          "url": "https://developers.openai.com/plugins",
+          "date": null,
+          "published_at": ""
+        },
+        "016d1fc05564db7b": {
+          "title": "Models (opens in a new window)",
+          "url": "https://developers.openai.com/api/docs/models",
+          "date": null,
+          "published_at": ""
+        },
+        "3f6b5997343500fb": {
+          "title": "Docs (opens in a new window)",
+          "url": "https://developers.openai.com/",
+          "date": null,
+          "published_at": ""
+        },
+        "36524d7081ef1a24": {
+          "title": "Resources (opens in a new window)",
+          "url": "https://developers.openai.com/learn",
+          "date": null,
+          "published_at": ""
+        },
+        "e9e5072d8f15274f": {
+          "title": "Developer Forum (opens in a new window)",
+          "url": "https://community.openai.com/",
+          "date": null,
+          "published_at": ""
+        },
+        "998c4735c4985cce": {
+          "title": "Help Center (opens in a new window)",
+          "url": "https://help.openai.com/",
+          "date": null,
+          "published_at": ""
+        },
+        "2b7b7dd91412d39a": {
+          "title": "OpenAI Status (opens in a new window)",
+          "url": "https://status.openai.com",
+          "date": null,
+          "published_at": ""
+        },
+        "af566de901e5f0f1": {
+          "title": "(opens in a new window)",
+          "url": "https://x.com/OpenAI",
+          "date": null,
+          "published_at": ""
+        },
+        "3bab5dac02cc9aa1": {
+          "title": "(opens in a new window)",
+          "url": "https://www.youtube.com/OpenAI",
+          "date": null,
+          "published_at": ""
+        },
+        "999022f9c0ee6870": {
+          "title": "(opens in a new window)",
+          "url": "https://www.linkedin.com/company/openai",
+          "date": null,
+          "published_at": ""
+        }
+      }
+    },
+    "Google DeepMind::rss::https://deepmind.google/blog/rss.xml": {
+      "company": "Google DeepMind",
+      "type": "rss",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "checked_at": "2026-12-04T23:00:18+00:00",
+      "items": {
+        "b2b7e14225b71300": {
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "date": "2026-12-01",
+          "published_at": "2026-12-01T17:01:46+00:00"
+        },
+        "7300d7512b43ba8a": {
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "date": "2026-12-01",
+          "published_at": "2026-12-01T16:58:29+00:00"
+        },
+        "0e846a04df315444": {
+          "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+          "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+          "date": "2026-11-24",
+          "published_at": "2026-11-24T13:07:53+00:00"
+        },
+        "7a6fdd137c6a04b3": {
+          "title": "Finding faster quantum algorithms with agents and formal verification",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+          "date": "2026-11-23",
+          "published_at": "2026-11-23T16:59:40+00:00"
+        },
+        "2b162d072afaae9e": {
+          "title": "Introducing Gemini 4 Neon",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+          "date": "2026-11-18",
+          "published_at": "2026-11-18T21:35:43+00:00"
+        },
+        "f1e4bbe2801a9bf9": {
+          "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+          "date": "2026-11-18",
+          "published_at": "2026-11-18T21:35:43+00:00"
+        },
+        "4d6871b43489f429": {
+          "title": "Genie 4 is now available",
+          "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+          "date": "2026-11-18",
+          "published_at": "2026-11-18T18:13:42+00:00"
+        },
+        "b510317579927c4e": {
+          "title": "Introducing Gemini 4 Hydrogen",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+          "date": "2026-11-12",
+          "published_at": "2026-11-12T18:00:50+00:00"
+        },
+        "7c12dd2b479ae402": {
+          "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+          "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+          "date": "2026-11-11",
+          "published_at": "2026-11-11T15:00:15+00:00"
+        },
+        "906fc0942b3aabf5": {
+          "title": "Gemini 4 Carbon is now available",
+          "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+          "date": "2026-11-10",
+          "published_at": "2026-11-10T16:03:47+00:00"
+        },
+        "f75e929a237474a6": {
+          "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+          "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+          "date": "2026-11-10",
+          "published_at": "2026-11-10T12:02:28+00:00"
+        },
+        "540e4ab9649c7775": {
+          "title": "Opening the datasets behind our AI weather models",
+          "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+          "date": "2026-11-10",
+          "published_at": "2026-11-10T11:13:04+00:00"
+        },
+        "92b82571bb0aa1a0": {
+          "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+          "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+          "date": "2026-11-09",
+          "published_at": "2026-11-09T19:51:47+00:00"
+        },
+        "17c9622b4837fa40": {
+          "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+          "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+          "date": "2026-11-05",
+          "published_at": "2026-11-05T17:05:16+00:00"
+        },
+        "7bfd4547705688fa": {
+          "title": "Agentic cheminformatics with Google Antigravity",
+          "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+          "date": "2026-11-03",
+          "published_at": "2026-11-03T17:01:49+00:00"
+        },
+        "0b15556cc534dcc4": {
+          "title": "Speeding up planning decisions with AI",
+          "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
+          "date": "2026-10-30",
+          "published_at": "2026-10-30T14:18:30+00:00"
+        },
+        "f91231e8db691a79": {
+          "title": "Gemini 4 Carbon: Our next frontier model",
+          "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+          "date": "2026-10-28",
+          "published_at": "2026-10-28T17:00:58+00:00"
+        },
+        "3281687725a8f472": {
+          "title": "Genie 4: A new generation of world simulation",
+          "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+          "date": "2026-10-27",
+          "published_at": "2026-10-27T16:01:38+00:00"
+        },
+        "58ded51364fa6175": {
+          "title": "Beyond tree cover: mapping the world’s forest types",
+          "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
+          "date": "2026-10-22",
+          "published_at": "2026-10-22T14:30:24+00:00"
+        },
+        "217f38a472ffe9ff": {
+          "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+          "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
+          "date": "2026-10-15",
+          "published_at": "2026-10-15T16:08:03+00:00"
+        },
+        "3c2c39d34ab96af5": {
+          "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+          "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+          "date": "2026-10-14",
+          "published_at": "2026-10-14T02:00:14+00:00"
+        },
+        "edfd9777332cb62d": {
+          "title": "Developing Gemini 4 Argon responsibly and safely",
+          "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
+          "date": "2026-10-13",
+          "published_at": "2026-10-13T19:43:07+00:00"
+        },
+        "ff38ec4969cbefd8": {
+          "title": "Gemini 4 Argon for Robotics",
+          "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+          "date": "2026-10-13",
+          "published_at": "2026-10-13T16:01:58+00:00"
+        },
+        "806ce3b9b48cfb27": {
+          "title": "Gemini 4 Argon: Built to solve your hardest problems",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
+          "date": "2026-10-13",
+          "published_at": "2026-10-13T16:01:52+00:00"
+        },
+        "73f0d4102e9f6978": {
+          "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+          "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
+          "date": "2026-10-06",
+          "published_at": "2026-10-06T19:57:04+00:00"
+        },
+        "2c4e23671376b29b": {
+          "title": "Gemini 4 Argon: our next era of frontier intelligence",
+          "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
+          "date": "2026-09-30",
+          "published_at": "2026-09-30T20:01:45+00:00"
+        },
+        "ee6c9ccfd7fd9acd": {
+          "title": "Introducing SynthID Bio",
+          "url": "https://deepmind.google/blog/introducing-synthid-bio/",
+          "date": "2026-09-30",
+          "published_at": "2026-09-30T15:03:07+00:00"
+        },
+        "398f7a28f1679be5": {
+          "title": "Introducing Gemini 3.8 Live with Live Avatar",
+          "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
+          "date": "2026-09-24",
+          "published_at": "2026-09-24T16:20:39+00:00"
+        },
+        "d22634dcf6e61228": {
+          "title": "Advancing Private AI Compute with secure, server-side memory",
+          "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
+          "date": "2026-09-23",
+          "published_at": "2026-09-23T16:00:57+00:00"
+        },
+        "852ca5faedbe0290": {
+          "title": "Gemini 3.8 text-to-speech says hello",
+          "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
+          "date": "2026-09-23",
+          "published_at": "2026-09-23T15:25:14+00:00"
+        }
+      }
+    },
+    "Google AI::rss::https://blog.google/technology/ai/rss/": {
+      "company": "Google AI",
+      "type": "rss",
+      "url": "https://blog.google/technology/ai/rss/",
+      "checked_at": "2026-12-04T23:00:20+00:00",
+      "items": {
+        "c8f8256405cbd725": {
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "date": "2026-12-03",
+          "published_at": "2026-12-03T18:00:00+00:00"
+        },
+        "466eae5529735121": {
+          "title": "The latest AI news we announced in November 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "date": "2026-12-03",
+          "published_at": "2026-12-03T17:00:00+00:00"
+        },
+        "68ba48fb081dda95": {
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "date": "2026-12-03",
+          "published_at": "2026-12-03T14:00:00+00:00"
+        },
+        "1189c02add6c452a": {
+          "title": "How agents are reshaping software engineering",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T17:00:00+00:00"
+        },
+        "d80f0bef3e72ab64": {
+          "title": "We're rolling out a new model training control for Search Services History.",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T15:00:00+00:00"
+        },
+        "bf4588e528eb9b10": {
+          "title": "How Gemini is changing the game for Golden State's organization and fans.",
+          "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+          "date": "2026-11-24",
+          "published_at": "2026-11-24T16:00:00+00:00"
+        },
+        "13959d93cc4ae89e": {
+          "title": "A more tailored Google Search that’s uniquely yours",
+          "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+          "date": "2026-11-23",
+          "published_at": "2026-11-23T17:00:00+00:00"
+        },
+        "dddc58485b883459": {
+          "title": "Introducing Tool Retrieval in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+          "date": "2026-11-19",
+          "published_at": "2026-11-19T18:00:00+00:00"
+        },
+        "98ad35152f827313": {
+          "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
+          "date": "2026-11-19",
+          "published_at": "2026-11-19T17:00:00+00:00"
+        },
+        "d311e714f11570f1": {
+          "title": "The Gemini app is now available on lower-memory Android devices.",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+          "date": "2026-11-18",
+          "published_at": "2026-11-18T17:00:00+00:00"
+        },
+        "d2e9e19409ffd4f9": {
+          "title": "Put Gemini to work for you",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+          "date": "2026-11-17",
+          "published_at": "2026-11-17T17:00:00+00:00"
+        },
+        "1918e79221668adc": {
+          "title": "New Ask Maps features to help with holiday travel and prep",
+          "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+          "date": "2026-11-16",
+          "published_at": "2026-11-16T14:00:00+00:00"
+        },
+        "c3086294cf314dc3": {
+          "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+          "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+          "date": "2026-11-12",
+          "published_at": "2026-11-12T18:00:00+00:00"
+        },
+        "333ff3cbbbc77846": {
+          "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+          "date": "2026-11-11",
+          "published_at": "2026-11-11T18:00:00+00:00"
+        },
+        "a48938eae70fc764": {
+          "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
+          "date": "2026-11-11",
+          "published_at": "2026-11-11T16:00:00+00:00"
+        },
+        "22ebcf9de17d8bb2": {
+          "title": "Experience the art and legacy of Dr. Esther Mahlangu",
+          "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
+          "date": "2026-11-11",
+          "published_at": "2026-11-11T09:00:00+00:00"
+        },
+        "1d0dd7e4cb92d452": {
+          "title": "Gemini Intelligence: New features, on more devices",
+          "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
+          "date": "2026-11-10",
+          "published_at": "2026-11-10T19:00:00+00:00"
+        },
+        "c348d9d2a5e2ca7d": {
+          "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+          "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+          "date": "2026-11-10",
+          "published_at": "2026-11-10T14:00:00+00:00"
+        },
+        "37ac50222c6ade70": {
+          "title": "Google Cloud launches Gemini for healthcare.",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
+          "date": "2026-11-10",
+          "published_at": "2026-11-10T13:00:00+00:00"
+        },
+        "bf42c48f869f0498": {
+          "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+          "date": "2026-11-05",
+          "published_at": "2026-11-05T17:00:00+00:00"
+        }
+      }
+    },
+    "Zhipu AI::web::https://docs.bigmodel.cn/cn/update": {
+      "company": "Zhipu AI",
+      "type": "web",
+      "url": "https://docs.bigmodel.cn/cn/update",
+      "checked_at": "2026-12-04T23:00:53+00:00",
+      "items": {
+        "c4b1ea89c7b446bf": {
+          "title": "Managed Agents (Beta)",
+          "url": "https://docs.bigmodel.cn/cn/managed-agents/overview",
+          "date": null,
+          "published_at": ""
+        },
+        "7419062f8f0cec24": {
+          "title": "GLM-4-Air-250414（高性价比版）",
+          "url": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4",
+          "date": null,
+          "published_at": ""
+        },
+        "90a2d5303b17087f": {
+          "title": "GLM-4-Flash-250414（免费版）",
+          "url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4-flash-250414",
+          "date": null,
+          "published_at": ""
+        },
+        "fd267810ff92e1c6": {
+          "title": "Powered by This documentation is built and hosted on Mintlify, a developer documentation platform",
+          "url": "https://www.mintlify.com?utm_campaign=poweredBy&amp;utm_medium=referral&amp;utm_source=zhipu-ef7018ed",
+          "date": null,
+          "published_at": ""
+        },
+        "59766ccdbb37d7c9": {
+          "title": "Documentation Index",
+          "url": "https://docs.bigmodel.cn/cn/update/new-releases",
+          "date": null,
+          "published_at": ""
+        },
+        "70dc3470b7a948b8": {
+          "title": "On this page",
+          "url": "https://docs.bigmodel.cn/cn/update/new-releases#mi-mint-1-TableOfContents",
+          "date": null,
+          "published_at": ""
+        }
+      }
+    },
+    "Moonshot AI::web::https://www.moonshot.cn/news": {
+      "company": "Moonshot AI",
+      "type": "web",
+      "url": "https://www.moonshot.cn/news",
+      "checked_at": "2026-12-04T23:00:57+00:00",
+      "items": {
+        "fafc19fd9ecd35a7": {
+          "title": "Kimi K3.1 Pro",
+          "url": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+          "date": null,
+          "published_at": ""
+        },
+        "f7c49c9cf106d255": {
+          "title": "Kimi K3",
+          "url": "https://www.kimi.com/en/blog/kimi-k3",
+          "date": null,
+          "published_at": ""
+        },
+        "fd7e6beb8aa85bb9": {
+          "title": "PerceptionBench",
+          "url": "https://www.kimi.com/en/blog/perception-bench",
+          "date": null,
+          "published_at": ""
+        },
+        "1795e22c85cc9851": {
+          "title": "京公网安备11010802043150号",
+          "url": "http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802043150",
+          "date": null,
+          "published_at": ""
+        },
+        "172f1c56308adecd": {
+          "title": "轻松解决复杂难题",
+          "url": "https://www.moonshot.cn/",
+          "date": null,
+          "published_at": ""
+        }
+      }
+    },
+    "MiniMax::web::https://www.minimaxi.com/news": {
+      "company": "MiniMax",
+      "type": "web",
+      "url": "https://www.minimaxi.com/news",
+      "checked_at": "2026-12-04T23:01:02+00:00",
+      "items": {
+        "52abff887ce65983": {
+          "title": "MiniMax M3.1 Flash NEW",
+          "url": "https://www.minimax.cn/blog/minimax-m31f",
+          "date": null,
+          "published_at": ""
+        },
+        "331c92c64a739a5d": {
+          "title": "MiniMax H3 Image NEW",
+          "url": "https://www.minimax.cn/blog/minimax-h3-image",
+          "date": null,
+          "published_at": ""
+        },
+        "6d423f65ee2e4cdc": {
+          "title": "MiniMax Speech 2.8 NEW",
+          "url": "https://www.minimax.cn/news/minimax-speech-28",
+          "date": null,
+          "published_at": ""
+        },
+        "74a55458571c43cf": {
+          "title": "沪公网安备 31010402337149 号",
+          "url": "https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=31010402337149",
+          "date": null,
+          "published_at": ""
+        },
+        "1c4e66e5146f740d": {
+          "title": "沪 ICP 备2023003282 号-48",
+          "url": "https://beian.miit.gov.cn/",
+          "date": null,
+          "published_at": ""
+        }
+      }
+    },
+    "Baidu ERNIE::web::https://cloud.baidu.com/doc/WENXINWORKSHOP/s/": {
+      "company": "Baidu ERNIE",
+      "type": "web",
+      "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/",
+      "checked_at": "2026-12-04T23:01:06+00:00",
+      "items": {
+        "25af7eb4fb5ce904": {
+          "title": "云数据库 DocDB for MongoDB",
+          "url": "https://cloud.baidu.com/doc/MONGODB/index.html",
+          "date": null,
+          "published_at": ""
+        },
+        "b3d8fd98e6df4781": {
+          "title": "Prometheus监控服务 CProm",
+          "url": "https://cloud.baidu.com/doc/CProm/index.html",
+          "date": null,
+          "published_at": ""
+        },
+        "c4509369a36a6ffa": {
+          "title": "千帆数据智能平台 DataBuilder",
+          "url": "https://cloud.baidu.com/doc/DataBuilder/index.html",
+          "date": null,
+          "published_at": ""
+        },
+        "14c76f9174c06c6c": {
+          "title": "百度千帆·大模型服务及Agent开发平台",
+          "url": "https://cloud.baidu.com/doc/qianfan/index.html",
+          "date": null,
+          "published_at": ""
+        }
+      }
+    },
+    "xAI::web::https://x.ai/news": {
+      "company": "xAI",
+      "type": "web",
+      "url": "https://x.ai/news",
+      "checked_at": "2026-12-04T23:00:51+00:00",
+      "items": {
+        "15fc6f391b70a785": {
+          "title": "Grok svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors...",
+          "url": "https://grok.com/?referrer=website",
+          "date": null,
+          "published_at": ""
+        },
+        "2f4f097ff40a1043": {
+          "title": "Grok Bot svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors...",
+          "url": "https://grok.com/product/bot",
+          "date": null,
+          "published_at": ""
+        },
+        "f93efe5ae75adc08": {
+          "title": "Grok Build svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors...",
+          "url": "https://grok.com/product/build",
+          "date": null,
+          "published_at": ""
+        },
+        "8cca805be81cb61a": {
+          "title": "Grok Voice svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors...",
+          "url": "https://grok.com/product/voice",
+          "date": null,
+          "published_at": ""
+        },
+        "59175f3d3586277e": {
+          "title": "iOS svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors...",
+          "url": "https://apps.apple.com/app/apple-store/id6670324846",
+          "date": null,
+          "published_at": ""
+        },
+        "45082bdcf0faca49": {
+          "title": "Android svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors...",
+          "url": "https://play.google.com/store/apps/details?id=ai.x.grok",
+          "date": null,
+          "published_at": ""
+        },
+        "7cfa0b9bd52d9302": {
+          "title": "Grok on X svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors...",
+          "url": "https://x.com/i/grok",
+          "date": null,
+          "published_at": ""
+        },
+        "15e76fd04b37639c": {
+          "title": "API Console svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors...",
+          "url": "https://console.x.ai?utm_source=website&amp;utm_medium=referral&amp;utm_campaign=site-nav&amp;utm_content=try-dropdown-api-console",
+          "date": null,
+          "published_at": ""
+        },
+        "3ebe94102bce7a98": {
+          "title": "Documentation svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors...",
+          "url": "https://docs.x.ai",
+          "date": null,
+          "published_at": ""
+        },
+        "2bb6413f56d4401c": {
+          "title": "Read post : Introducing Grok 4.7",
+          "url": "https://spacexsi.com/news/grok-4-7",
+          "date": null,
+          "published_at": ""
+        },
+        "dfda8ec647a943cc": {
+          "title": "Read post : Introducing the SpaceX Super Intelligence Partner Network",
+          "url": "https://spacexsi.com/news/partnernetworkannouncement",
+          "date": null,
+          "published_at": ""
+        },
+        "797b1d9c7d0c955a": {
+          "title": "Read post : Biosecurity at the frontier",
+          "url": "https://spacexsi.com/news/biosafety-at-the-frontier",
+          "date": null,
+          "published_at": ""
+        },
+        "cadc8428a575588d": {
+          "title": "Product Aug 26, 2026 Grok 4.6 on Microsoft Foundry svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary...",
+          "url": "https://spacexsi.com/news/grok-4-6-microsoft-foundry",
+          "date": null,
+          "published_at": ""
+        },
+        "c0e7af886867ab28": {
+          "title": "Product Aug 21, 2026 Grok 4.6 on Gemini Enterprise Agent Platform svg]:size-4 bg-background text-primary/60 group-hover:text-primary...",
+          "url": "https://spacexsi.com/news/grok-4-6-vertex-ai",
+          "date": null,
+          "published_at": ""
+        },
+        "84c8ed926b3d96c8": {
+          "title": "Product Aug 19, 2026 Grok 4.6 on Amazon Bedrock svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary...",
+          "url": "https://spacexsi.com/news/grok-4-6-amazon-bedrock",
+          "date": null,
+          "published_at": ""
+        },
+        "5964f880da9662d6": {
+          "title": "Product Aug 14, 2026 Grok 4.6 in GitHub Copilot svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary...",
+          "url": "https://spacexsi.com/news/grok-4-6-github-copilot",
+          "date": null,
+          "published_at": ""
+        },
+        "344ca3846d7e2ac0": {
+          "title": "Product Aug 12, 2026 Introducing Grok 4.6 svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary...",
+          "url": "https://spacexsi.com/news/grok-4-6",
+          "date": null,
+          "published_at": ""
+        },
+        "a23f4ac5fec55920": {
+          "title": "Product Jul 29, 2026 Introducing Grok Voice 2.0 svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary...",
+          "url": "https://spacexsi.com/news/grok-voice-think-fast-2",
+          "date": null,
+          "published_at": ""
+        },
+        "37eb097fc564407a": {
+          "title": "Product Jul 28, 2026 Grok 4.5 in GitHub Copilot svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary...",
+          "url": "https://spacexsi.com/news/grok-github-copilot",
+          "date": null,
+          "published_at": ""
+        },
+        "7737798ac228d30a": {
+          "title": "Product Jul 16, 2026 Introducing Grok 4.5 svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary...",
+          "url": "https://spacexsi.com/news/grok-4-5",
+          "date": null,
+          "published_at": ""
+        },
+        "158cf0b57cbf247f": {
+          "title": "Product Jun 18, 2026 Grok on Databricks svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary...",
+          "url": "https://spacexsi.com/news/grok-databricks",
+          "date": null,
+          "published_at": ""
+        },
+        "649449625420d803": {
+          "title": "Product Jun 17, 2026 Grok on Amazon Bedrock svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary...",
+          "url": "https://spacexsi.com/news/grok-amazon-bedrock",
+          "date": null,
+          "published_at": ""
+        },
+        "fb24d58231721941": {
+          "title": "Company May 6, 2026 New Compute Partnership with Anthropic svg]:size-4 bg-background text-primary/60 group-hover:text-primary...",
+          "url": "https://spacexsi.com/news/anthropic-compute-partnership",
+          "date": null,
+          "published_at": ""
+        },
+        "83c528d20a875588": {
+          "title": "Product Apr 23, 2026 Grok Voice 1.0 svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary transition-colors...",
+          "url": "https://spacexsi.com/news/grok-voice-think-fast-1",
+          "date": null,
+          "published_at": ""
+        },
+        "6cbb0289f2927e7c": {
+          "title": "Company Feb 2, 2026 xAI joins SpaceX svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary transition-colors...",
+          "url": "https://spacexsi.com/news/xai-joins-spacex",
+          "date": null,
+          "published_at": ""
+        },
+        "18551bedd33118e8": {
+          "title": "Company Jan 6, 2026 xAI Raises $20B Series E svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary...",
+          "url": "https://spacexsi.com/news/series-e",
+          "date": null,
+          "published_at": ""
+        },
+        "c261f51cffcdf7ec": {
+          "title": "Company Dec 22, 2025 Supporting the DOW's mission with AI svg]:size-4 bg-background text-primary/60 group-hover:text-primary...",
+          "url": "https://spacexsi.com/news/us-gov-dept-of-war",
+          "date": null,
+          "published_at": ""
+        },
+        "1ce29d8df6aee3e2": {
+          "title": "Company Dec 11, 2025 xAI and El Salvador Pioneer the World's First Nationwide AI Education Program svg]:size-4 bg-background text-primary/60...",
+          "url": "https://spacexsi.com/news/el-salvador-partnership",
+          "date": null,
+          "published_at": ""
+        },
+        "2be83ded12febec3": {
+          "title": "API Nov 19, 2025 Grok 4.1 Fast and Agent Tools API svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary...",
+          "url": "https://spacexsi.com/news/grok-4-1-fast",
+          "date": null,
+          "published_at": ""
+        },
+        "75427094f14ce8bc": {
+          "title": "Company Nov 19, 2025 Grok goes Global with KSA svg]:size-4 bg-background text-primary/60 group-hover:text-primary group-focus-visible:text-primary...",
+          "url": "https://spacexsi.com/news/grok-goes-global",
+          "date": null,
+          "published_at": ""
+        }
+      }
+    },
+    "Tencent Hunyuan::web::https://cloud.tencent.com/document/product/1729": {
+      "company": "Tencent Hunyuan",
+      "type": "web",
+      "url": "https://cloud.tencent.com/document/product/1729",
+      "checked_at": "2026-12-04T23:01:10+00:00",
+      "items": {
+        "05a9b831acb573cf": {
+          "title": ".detail-new__tag-svg--workbuddy { overflow: visible; } @keyframes workbuddy-kf_Vector_3_transform_0 { 0% { animation-timing-function: ease-out; transform:...",
+          "url": "https://www.workbuddy.cn/",
+          "date": null,
+          "published_at": ""
+        },
+        "471562dc4789b0f1": {
+          "title": "产品概述 提供腾讯混元大模型简介、功能介绍等说明",
+          "url": "https://cloud.tencent.com/document/product/1729/104753",
+          "date": null,
+          "published_at": ""
+        },
+        "a41a81abda56772d": {
+          "title": "快速入门 提供如何快速接入腾讯混元大模型介绍说明",
+          "url": "https://cloud.tencent.com/document/product/1729/97730",
+          "date": null,
+          "published_at": ""
+        },
+        "8df90f3b44e3fd6c": {
+          "title": "购买指南 提供腾讯混元大模型相关资源的计费方式、产品价格等说明",
+          "url": "https://cloud.tencent.com/document/product/1729/97731",
+          "date": null,
+          "published_at": ""
+        },
+        "516ae8b62b4d75e0": {
+          "title": "粤公网安备44030502008569号",
+          "url": "https://beian.mps.gov.cn/#/query/webSearch?code=44030502008569",
+          "date": null,
+          "published_at": ""
+        },
+        "6ee5628acade4503": {
+          "title": "文档“捉虫”活动 检视指定产品文档，发现和反馈有效问题，奖！",
+          "url": "https://cloud.tencent.com/developer/article/1610407",
+          "date": null,
+          "published_at": ""
+        },
+        "a5fd973398677e91": {
+          "title": "API专项\"捉虫\" 反馈API文档问题，代金券、周边好礼奖不停！",
+          "url": "https://cloud.tencent.com/developer/article/1630768",
+          "date": null,
+          "published_at": ""
+        },
+        "6b875c068641fe26": {
+          "title": "文档建议，你提了吗 快来使用腾讯云产品文档，提出有效建议，奖！",
+          "url": "https://cloud.tencent.com/developer/article/1523112",
+          "date": null,
+          "published_at": ""
+        },
+        "6d0caf1be3fb76c8": {
+          "title": "腾讯混元大模型",
+          "url": "https://cloud.tencent.com/document/product/1729",
+          "date": null,
+          "published_at": ""
+        }
+      }
+    }
+  }
+}

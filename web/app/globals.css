@@ -1161,10 +1161,72 @@ table.models tbody tr:last-child td {
   color: var(--ok);
 }
 
+/* 已选厂商：每家一个胶囊 + 蓝色 ×，点 × 只移除这一家（整行清空在下拉面板里） */
 .active-vendors {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
   margin: -4px 0 12px;
   font-size: 12px;
   color: var(--fg-2);
+}
+
+.active-vendors-label {
+  color: var(--fg-3);
+}
+
+.vendor-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 3px 2px 9px;
+  color: var(--fg-1);
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+
+.vendor-x {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  font-size: 14px;
+  line-height: 1;
+  color: var(--accent);
+  text-decoration: none;
+  border-radius: 50%;
+}
+
+.vendor-x:hover {
+  background: var(--accent-dim);
+  text-decoration: none;
+}
+
+/* ---------------------------------------------------------------- 目录外链列 */
+
+.ext-cell {
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+/* 两个外链竖排：OpenRouter 在上，Hugging Face 在下 */
+.ext-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+}
+
+.ext-link {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.ext-link:hover {
+  text-decoration: underline;
 }
 
 /* ---------------------------------------------------------------- 自建厂商标签 */

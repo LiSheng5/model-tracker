@@ -140,9 +140,8 @@ export default async function HomePage({ searchParams }) {
   );
   const activeType = typeStats.find((t) => t.key === current.type);
   const counts = Object.fromEntries(vendors.map((v) => [v.key, v.models]));
-  const selectedNames = vendors
-    .filter((v) => current.vendors.includes(v.key))
-    .map((v) => v.name);
+  // 已选厂商保留 key，移除单个厂商时要按 key 过滤
+  const selectedVendors = vendors.filter((v) => current.vendors.includes(v.key));
 
   return (
     <>
@@ -287,10 +286,24 @@ export default async function HomePage({ searchParams }) {
         </div>
       </form>
 
-      {selectedNames.length > 0 && (
+      {selectedVendors.length > 0 && (
         <p className="active-vendors">
-          厂商筛选：{selectedNames.join("、")}{" "}
-          <Link href={buildHref(current, { vendors: [] })}>清除</Link>
+          <span className="active-vendors-label">厂商筛选：</span>
+          {selectedVendors.map((v) => (
+            <span key={v.key} className="vendor-chip">
+              {v.name}
+              <Link
+                href={buildHref(current, {
+                  vendors: current.vendors.filter((k) => k !== v.key),
+                })}
+                className="vendor-x"
+                title={`移除 ${v.name}`}
+                aria-label={`移除 ${v.name}`}
+              >
+                ×
+              </Link>
+            </span>
+          ))}
         </p>
       )}
 
@@ -315,6 +328,7 @@ export default async function HomePage({ searchParams }) {
                 <th className="num">输入 $/Mtok</th>
                 <th className="num">输出 $/Mtok</th>
                 <th title="「未开源」= 权重目前不可公开下载，不代表厂商承诺闭源">权重</th>
+                <th>链接</th>
               </tr>
             </thead>
             <tbody>
@@ -376,6 +390,33 @@ export default async function HomePage({ searchParams }) {
                     <span className={`tag ${opennessOf(model)}`}>
                       {OPENNESS_LABEL[opennessOf(model)]}
                     </span>
+                  </td>
+                  {/* 外链直接放在目录里，不用进详情页再找；两个链接竖排，HF 在下 */}
+                  <td className="ext-cell">
+                    <div className="ext-links">
+                      {model.source_url && (
+                        <a
+                          href={model.source_url}
+                          className="ext-link"
+                          target="_blank"
+                          rel="noreferrer"
+                          title={`在 OpenRouter 查看 ${model.name}`}
+                        >
+                          OpenRouter ↗
+                        </a>
+                      )}
+                      {model.hugging_face_id && (
+                        <a
+                          href={`https://huggingface.co/${model.hugging_face_id}`}
+                          className="ext-link"
+                          target="_blank"
+                          rel="noreferrer"
+                          title={`Hugging Face 权重：${model.hugging_face_id}`}
+                        >
+                          Hugging Face ↗
+                        </a>
+                      )}
+                    </div>
                   </td>
                 </tr>
               ))}

@@ -1,17 +1,22 @@
 name: CI / 部署
 
 # 每次 push / PR 先校验，通过后（仅 master）构建并部署到 Cloudflare Workers。
-# 抓取数据的定时任务在 track.yml，两者互不干扰。
+# 另外监听 model-tracker（抓取）任务完成：它用 GITHUB_TOKEN 推送数据提交，
+# 而 GitHub 规定这种推送**不会**触发 push 事件，所以定时更新后的部署只能靠
+# workflow_run 补上，否则站点会一直用旧数据。
 
 on:
   push:
     branches: [master]
   pull_request:
   workflow_dispatch:
+  workflow_run:
+    workflows: ["model-tracker"]
+    types: [completed]
 
 concurrency:
   # 同一分支只跑一个；新提交来了就取消旧的（部署被打断比部署旧版本好）
-  group: ci-${{ github.ref }}
+  group: ci-${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_branch || github.ref }}
   cancel-in-progress: true
 
 permissions:
@@ -24,6 +29,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          # workflow_run 触发时 github.sha 不一定指向抓取刚提交的数据，
+          # 显式取触发分支的 HEAD（已含数据提交）
+          ref: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_branch || github.sha }}
 
       - name: Setup Python
         uses: actions/setup-python@v7
@@ -46,6 +55,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          # workflow_run 触发时 github.sha 不一定指向抓取刚提交的数据，
+          # 显式取触发分支的 HEAD（已含数据提交）
+          ref: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_branch || github.sha }}
 
       - name: Setup Node
         uses: actions/setup-node@v7
@@ -67,13 +80,20 @@ jobs:
     name: 部署到 Cloudflare
     needs: [data, web]
     runs-on: ubuntu-latest
-    # 只有 master 的 push 和手动触发才部署；PR 只跑校验
+    # 只有 master 的 push、手动触发、以及抓取任务成功后才部署；PR 只跑校验
     if: >-
       (github.event_name == 'push' && github.ref == 'refs/heads/master')
       || github.event_name == 'workflow_dispatch'
+      || (github.event_name == 'workflow_run'
+          && github.event.workflow_run.conclusion == 'success'
+          && github.event.workflow_run.head_branch == 'master')
     steps:
       - name: Checkout
         uses: actions/checkout@v7
+        with:
+          # workflow_run 触发时 github.sha 不一定指向抓取刚提交的数据，
+          # 显式取触发分支的 HEAD（已含数据提交）
+          ref: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_branch || github.sha }}
 
       - name: Setup Node
         uses: actions/setup-node@v7

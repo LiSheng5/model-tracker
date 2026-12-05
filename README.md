@@ -2,6 +2,8 @@
 
 追踪 AI 公司新模型发布。**无人值守设计** —— 抓取、分类、发布全链路自动跑，人只在例外时介入。
 
+**线上地址：<https://model-tracker.bli023610.workers.dev>**（Cloudflare Workers，每 4 小时自动更新并重新部署）
+
 ## 它解决什么问题
 
 AI 公司的发布信息散落在各家博客、RSS、文档站里。想回答「最近有哪些新模型」需要逐个网站翻，而且只看标题根本判断不了「是不是真的发了新模型」——OpenAI 的 news RSS 里 2026 年 11 月有 15 条，**没有一条是模型发布**。
@@ -24,12 +26,16 @@ model-tracker 做三件事：
                     │                                  │
   官方博客/RSS ────▶│ monitor.py  → releases.json     │──▶ git commit
   OpenRouter API ──▶│ catalog.py  → models.json       │      │
-                    │ agent.py    → 分类 + 分流        │      │
-                    │ taxonomy.py → 模型类型标注        │      │
-                    └──────────────────────────────────┘      │
+                    │ agent.py    → 分类 + 分流        │      │ workflow_run
+                    │ taxonomy.py → 模型类型标注        │      ▼
+                    └──────────────────────────────────┘   ci.yml
+                                                              │
                                                               ▼
-                                              Vercel 读仓库 JSON 渲染站点
+                                       校验 → 构建 → 部署到 Cloudflare Workers
 ```
+
+> `track.yml` 用 `GITHUB_TOKEN` 推送数据提交，而 GitHub 规定**这种推送不会触发 push 事件**，
+> 所以数据更新后的重新部署必须靠 `ci.yml` 里的 `workflow_run` 监听抓取任务完成来补上。
 
 | 文件             | 职责                                                               |
 | -------------- | ---------------------------------------------------------------- |
@@ -162,22 +168,22 @@ cd web && npm install && npm run dev   # http://localhost:3000
 
 ```bash
 # 增量拉取：只要 11 月之后的新模型
-curl 'https://your-site/api/models?since=2026-11-01'
+curl 'https://model-tracker.bli023610.workers.dev/api/models?since=2026-11-01'
 
 # 只要开源且支持视频输入的
-curl 'https://your-site/api/models?open=true&modality=video'
+curl 'https://model-tracker.bli023610.workers.dev/api/models?open=true&modality=video'
 
 # 多家厂商（逗号分隔，命中任一即返回）
-curl 'https://your-site/api/models?vendor=openai,anthropic'
+curl 'https://model-tracker.bli023610.workers.dev/api/models?vendor=openai,anthropic'
 
 # 按类型：最近有哪些新的视频生成模型
-curl 'https://your-site/api/models?type=video_gen&since=2026-11-01'
+curl 'https://model-tracker.bli023610.workers.dev/api/models?type=video_gen&since=2026-11-01'
 
 # 按标签：带工具调用能力的开源模型
-curl 'https://your-site/api/models?tag=agentic&open=true'
+curl 'https://model-tracker.bli023610.workers.dev/api/models?tag=agentic&open=true'
 
 # 按能力：只看支持多模态输入（图 / 音 / 视频）的
-curl 'https://your-site/api/models?multimodal=true'
+curl 'https://model-tracker.bli023610.workers.dev/api/models?multimodal=true'
 ```
 
 响应 `meta` 里带 `available_types` 和 `available_tags`，AI 能自己发现可以怎么筛。
@@ -197,15 +203,33 @@ GPT-5-image（它同时是图像生成和语言模型）。
 推荐 **Cloudflare Workers（OpenNext 适配器）** —— Next.js 的 API 路由和动态渲染都保留，
 免费额度足够；后续做邮件订阅可以直接接 Workers + D1 + Cron。
 
+线上跑的就是这套：<https://model-tracker.bli023610.workers.dev>
+
 ```bash
 cd web
 npm run cf:preview          # 本地用 workerd 预览（先构建再起预览）
-npm run cf:deploy           # 构建并部署（需要先 wrangler login）
+npm run cf:deploy           # 构建并部署（需要先 wrangler login，或设好下面两个环境变量）
 ```
 
 **推荐用 GitHub Actions 自动部署**（见下一节）：master 上校验通过后自动构建并发布。
 也可以把仓库连到 Cloudflare 的 Workers Builds（构建命令 `npm run cf:build`），但两者选一个就行，
 否则每次数据提交会触发两次部署。
+
+### 首次部署前的两个前置条件
+
+1. **注册 `workers.dev` 子域**（一次性，账户级）：Cloudflare → Workers & Pages →
+   Register a workers.dev subdomain。子域全局唯一且注册后基本改不了。
+   没注册时 `wrangler deploy` 会报 `You need to register a workers.dev subdomain`——
+   CI 里没人能应答它的交互式提问，所以必须先在控制台注册。
+   站点地址 = `model-tracker.<你的子域>.workers.dev`。
+2. **建 API Token**（见下一节的密钥表）。
+
+### 数据为什么要同步进 `web/data`
+
+Cloudflare 的运行时没有仓库文件系统，`fs` 读不到 `../data`。所以构建前
+`web/scripts/sync-data.mjs` 会把 `data/*.json` 复制到 `web/data`，数据层
+（`web/lib/data.js`）优先读磁盘，读不到就回退到打包内联的 JSON 快照。
+`web/data` 是构建产物，已进 `.gitignore`。
 
 也可以用 **Vercel**（Next.js 原生，最省事）：导入仓库、Root Directory 设为 `web`，
 构建命令 `npm run build`。缺点是以后做订阅要另找数据库和发信服务。
@@ -215,26 +239,42 @@ npm run cf:deploy           # 构建并部署（需要先 wrangler login）
 
 ## GitHub Actions
 
-| workflow    | 触发                        | 做什么                                                             |
-| ----------- | ------------------------- | --------------------------------------------------------------- |
-| `track.yml` | 每 4 小时 / 手动             | monitor → catalog → agent → taxonomy → **校验数据** → 提交 `data/` |
-| `ci.yml`    | push / PR / 手动           | Python 语法 + 数据结构校验 + 站点构建；master 上通过后部署到 Cloudflare        |
+| workflow    | 触发                             | 做什么                                                             |
+| ----------- | ------------------------------ | --------------------------------------------------------------- |
+| `track.yml` | 每 4 小时 / 手动                  | monitor → catalog → agent → taxonomy → **校验数据** → 提交 `data/` |
+| `ci.yml`    | push / PR / 手动 / **抓取任务完成后** | Python 语法 + 数据结构校验 + 站点构建；master 上通过后部署到 Cloudflare        |
 
 - `track.yml` 提交前会跑 `scripts/validate_data.py`，结构不对就不提交 —— 站点直接读这些 JSON 渲染页面。
 - `track.yml` 手动触发时的 `force_reclassify` 开关已接上 `agent.py --force-reclassify`：
   重跑全部记录的分类，**人工判定过的记录会跳过**（本地审核页写入的 `manual` 字段不被覆盖）。
-- `ci.yml` 的部署 job 只在 master 的 push 和手动触发时跑，PR 只做校验。
+- `ci.yml` 的部署 job 只在这些情况跑：master 的 push、手动触发、
+  **抓取任务（`model-tracker`）成功完成且在 master 上**。PR 只做校验。
+- 抓取任务完成后触发的那条链就是 `workflow_run`：
+  `track.yml` 用 `GITHUB_TOKEN` 推的数据提交**不会**产生 push 事件，
+  不监听 `workflow_run` 的话数据更新后站点会一直用旧数据。
 
 ### 部署需要的密钥
 
-在 GitHub 仓库 **Settings → Secrets and variables → Actions** 里加：
+在 GitHub 仓库 **Settings → Secrets and variables → Actions** 里加（**两个都要建成 Secret，不是 Variables**）：
 
 | Secret                   | 必需 | 说明                                             |
 | ------------------------ | -- | ---------------------------------------------- |
-| `CLOUDFLARE_API_TOKEN`   | ✅  | Cloudflare → My Profile → API Tokens → Create Custom Token，权限给 **Account: Workers Scripts: Edit** |
-| `CLOUDFLARE_ACCOUNT_ID`  | 建议 | Cloudflare 控制台右侧栏的 Account ID                |
+| `CLOUDFLARE_API_TOKEN`   | ✅  | Cloudflare → 右上角人形图标 → My Profile → API Tokens → Create Token |
+| `CLOUDFLARE_ACCOUNT_ID`  | ✅  | Account home 里按 `Ctrl+K` 搜 `Copy account ID`，或 Workers & Pages → Account Details |
+
+**建 token 的省事做法**：模板选 **Edit Cloudflare Workers**（13 个权限），
+它已经包含部署必需的 `Workers Scripts Write` + `Account Settings Read`。
+
+- 账户里**没有域名**时，模板会多出一条 Zone policy 且资源下拉是空的，
+  报 `Choose a zone resource` —— **直接删掉那条 Zone policy**（我们不绑路由，用不到）。
+- Account policy 的资源要选上你的账户（或 `All accounts`），否则报 `Choose an account resource`。
+- **Token expiration 保持 `No expiration`**；**Client IP address filtering 留空** ——
+  GitHub Actions 出口 IP 是动态的，填了 IP 会把 CI 部署全拒掉。
+- 想要最小权限就选 `Start from scratch`，只加 `Account → Workers Scripts → Edit`
+  和 `Account → Account Settings → Read`。
 
 没配 `CLOUDFLARE_API_TOKEN` 时部署步骤会**跳过并给出警告**（不会把 CI 跑红），配好之后下次 push 自动开始部署。
+**token 不要提交进仓库、也不要贴进聊天**；泄露了去 Cloudflare 撤销重建。
 
 ### 安全
 

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T03:25:22+00:00",
+  "updated_at": "2026-12-05T06:23:54+00:00",
   "models": [
     {
       "id": "stealth/tinsel-alpha",
@@ -7174,9 +7174,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.117,
-        "output_per_mtok": 0.878,
-        "cache_read_per_mtok": 0.105
+        "input_per_mtok": 0.114,
+        "output_per_mtok": 0.856,
+        "cache_read_per_mtok": 0.103
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -7346,9 +7346,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.524,
-        "output_per_mtok": 1.5639,
-        "cache_read_per_mtok": 0.22
+        "input_per_mtok": 0.4328,
+        "output_per_mtok": 1.5356,
+        "cache_read_per_mtok": 0.23
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -8341,9 +8341,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.079,
-        "output_per_mtok": 0.116,
-        "cache_read_per_mtok": 0.071
+        "input_per_mtok": 0.085,
+        "output_per_mtok": 0.125,
+        "cache_read_per_mtok": 0.0765
       },
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "canonical_slug": "qwen/qwen3.5-9b-20260310",

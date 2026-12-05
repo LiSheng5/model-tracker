@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T06:23:54+00:00",
+  "updated_at": "2026-12-05T16:53:13+00:00",
   "models": [
     {
       "id": "stealth/tinsel-alpha",
@@ -1914,9 +1914,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -4346,9 +4346,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.834,
-        "output_per_mtok": 2.501,
-        "cache_read_per_mtok": 0.042
+        "input_per_mtok": 0.7506,
+        "output_per_mtok": 2.2509,
+        "cache_read_per_mtok": 0.0378
       },
       "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
       "canonical_slug": "tencent/hy4-preview-20260827",
@@ -6163,9 +6163,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.132,
-        "output_per_mtok": 0.528,
-        "cache_read_per_mtok": 0.033
+        "input_per_mtok": 0.0825,
+        "output_per_mtok": 0.33,
+        "cache_read_per_mtok": 0.0206
       },
       "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
       "canonical_slug": "tencent/hy3-20260706",
@@ -7174,9 +7174,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.114,
-        "output_per_mtok": 0.856,
-        "cache_read_per_mtok": 0.103
+        "input_per_mtok": 0.095,
+        "output_per_mtok": 0.71,
+        "cache_read_per_mtok": 0.085
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -7346,9 +7346,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.4328,
-        "output_per_mtok": 1.5356,
-        "cache_read_per_mtok": 0.23
+        "input_per_mtok": 0.89,
+        "output_per_mtok": 1.5069,
+        "cache_read_per_mtok": 0.2
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -10187,7 +10187,7 @@
       "released": "2025-12-01",
       "created": 1764594642,
       "context_length": 163840,
-      "max_output": 147456,
+      "max_output": 65536,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V3.2",
       "modality": "text->text",
@@ -10198,9 +10198,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.259,
-        "output_per_mtok": 0.8,
-        "cache_read_per_mtok": 0.14
+        "input_per_mtok": 0.28,
+        "output_per_mtok": 0.42,
+        "cache_read_per_mtok": 0.028
       },
       "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
       "canonical_slug": "deepseek/deepseek-v3.2-20251201",
@@ -11530,7 +11530,7 @@
       "released": "2025-08-05",
       "created": 1754414229,
       "context_length": 131072,
-      "max_output": 65536,
+      "max_output": 117964,
       "is_open_weight": true,
       "hugging_face_id": "openai/gpt-oss-20b",
       "modality": "text->text",
@@ -11541,9 +11541,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.17,
-        "output_per_mtok": 0.36,
-        "cache_read_per_mtok": 0.09
+        "input_per_mtok": 0.03,
+        "output_per_mtok": 0.13,
+        "cache_read_per_mtok": 0.03
       },
       "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for...",
       "canonical_slug": "openai/gpt-oss-20b",

@@ -1,7 +1,55 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T23:02:06+00:00",
+  "updated_at": "2026-12-05T03:18:20+00:00",
   "models": [
+    {
+      "id": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "vendor": "Stealth",
+      "released": "2026-12-04",
+      "created": 1796352012,
+      "context_length": 1048576,
+      "max_output": 943718,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text+image+file+audio+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.0,
+        "output_per_mtok": 0.0,
+        "cache_read_per_mtok": null
+      },
+      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+      "canonical_slug": "stealth/tinsel-alpha",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/stealth/tinsel-alpha",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "agentic",
+        "long_context"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：audio/image/video",
+        "标签 agentic：命中「tool-use」",
+        "标签 long_context：上下文 1,048,576"
+      ]
+    },
     {
       "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen4 35B A3B",
@@ -1415,7 +1463,7 @@
       "released": "2026-11-04",
       "created": 1793766031,
       "context_length": 1048576,
-      "max_output": 65536,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "tencent/Hy4",
       "modality": "text+image->text",
@@ -1427,9 +1475,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.417,
-        "output_per_mtok": 1.2505,
-        "cache_read_per_mtok": 0.021
+        "input_per_mtok": 0.834,
+        "output_per_mtok": 2.501,
+        "cache_read_per_mtok": 0.042
       },
       "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity...",
       "canonical_slug": "tencent/hy4-20261104",
@@ -1866,9 +1914,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.3,
-        "cache_read_per_mtok": 0.0075
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cache_read_per_mtok": 0.015
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -4298,9 +4346,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.7506,
-        "output_per_mtok": 2.2509,
-        "cache_read_per_mtok": 0.0378
+        "input_per_mtok": 0.834,
+        "output_per_mtok": 2.501,
+        "cache_read_per_mtok": 0.042
       },
       "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
       "canonical_slug": "tencent/hy4-preview-20260827",
@@ -6115,9 +6163,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0825,
-        "output_per_mtok": 0.33,
-        "cache_read_per_mtok": 0.0206
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cache_read_per_mtok": 0.033
       },
       "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
       "canonical_slug": "tencent/hy3-20260706",
@@ -7126,9 +7174,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.12,
-        "output_per_mtok": 0.9,
-        "cache_read_per_mtok": 0.108
+        "input_per_mtok": 0.117,
+        "output_per_mtok": 0.878,
+        "cache_read_per_mtok": 0.105
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -7298,9 +7346,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.6457,
-        "output_per_mtok": 1.578,
-        "cache_read_per_mtok": 0.21
+        "input_per_mtok": 0.524,
+        "output_per_mtok": 1.5639,
+        "cache_read_per_mtok": 0.22
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -8293,9 +8341,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.085,
-        "output_per_mtok": 0.125,
-        "cache_read_per_mtok": 0.0765
+        "input_per_mtok": 0.083,
+        "output_per_mtok": 0.122,
+        "cache_read_per_mtok": 0.075
       },
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "canonical_slug": "qwen/qwen3.5-9b-20260310",
@@ -10150,9 +10198,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.26,
-        "output_per_mtok": 0.38,
-        "cache_read_per_mtok": 0.13
+        "input_per_mtok": 0.259,
+        "output_per_mtok": 0.8,
+        "cache_read_per_mtok": 0.14
       },
       "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
       "canonical_slug": "deepseek/deepseek-v3.2-20251201",
@@ -11451,9 +11499,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.03,
-        "output_per_mtok": 0.187,
-        "cache_read_per_mtok": 0.03
+        "input_per_mtok": 0.09,
+        "output_per_mtok": 0.36,
+        "cache_read_per_mtok": null
       },
       "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
       "canonical_slug": "openai/gpt-oss-120b",
@@ -13839,46 +13887,6 @@
       ]
     },
     {
-      "id": "anthracite-org/magnum-v4-72b",
-      "name": "Magnum v4 72B",
-      "vendor": "Anthracite Org",
-      "released": "2024-10-22",
-      "created": 1729555200,
-      "context_length": 32768,
-      "max_output": 4096,
-      "is_open_weight": true,
-      "hugging_face_id": "anthracite-org/magnum-v4-72b",
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 5.0,
-        "cache_read_per_mtok": 2.5
-      },
-      "description": "This is a series of models designed to replicate the prose quality of the Claude 3 models, specifically Sonnet(https://openrouter.ai/anthropic/claude-3.5-sonnet) and Opus(https://openrouter.ai/anthropic/claude-3-opus).\n\nThe model is fine-tuned on top of [Qwen2.5 72B](https://openrouter.ai/qwen/qwen-2.5-72b-instruct).",
-      "canonical_slug": "anthracite-org/magnum-v4-72b",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/anthracite-org/magnum-v4-72b",
-      "types": [
-        "llm"
-      ],
-      "multimodal": false,
-      "tags": [
-        "open_weight"
-      ],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ]
-    },
-    {
       "id": "meta-llama/llama-3.2-3b-instruct",
       "name": "Llama 3.2 3B Instruct",
       "vendor": "Meta",
@@ -14602,91 +14610,13 @@
       ]
     },
     {
-      "id": "mancer/weaver",
-      "name": "Weaver (alpha)",
-      "vendor": "Mancer",
-      "released": "2023-08-02",
-      "created": 1690934400,
-      "context_length": 8000,
-      "max_output": 6000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 0.3,
-        "output_per_mtok": 0.5,
-        "cache_read_per_mtok": 0.3
-      },
-      "description": "An attempt to recreate Claude-style verbosity, but don't expect the same level of coherence or memory. Meant for use in roleplay/narrative situations.",
-      "canonical_slug": "mancer/weaver",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/mancer/weaver",
-      "types": [
-        "llm"
-      ],
-      "multimodal": false,
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ]
-    },
-    {
-      "id": "undi95/remm-slerp-l2-13b",
-      "name": "ReMM SLERP 13B",
-      "vendor": "Undi95",
-      "released": "2023-07-22",
-      "created": 1689984000,
-      "context_length": 6144,
-      "max_output": 5529,
-      "is_open_weight": true,
-      "hugging_face_id": "Undi95/ReMM-SLERP-L2-13B",
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 0.3,
-        "output_per_mtok": 0.5,
-        "cache_read_per_mtok": 0.2
-      },
-      "description": "A recreation trial of the original MythoMax-L2-B13 but with updated models. #merge",
-      "canonical_slug": "undi95/remm-slerp-l2-13b",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/undi95/remm-slerp-l2-13b",
-      "types": [
-        "llm"
-      ],
-      "multimodal": false,
-      "tags": [
-        "open_weight"
-      ],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ]
-    },
-    {
       "id": "gryphe/mythomax-l2-13b",
       "name": "MythoMax 13B",
       "vendor": "Gryphe",
       "released": "2023-07-02",
       "created": 1688256000,
-      "context_length": 8192,
-      "max_output": 7372,
+      "context_length": 4096,
+      "max_output": 3686,
       "is_open_weight": true,
       "hugging_face_id": "Gryphe/MythoMax-L2-13b",
       "modality": "text->text",
@@ -14697,9 +14627,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.3,
-        "output_per_mtok": 0.5,
-        "cache_read_per_mtok": 0.2
+        "input_per_mtok": 0.08,
+        "output_per_mtok": 0.11,
+        "cache_read_per_mtok": null
       },
       "description": "One of the highest performing and most popular fine-tunes of Llama 2 13B, with rich descriptions and roleplay. #merge",
       "canonical_slug": "gryphe/mythomax-l2-13b",

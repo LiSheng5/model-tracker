@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T12:56:28+00:00",
+  "updated_at": "2026-12-06T22:40:07+00:00",
   "sources": {
     "OpenAI::rss::https://openai.com/news/rss.xml": {
       "company": "OpenAI",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "checked_at": "2026-12-06T12:55:33+00:00",
+      "checked_at": "2026-12-06T22:39:13+00:00",
       "items": {
         "b8403734b9e4d76e": {
           "title": "Strengthening NATO and allied cyber defenses with AI",
@@ -361,7 +361,7 @@
       "company": "Alibaba Qwen",
       "type": "rss",
       "url": "https://qwenlm.github.io/blog/index.xml",
-      "checked_at": "2026-12-06T12:55:41+00:00",
+      "checked_at": "2026-12-06T22:39:21+00:00",
       "items": {
         "5cb4f6bea2a29d52": {
           "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
@@ -549,7 +549,7 @@
       "company": "Hugging Face (Transformers)",
       "type": "github_releases",
       "url": "https://github.com/huggingface/transformers/releases.atom",
-      "checked_at": "2026-12-06T12:55:59+00:00",
+      "checked_at": "2026-12-06T22:39:38+00:00",
       "items": {
         "5697744b8031b154": {
           "title": "Release v5.23.0",
@@ -642,7 +642,7 @@
       "company": "Ollama",
       "type": "github_releases",
       "url": "https://github.com/ollama/ollama/releases.atom",
-      "checked_at": "2026-12-06T12:56:01+00:00",
+      "checked_at": "2026-12-06T22:39:40+00:00",
       "items": {
         "4637a93f9cf25386": {
           "title": "v0.40.17",
@@ -772,7 +772,7 @@
       "company": "Anthropic",
       "type": "web",
       "url": "https://www.anthropic.com/news",
-      "checked_at": "2026-12-06T12:56:03+00:00",
+      "checked_at": "2026-12-06T22:39:43+00:00",
       "items": {
         "edbc45ff0bcbb723": {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -974,6 +974,12 @@
           "url": "https://www.anthropic.com/news/joint-statement-cryptography",
           "date": null,
           "published_at": ""
+        },
+        "8995194228a35230": {
+          "title": "Measuring model capabilities for pacing the frontier",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "date": null,
+          "published_at": ""
         }
       }
     },
@@ -981,7 +987,7 @@
       "company": "DeepSeek",
       "type": "web",
       "url": "https://api-docs.deepseek.com/updates",
-      "checked_at": "2026-12-06T12:56:06+00:00",
+      "checked_at": "2026-12-06T22:39:46+00:00",
       "items": {
         "395764be1390d155": {
           "title": "Click here to view the guide",
@@ -1209,7 +1215,7 @@
       "company": "OpenAI",
       "type": "web",
       "url": "https://openai.com/index/",
-      "checked_at": "2026-12-06T12:55:35+00:00",
+      "checked_at": "2026-12-06T22:39:15+00:00",
       "items": {
         "3d396a13cd5a10b6": {
           "title": "Foundation (opens in a new window)",
@@ -1403,7 +1409,7 @@
       "company": "Google DeepMind",
       "type": "rss",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked_at": "2026-12-06T12:55:37+00:00",
+      "checked_at": "2026-12-06T22:39:17+00:00",
       "items": {
         "b2b7e14225b71300": {
           "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -1591,7 +1597,7 @@
       "company": "Google AI",
       "type": "rss",
       "url": "https://blog.google/technology/ai/rss/",
-      "checked_at": "2026-12-06T12:55:39+00:00",
+      "checked_at": "2026-12-06T22:39:19+00:00",
       "items": {
         "c8f8256405cbd725": {
           "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -1719,7 +1725,7 @@
       "company": "Zhipu AI",
       "type": "web",
       "url": "https://docs.bigmodel.cn/cn/update",
-      "checked_at": "2026-12-06T12:56:11+00:00",
+      "checked_at": "2026-12-06T22:39:50+00:00",
       "items": {
         "c4b1ea89c7b446bf": {
           "title": "Managed Agents (Beta)",
@@ -1763,7 +1769,7 @@
       "company": "Moonshot AI",
       "type": "web",
       "url": "https://www.moonshot.cn/news",
-      "checked_at": "2026-12-06T12:56:15+00:00",
+      "checked_at": "2026-12-06T22:39:54+00:00",
       "items": {
         "fafc19fd9ecd35a7": {
           "title": "Kimi K3.1 Pro",
@@ -1801,7 +1807,7 @@
       "company": "MiniMax",
       "type": "web",
       "url": "https://www.minimaxi.com/news",
-      "checked_at": "2026-12-06T12:56:20+00:00",
+      "checked_at": "2026-12-06T22:39:59+00:00",
       "items": {
         "52abff887ce65983": {
           "title": "MiniMax M3.1 Flash NEW",
@@ -1839,7 +1845,7 @@
       "company": "Baidu ERNIE",
       "type": "web",
       "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/",
-      "checked_at": "2026-12-06T12:56:25+00:00",
+      "checked_at": "2026-12-06T22:40:04+00:00",
       "items": {
         "25af7eb4fb5ce904": {
           "title": "云数据库 DocDB for MongoDB",
@@ -1871,7 +1877,7 @@
       "company": "xAI",
       "type": "web",
       "url": "https://x.ai/news",
-      "checked_at": "2026-12-06T12:56:08+00:00",
+      "checked_at": "2026-12-06T22:39:48+00:00",
       "items": {
         "15fc6f391b70a785": {
           "title": "Grok svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors...",

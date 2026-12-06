@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T12:56:56+00:00",
+  "updated_at": "2026-12-06T22:40:32+00:00",
   "models": [
     {
       "id": "stealth/tinsel-alpha",
@@ -1914,9 +1914,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -4346,9 +4346,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.834,
-        "output_per_mtok": 2.501,
-        "cache_read_per_mtok": 0.042
+        "input_per_mtok": 0.7506,
+        "output_per_mtok": 2.2509,
+        "cache_read_per_mtok": 0.0378
       },
       "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
       "canonical_slug": "tencent/hy4-preview-20260827",
@@ -4426,7 +4426,7 @@
       "released": "2026-08-26",
       "created": 1787752741,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 131072,
       "is_open_weight": true,
       "hugging_face_id": "zai-org/GLM-5.3-Flash",
       "modality": "text+image+video->text",
@@ -4439,8 +4439,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.5,
+        "input_per_mtok": 0.0356,
+        "output_per_mtok": 0.0815,
         "cache_read_per_mtok": 0.03
       },
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
@@ -6163,9 +6163,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.132,
-        "output_per_mtok": 0.528,
-        "cache_read_per_mtok": 0.033
+        "input_per_mtok": 0.0825,
+        "output_per_mtok": 0.33,
+        "cache_read_per_mtok": 0.0206
       },
       "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
       "canonical_slug": "tencent/hy3-20260706",
@@ -8341,9 +8341,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.083,
-        "output_per_mtok": 0.122,
-        "cache_read_per_mtok": 0.075
+        "input_per_mtok": 0.085,
+        "output_per_mtok": 0.125,
+        "cache_read_per_mtok": 0.0765
       },
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "canonical_slug": "qwen/qwen3.5-9b-20260310",
@@ -13405,7 +13405,7 @@
       "released": "2024-12-26",
       "created": 1735241320,
       "context_length": 163840,
-      "max_output": 16384,
+      "max_output": 16000,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V3",
       "modality": "text->text",
@@ -13416,8 +13416,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.32,
-        "output_per_mtok": 0.89,
+        "input_per_mtok": 0.2574,
+        "output_per_mtok": 1.0287,
         "cache_read_per_mtok": null
       },
       "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",

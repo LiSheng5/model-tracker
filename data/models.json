@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T01:32:17+00:00",
+  "updated_at": "2026-12-06T12:56:56+00:00",
   "models": [
     {
       "id": "stealth/tinsel-alpha",
@@ -7174,9 +7174,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.116,
-        "output_per_mtok": 0.867,
-        "cache_read_per_mtok": 0.104
+        "input_per_mtok": 0.12,
+        "output_per_mtok": 0.9,
+        "cache_read_per_mtok": 0.108
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -8341,9 +8341,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.085,
-        "output_per_mtok": 0.125,
-        "cache_read_per_mtok": 0.0765
+        "input_per_mtok": 0.083,
+        "output_per_mtok": 0.122,
+        "cache_read_per_mtok": 0.075
       },
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "canonical_slug": "qwen/qwen3.5-9b-20260310",
@@ -10144,7 +10144,7 @@
       "released": "2025-12-01",
       "created": 1764594642,
       "context_length": 163840,
-      "max_output": 147456,
+      "max_output": 65536,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V3.2",
       "modality": "text->text",
@@ -10155,9 +10155,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.259,
-        "output_per_mtok": 0.8,
-        "cache_read_per_mtok": 0.14
+        "input_per_mtok": 0.28,
+        "output_per_mtok": 0.42,
+        "cache_read_per_mtok": 0.028
       },
       "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
       "canonical_slug": "deepseek/deepseek-v3.2-20251201",

@@ -31,6 +31,20 @@ export async function GET() {
 
 所有接口支持 CORS（\`Access-Control-Allow-Origin: *\`），无需鉴权，无需 API key。
 
+### ⚠️ 必须带 User-Agent
+
+本站跑在 Cloudflare 的 \`workers.dev\` 子域上，**强制开启 Browser Integrity Check**（关不掉）。
+带「默认库 User-Agent」的自动客户端 —— 比如 Python \`urllib\` / \`requests\` 的默认 UA ——
+会在请求到达 Worker 之前被直接拒绝（返回 403），而且**不会出现在服务端日志里**。
+
+请发送一个能说明身份的 User-Agent，不需要伪装成浏览器：
+
+\`\`\`
+User-Agent: my-app/1.0 (+https://example.com)
+\`\`\`
+
+curl 的默认 UA 可以直接用。
+
 ### GET /api/models
 
 模型目录，支持过滤与分页。

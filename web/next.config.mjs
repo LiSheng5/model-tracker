@@ -5,6 +5,10 @@ initOpenNextCloudflareForDev();
 
 const isDev = process.env.NODE_ENV !== "production";
 
+// Web Analytics 的 beacon 只在配置了 token 时才放行，平时不白白放宽 CSP。
+// workers.dev 不会自动注入统计脚本，所以要手动放这段；token 是公开的站点标识，不是密钥。
+const waToken = process.env.NEXT_PUBLIC_CF_WA_TOKEN;
+
 /**
  * CSP 只在生产启用：开发模式要 HMR 的 ws 连接和 eval，上了会一直报错。
  * Next 会注入内联脚本，所以 script-src 需要 'unsafe-inline'；
@@ -12,11 +16,11 @@ const isDev = process.env.NODE_ENV !== "production";
  */
 const csp = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline'",
+  `script-src 'self' 'unsafe-inline'${waToken ? " https://static.cloudflareinsights.com" : ""}`,
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data:",
   "font-src 'self' data:",
-  "connect-src 'self'",
+  `connect-src 'self'${waToken ? " https://cloudflareinsights.com" : ""}`,
   "frame-ancestors 'none'",
   "base-uri 'self'",
   "form-action 'self'",

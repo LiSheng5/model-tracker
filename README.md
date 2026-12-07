@@ -198,6 +198,20 @@ GPT-5-image（它同时是图像生成和语言模型）。
 接口带 `ETag` 与 `Cache-Control`（`max-age` + `stale-while-revalidate`）：
 带 `If-None-Match` 命中就返回 304，不重传正文。目录页每页 50 条。
 
+### 调用方必须带 User-Agent
+
+站点跑在 Cloudflare 的 `workers.dev` 子域上，**强制开启 Browser Integrity Check（关不掉）**。
+带「默认库 User-Agent」的自动客户端 —— 比如 Python `urllib` / `requests` 的默认 UA ——
+会在请求到达 Worker 之前被直接拒绝（实测返回 403），而且**不会出现在服务端日志里**。
+
+调用方请发送一个能说明身份的 User-Agent，不需要伪装成浏览器：
+
+```
+User-Agent: my-app/1.0 (+https://example.com)
+```
+
+curl 的默认 UA 可以直接用。绑了自定义域名后可以用 configuration rule 关掉 BIC（见「部署」）。
+
 ## 部署
 
 推荐 **Cloudflare Workers（OpenNext 适配器）** —— Next.js 的 API 路由和动态渲染都保留，
@@ -236,6 +250,36 @@ Cloudflare 的运行时没有仓库文件系统，`fs` 读不到 `../data`。所
 
 **GitHub Pages 不适用**：它只能托管静态文件，本站的 API 路由（`/api/models`、
 `/llms.txt`、`/models.json`）和服务端筛选都会失效。
+
+### 绑自定义域名（想要 WAF / 速率限制 / 真正省额度时才需要）
+
+`workers.dev` 是 Cloudflare 的 zone，不是你的 —— 所以**自定义 WAF 规则、速率限制规则、
+托管规则集、Bot Fight Mode、安全事件面板全都配不了**，Worker 响应也不会被 CDN 缓存。
+绑上自己的域名后这些才有。
+
+1. 先把域名加到 Cloudflare（Domains → Add domain）
+2. Worker → **Settings → Domains & Routes → Add custom domain** → 填子域（如 `models.example.com`），
+   Cloudflare 会自动建好代理的 DNS 记录
+3. 编辑 API Token，加一条 Zone policy：`Workers Routes → Edit` + 选你的域名
+   （账户里没有域名时模板那条 Zone policy 是空的、报 `Choose a zone resource`，直接删掉即可）
+4. 在 `wrangler.jsonc` 里设 `"workers_dev": false` 再部署 ——
+   否则 `workers.dev` 那条地址会绕过你所有规则，等于前门上锁、侧门大开
+5. 之后就能用 Cache Rules 缓存 `/` 和 `/models.json`（`web/middleware.js` 已经把
+   `Cache-Control` 设成 `s-maxage=3600`，规则一开就生效）
+
+### 接入 Web Analytics（看页面访问量 / 来源 / 地区）
+
+免费，但 `workers.dev` **不会自动注入**统计脚本，需要手动开：
+
+1. Cloudflare → **Web Analytics** → Add a site → 选「手动安装」，hostname 填站点域名 → 拿到 token
+   （这是公开的站点标识，不是密钥）
+2. GitHub 仓库 → Settings → Secrets and variables → Actions → **Variables** 页签 →
+   新建 `NEXT_PUBLIC_CF_WA_TOKEN` = 那个 token
+3. 下次部署生效：`web/app/layout.js` 会按这个变量渲染 beacon，
+   `web/next.config.mjs` 也只在配了它时才把 `static.cloudflareinsights.com` 放进 CSP
+   （没配就完全不渲染脚本、也不放宽 CSP）
+
+局限：只能统计浏览器里的真实访问，看不到 API 调用和爬虫 —— 那部分看 Workers 的 Metrics / Logs。
 
 ## GitHub Actions
 
@@ -291,6 +335,40 @@ Cloudflare 的运行时没有仓库文件系统，`fs` 读不到 `../data`。所
 - Cloudflare 自带免费 DDoS 防护与 WAF，这种量级不需要额外买安全服务。
 - 以后做邮箱订阅时才是真正要上心的时候：邮箱地址不能进仓库、必须双重确认（opt-in）
   与一键退订、注册接口要限流。
+
+## 运维：看数据、判断异常、额度
+
+### 看流量
+
+| 入口 | 看什么 |
+| --- | --- |
+| Workers & Pages → `model-tracker` → **Metrics** | 请求数、错误、CPU 时间、延迟、状态码分布 |
+| 同一个 Worker → **Logs** | 逐条请求（路径 / 状态 / 耗时 / IP / UA）。免费版每天 0.5 GB 摄入、保留 7 天，超了当天停摄入、UTC 0 点恢复 |
+| 本地 `npx wrangler tail` | 实时看请求，免费 |
+| 左侧 **可观测性** | 自定义仪表盘 + **Alerts**（可用 SQL 写条件，发邮件或 webhook，免费） |
+
+重点盯 `Metrics → Errors → Invocation Statuses`：
+`Exceeded CPU Time Limits`、`Exceeded Memory`、`Error 1027` 出现就说明出问题了。
+
+### 判断有没有被攻击
+
+- 现在免费就有的：DDoS 防护（所有计划默认开）+ workers.dev 上强制开启的 Browser Integrity Check。
+- 现在**没有**的：WAF 规则、速率限制、安全事件面板 —— 要绑自定义域名才有（见「部署」）。
+  所以目前只能靠 Metrics / Logs 里的异常信号：请求量突增、错误率上升、单一 IP 或 UA 高频、
+  top 路径集中在 `/models.json` 和 `/api/models`。
+- ⚠️ 盲区：被 BIC 拦掉的请求**不进 Worker 日志**，日志干净 ≠ 没人打。
+
+### 额度（真正的风险点）
+
+| 项 | Workers Free | Workers Paid |
+| --- | --- | --- |
+| 请求数 | **10 万 / 天**（UTC 0 点重置），超了返回 **Error 1027**，整站下线到 UTC 午夜 | 无上限（$5/月含 1000 万请求） |
+| CPU | 10 ms / 请求 | 5 分钟 / 请求（默认 30 秒） |
+
+被爬虫或脚本刷流量可能把免费额度打满、站点当天挂掉，而且免费版没有超额计费兜底。
+建议开一个 Alerts 盯请求量和错误率；流量涨起来或担心被刷就升 Paid。
+注意：Worker 内部的缓存（Cache API）**不会**减少请求计数，只有自定义域名上的
+Cache Rules 命中时请求才不进 Worker。
 
 ## 数据来源
 

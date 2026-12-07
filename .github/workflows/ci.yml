@@ -74,6 +74,9 @@ jobs:
       - name: 构建
         # prebuild 会先把 ../data 同步到 web/data（Cloudflare 运行时没有仓库根目录）
         working-directory: web
+        env:
+          # Web Analytics 的公开站点 token；没配这个 Variable 时不渲染统计脚本
+          NEXT_PUBLIC_CF_WA_TOKEN: ${{ vars.NEXT_PUBLIC_CF_WA_TOKEN }}
         run: npm run build
 
   deploy:
@@ -111,6 +114,7 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          NEXT_PUBLIC_CF_WA_TOKEN: ${{ vars.NEXT_PUBLIC_CF_WA_TOKEN }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
             echo "::warning::未配置 CLOUDFLARE_API_TOKEN，跳过部署。配置步骤见 README「部署」。"

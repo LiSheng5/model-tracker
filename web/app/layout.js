@@ -39,6 +39,8 @@ function asOfInfo(value) {
 export default function RootLayout({ children }) {
   const nav = localReviewEnabled() ? [...NAV, ...DEV_NAV] : NAV;
   const asOf = asOfInfo(getCatalogAsOf());
+  // Cloudflare Web Analytics：没配 token 就不渲染脚本（workers.dev 不会自动注入）
+  const waToken = process.env.NEXT_PUBLIC_CF_WA_TOKEN;
 
   return (
     <html lang="zh-CN">
@@ -81,6 +83,14 @@ export default function RootLayout({ children }) {
             </div>
           </div>
         </footer>
+
+        {waToken && (
+          <script
+            defer
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({ token: waToken })}
+          />
+        )}
       </body>
     </html>
   );

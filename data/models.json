@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T22:40:32+00:00",
+  "updated_at": "2026-12-07T06:38:14+00:00",
   "models": [
     {
       "id": "stealth/tinsel-alpha",
@@ -978,6 +978,50 @@
       ]
     },
     {
+      "id": "baidu/ernie-5.5-flash-preview",
+      "name": "ERNIE-5.5-Flash-Preview",
+      "vendor": "Baidu",
+      "released": "2026-11-10",
+      "created": 1794333533,
+      "context_length": 1024000,
+      "max_output": 921600,
+      "is_open_weight": true,
+      "hugging_face_id": "baidu/ERNIE-5.5-Flash-Preview",
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.28,
+        "output_per_mtok": 1.13,
+        "cache_read_per_mtok": 0.028
+      },
+      "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
+      "canonical_slug": "baidu/ernie-5.5-flash-preview-20261110",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
+      "tags": [
+        "agentic",
+        "long_context",
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "标签 agentic：命中「agentic」",
+        "标签 long_context：上下文 1,024,000"
+      ]
+    },
+    {
       "id": "baidu/ernie-light-dt-1.0-intl",
       "name": "ERNIE-Light-DT-1.0",
       "vendor": "Baidu",
@@ -1914,9 +1958,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.3,
-        "cache_read_per_mtok": 0.0075
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cache_read_per_mtok": 0.015
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -4335,7 +4379,7 @@
       "released": "2026-08-28",
       "created": 1787897375,
       "context_length": 1048576,
-      "max_output": 64000,
+      "max_output": 262144,
       "is_open_weight": true,
       "hugging_face_id": "tencent/Hy4-preview",
       "modality": "text->text",
@@ -4346,9 +4390,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.7506,
-        "output_per_mtok": 2.2509,
-        "cache_read_per_mtok": 0.0378
+        "input_per_mtok": 0.834,
+        "output_per_mtok": 2.501,
+        "cache_read_per_mtok": 0.042
       },
       "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
       "canonical_slug": "tencent/hy4-preview-20260827",
@@ -4973,9 +5017,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.1307,
+        "input_per_mtok": 0.3,
         "output_per_mtok": 4.4,
-        "cache_read_per_mtok": 0.13
+        "cache_read_per_mtok": 0.3
       },
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
@@ -6002,9 +6046,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 5.0,
-        "output_per_mtok": 30.0,
-        "cache_read_per_mtok": 0.5
+        "input_per_mtok": 5.5,
+        "output_per_mtok": 33.0,
+        "cache_read_per_mtok": 0.55
       },
       "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
       "canonical_slug": "openai/gpt-5.6-sol-20260709",
@@ -6163,9 +6207,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0825,
-        "output_per_mtok": 0.33,
-        "cache_read_per_mtok": 0.0206
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cache_read_per_mtok": 0.033
       },
       "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
       "canonical_slug": "tencent/hy3-20260706",
@@ -7174,9 +7218,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.12,
-        "output_per_mtok": 0.9,
-        "cache_read_per_mtok": 0.108
+        "input_per_mtok": 0.117,
+        "output_per_mtok": 0.878,
+        "cache_read_per_mtok": 0.105
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -7649,9 +7693,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0675,
-        "output_per_mtok": 0.225,
-        "cache_read_per_mtok": 0.0375
+        "input_per_mtok": 0.09,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.05
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -12959,7 +13003,7 @@
       "released": "2025-03-12",
       "created": 1741756359,
       "context_length": 131072,
-      "max_output": 117964,
+      "max_output": 16384,
       "is_open_weight": true,
       "hugging_face_id": "google/gemma-3-27b-it",
       "modality": "text+image->text",
@@ -12972,8 +13016,8 @@
       ],
       "pricing": {
         "input_per_mtok": 0.08,
-        "output_per_mtok": 0.45,
-        "cache_read_per_mtok": 0.04
+        "output_per_mtok": 0.16,
+        "cache_read_per_mtok": null
       },
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
       "canonical_slug": "google/gemma-3-27b-it",
@@ -13405,7 +13449,7 @@
       "released": "2024-12-26",
       "created": 1735241320,
       "context_length": 163840,
-      "max_output": 16000,
+      "max_output": 16384,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V3",
       "modality": "text->text",
@@ -13416,8 +13460,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.2574,
-        "output_per_mtok": 1.0287,
+        "input_per_mtok": 0.32,
+        "output_per_mtok": 0.89,
         "cache_read_per_mtok": null
       },
       "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",
@@ -14388,7 +14432,6 @@
       "openai/gpt-6.2-sol-pro:batch",
       "openai/gpt-6.2-sol:batch",
       "google/gemini-4-hydrogen:batch",
-      "baidu/ernie-5.5-flash-preview:free",
       "google/gemini-4-carbon:batch",
       "anthropic/claude-fable-5.2:batch",
       "liquid/lfm-3-1.7b:free",

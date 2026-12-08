@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T21:29:11+00:00",
+  "updated_at": "2026-12-08T10:03:26+00:00",
   "models": [
     {
       "id": "stealth/tinsel-alpha",
@@ -1340,7 +1340,7 @@
       "released": "2026-11-09",
       "created": 1794247648,
       "context_length": 1048576,
-      "max_output": 524288,
+      "max_output": 943718,
       "is_open_weight": false,
       "hugging_face_id": null,
       "modality": "text+image+file+audio+video->text",
@@ -2091,9 +2091,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.3,
-        "cache_read_per_mtok": 0.0075
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cache_read_per_mtok": 0.015
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -5150,9 +5150,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.1259,
+        "input_per_mtok": 0.3,
         "output_per_mtok": 4.4,
-        "cache_read_per_mtok": 0.13
+        "cache_read_per_mtok": 0.3
       },
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
@@ -5221,7 +5221,7 @@
       "vendor": "NVIDIA",
       "released": "2026-08-11",
       "created": 1786452751,
-      "context_length": 262144,
+      "context_length": 1048576,
       "max_output": 32768,
       "is_open_weight": true,
       "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
@@ -5250,11 +5250,13 @@
       "multimodal": false,
       "tags": [
         "agentic",
+        "long_context",
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
-        "标签 agentic：命中「agentic」"
+        "标签 agentic：命中「agentic」",
+        "标签 long_context：上下文 1,048,576"
       ]
     },
     {
@@ -6179,9 +6181,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 5.0,
-        "output_per_mtok": 30.0,
-        "cache_read_per_mtok": 0.5
+        "input_per_mtok": 5.5,
+        "output_per_mtok": 33.0,
+        "cache_read_per_mtok": 0.55
       },
       "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks...",
       "canonical_slug": "openai/gpt-5.6-sol-20260709",
@@ -6340,9 +6342,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0825,
-        "output_per_mtok": 0.33,
-        "cache_read_per_mtok": 0.0206
+        "input_per_mtok": 0.132,
+        "output_per_mtok": 0.528,
+        "cache_read_per_mtok": 0.033
       },
       "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
       "canonical_slug": "tencent/hy3-20260706",
@@ -7395,9 +7397,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.111,
-        "output_per_mtok": 0.835,
-        "cache_read_per_mtok": 0.1
+        "input_per_mtok": 0.117,
+        "output_per_mtok": 0.878,
+        "cache_read_per_mtok": 0.105
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -7567,9 +7569,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.6457,
-        "output_per_mtok": 1.5851,
-        "cache_read_per_mtok": 0.21
+        "input_per_mtok": 0.89,
+        "output_per_mtok": 1.5069,
+        "cache_read_per_mtok": 0.2
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -7828,9 +7830,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.8498,
-        "output_per_mtok": 2.6708,
-        "cache_read_per_mtok": 0.1578
+        "input_per_mtok": 1.4,
+        "output_per_mtok": 4.4,
+        "cache_read_per_mtok": 0.26
       },
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "canonical_slug": "z-ai/glm-5.1-20260406",
@@ -10694,49 +10696,6 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image",
         "标签 code：模型名含「codex」"
-      ]
-    },
-    {
-      "id": "amazon/nova-premier-v1",
-      "name": "Nova Premier 1.0",
-      "vendor": "Amazon",
-      "released": "2025-10-31",
-      "created": 1761950332,
-      "context_length": 1000000,
-      "max_output": 32000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 2.5,
-        "output_per_mtok": 12.5,
-        "cache_read_per_mtok": 0.625
-      },
-      "description": "Amazon Nova Premier is the most capable of Amazon’s multimodal models for complex reasoning tasks and for use as the best teacher for distilling custom models.",
-      "canonical_slug": "amazon/nova-premier-v1",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/amazon/nova-premier-v1",
-      "types": [
-        "llm"
-      ],
-      "multimodal": true,
-      "tags": [
-        "long_context"
-      ],
-      "type_reasons": [
-        "输出文本，无专用品类标识",
-        "支持多模态输入：image",
-        "标签 long_context：上下文 1,000,000"
       ]
     },
     {
@@ -14703,6 +14662,7 @@
       "nvidia/nemotron-3.5-super-vl:free",
       "google/gemini-4-argon:batch",
       "anthropic/claude-haiku-5.5:batch",
+      "google/gemini-nano-banana-2.1:batch",
       "openai/gpt-6.1-sol-pro:batch",
       "openai/gpt-6.1-sol:batch",
       "anthropic/claude-sonnet-5.5:batch",
@@ -14738,6 +14698,7 @@
       "openai/gpt-5.6-sol-pro:batch",
       "openai/gpt-5.6-sol:batch",
       "anthropic/claude-sonnet-5:batch",
+      "google/gemini-3.1-flash-lite-image:batch",
       "anthropic/claude-fable-5:batch",
       "nvidia/nemotron-3-ultra-550b-a55b:free",
       "qwen/qwen3.7-plus:batch",

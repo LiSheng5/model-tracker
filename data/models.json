@@ -1,53 +1,47 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T10:03:26+00:00",
+  "updated_at": "2026-12-08T23:13:25+00:00",
   "models": [
     {
-      "id": "stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
-      "vendor": "Stealth",
-      "released": "2026-12-04",
-      "created": 1796352012,
-      "context_length": 1048576,
-      "max_output": 943718,
+      "id": "google/gemini-nano-banana-3",
+      "name": "Nano Banana 3",
+      "vendor": "Google",
+      "released": "2026-12-08",
+      "created": 1796749366,
+      "context_length": 131072,
+      "max_output": 65536,
       "is_open_weight": false,
       "hugging_face_id": null,
-      "modality": "text+image+file+audio+video->text",
+      "modality": "text+image->text+image",
       "input_modalities": [
-        "text",
         "image",
-        "video",
-        "file",
-        "audio"
+        "text"
       ],
       "output_modalities": [
+        "image",
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0,
-        "output_per_mtok": 0.0,
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 7.5,
         "cache_read_per_mtok": null
       },
-      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
-      "canonical_slug": "stealth/tinsel-alpha",
+      "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+      "canonical_slug": "google/gemini-nano-banana-3-20261208",
       "is_variant": false,
       "is_floating_alias": false,
       "is_router": false,
       "source": "openrouter",
-      "source_url": "https://openrouter.ai/stealth/tinsel-alpha",
+      "source_url": "https://openrouter.ai/google/gemini-nano-banana-3",
       "types": [
-        "llm"
+        "image_gen"
       ],
       "multimodal": true,
-      "tags": [
-        "agentic",
-        "long_context"
-      ],
+      "tags": [],
       "type_reasons": [
-        "输出文本，无专用品类标识",
-        "支持多模态输入：audio/image/video",
-        "标签 agentic：命中「tool-use」",
-        "标签 long_context：上下文 1,048,576"
+        "输出模态含 image",
+        "输出文本，但模型名表明是专用生成/识别模型，不归入语言模型",
+        "支持多模态输入：image"
       ]
     },
     {
@@ -264,6 +258,50 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/amazon/ergo-1.0",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
+      "tags": [
+        "agentic",
+        "long_context",
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "标签 agentic：命中「agentic」",
+        "标签 long_context：上下文 1,048,576"
+      ]
+    },
+    {
+      "id": "amazon/ergo-1.0:tee",
+      "name": "Amazon Ergo (TEE)",
+      "vendor": "Amazon",
+      "released": "2026-12-01",
+      "created": 1796147413,
+      "context_length": 1048576,
+      "max_output": 131072,
+      "is_open_weight": true,
+      "hugging_face_id": "Amazon-FMR/Ergo",
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.765,
+        "output_per_mtok": 2.385,
+        "cache_read_per_mtok": 0.0256
+      },
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "canonical_slug": "amazon/ergo-1.0-20261201",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/amazon/ergo-1.0:tee",
       "types": [
         "llm"
       ],
@@ -551,9 +589,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0248,
-        "output_per_mtok": 0.099,
-        "cache_read_per_mtok": 0.0118
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.24,
+        "cache_read_per_mtok": 0.012
       },
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
       "canonical_slug": "thinkingmachines/inkling-2-mini-20261120",
@@ -597,9 +635,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.025,
-        "output_per_mtok": 0.1,
-        "cache_read_per_mtok": 0.0025
+        "input_per_mtok": 0.0241,
+        "output_per_mtok": 0.0965,
+        "cache_read_per_mtok": 0.0024
       },
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
       "canonical_slug": "thinkingmachines/inkling-2-mini-20261120",
@@ -2091,9 +2129,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -4118,7 +4156,7 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0503,
+        "input_per_mtok": 0.05,
         "output_per_mtok": 0.48,
         "cache_read_per_mtok": 0.018
       },
@@ -4569,9 +4607,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.47,
-        "cache_read_per_mtok": 0.016
+        "input_per_mtok": 0.113,
+        "output_per_mtok": 0.382,
+        "cache_read_per_mtok": 0.014
       },
       "description": "Qwen3.8 Flash is a multimodal reasoning model from Alibaba. It is suited for coding assistance, agentic workflows, visual understanding, document and codebase analysis, desktop interaction, chart analysis, and long-video analysis.",
       "canonical_slug": "qwen/qwen3.8-flash-20260826",
@@ -4616,9 +4654,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0399,
-        "output_per_mtok": 0.0784,
-        "cache_read_per_mtok": 0.03
+        "input_per_mtok": 0.105,
+        "output_per_mtok": 0.34,
+        "cache_read_per_mtok": 0.02
       },
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
       "canonical_slug": "z-ai/glm-5.3-flash-20260826",
@@ -4999,6 +5037,51 @@
       ]
     },
     {
+      "id": "qwen/qwen3.8-27b:tee",
+      "name": "Qwen3.8 27B (TEE)",
+      "vendor": "Alibaba Qwen",
+      "released": "2026-08-14",
+      "created": 1786722910,
+      "context_length": 262144,
+      "max_output": 65536,
+      "is_open_weight": true,
+      "hugging_face_id": "Qwen/Qwen3.8-27B",
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.034,
+        "output_per_mtok": 1.25,
+        "cache_read_per_mtok": 0.0034
+      },
+      "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
+      "canonical_slug": "qwen/qwen3.8-27b-20260814",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-27b:tee",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "agentic",
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image/video",
+        "标签 agentic：命中「agent」"
+      ]
+    },
+    {
       "id": "google/gemini-3.7-flash",
       "name": "Gemini 3.7 Flash",
       "vendor": "Google",
@@ -5150,9 +5233,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.3,
+        "input_per_mtok": 0.1259,
         "output_per_mtok": 4.4,
-        "cache_read_per_mtok": 0.3
+        "cache_read_per_mtok": 0.13
       },
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
@@ -5439,7 +5522,7 @@
       "released": "2026-07-31",
       "created": 1785478908,
       "context_length": 1048576,
-      "max_output": 384000,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
       "modality": "text->text",
@@ -5450,9 +5533,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.06,
-        "output_per_mtok": 0.18,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.0458,
+        "output_per_mtok": 0.27,
+        "cache_read_per_mtok": 0.035
       },
       "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....",
       "canonical_slug": "deepseek/deepseek-v4-flash-20260731",
@@ -6342,9 +6425,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.132,
-        "output_per_mtok": 0.528,
-        "cache_read_per_mtok": 0.033
+        "input_per_mtok": 0.0825,
+        "output_per_mtok": 0.33,
+        "cache_read_per_mtok": 0.0206
       },
       "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
       "canonical_slug": "tencent/hy3-20260706",
@@ -6628,50 +6711,6 @@
       ]
     },
     {
-      "id": "z-ai/glm-5.2:tee",
-      "name": "GLM 5.2 (TEE)",
-      "vendor": "Zhipu AI",
-      "released": "2026-06-16",
-      "created": 1781631930,
-      "context_length": 1048576,
-      "max_output": 65535,
-      "is_open_weight": true,
-      "hugging_face_id": "zai-org/GLM-5.2",
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 0.55,
-        "output_per_mtok": 1.75,
-        "cache_read_per_mtok": 0.055
-      },
-      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
-      "canonical_slug": "z-ai/glm-5.2-20260616",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/z-ai/glm-5.2:tee",
-      "types": [
-        "llm"
-      ],
-      "multimodal": false,
-      "tags": [
-        "agentic",
-        "long_context",
-        "open_weight"
-      ],
-      "type_reasons": [
-        "输出文本，无专用品类标识",
-        "标签 agentic：命中「agent」",
-        "标签 long_context：上下文 1,048,576"
-      ]
-    },
-    {
       "id": "openrouter/fusion",
       "name": "Fusion",
       "vendor": "OpenRouter",
@@ -6859,9 +6898,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.32,
-        "output_per_mtok": 1.28,
-        "cache_read_per_mtok": 0.064
+        "input_per_mtok": 0.2208,
+        "output_per_mtok": 0.8808,
+        "cache_read_per_mtok": 0.0448
       },
       "description": "Qwen3.7-Plus is a cost-effective model in Alibaba's Qwen3.7 series. It supports text and image input with text output, building on the series' text capabilities with a comprehensive upgrade to its...",
       "canonical_slug": "qwen/qwen3.7-plus-20260602",
@@ -7397,9 +7436,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.117,
-        "output_per_mtok": 0.878,
-        "cache_read_per_mtok": 0.105
+        "input_per_mtok": 0.116,
+        "output_per_mtok": 0.867,
+        "cache_read_per_mtok": 0.104
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -7440,9 +7479,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.25,
+        "input_per_mtok": 0.249,
         "output_per_mtok": 2.43,
-        "cache_read_per_mtok": 0.025
+        "cache_read_per_mtok": 0.0249
       },
       "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
       "canonical_slug": "qwen/qwen3.6-27b-20260422",
@@ -7451,6 +7490,49 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.6-27b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image/video"
+      ]
+    },
+    {
+      "id": "qwen/qwen3.6-27b:tee",
+      "name": "Qwen3.6 27B (TEE)",
+      "vendor": "Alibaba Qwen",
+      "released": "2026-04-27",
+      "created": 1777255064,
+      "context_length": 262144,
+      "max_output": 65536,
+      "is_open_weight": true,
+      "hugging_face_id": "Qwen/Qwen3.6-27B",
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.249,
+        "output_per_mtok": 2.43,
+        "cache_read_per_mtok": 0.0249
+      },
+      "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
+      "canonical_slug": "qwen/qwen3.6-27b-20260422",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/qwen/qwen3.6-27b:tee",
       "types": [
         "llm"
       ],
@@ -7569,9 +7651,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.89,
-        "output_per_mtok": 1.5069,
-        "cache_read_per_mtok": 0.2
+        "input_per_mtok": 0.6119,
+        "output_per_mtok": 1.5016,
+        "cache_read_per_mtok": 0.22
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -7830,9 +7912,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 1.4,
-        "output_per_mtok": 4.4,
-        "cache_read_per_mtok": 0.26
+        "input_per_mtok": 0.7644,
+        "output_per_mtok": 2.4024,
+        "cache_read_per_mtok": 0.142
       },
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "canonical_slug": "z-ai/glm-5.1-20260406",
@@ -7870,9 +7952,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.85,
-        "output_per_mtok": 2.75,
-        "cache_read_per_mtok": 0.085
+        "input_per_mtok": 0.765,
+        "output_per_mtok": 2.475,
+        "cache_read_per_mtok": 0.0765
       },
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "canonical_slug": "z-ai/glm-5.1-20260406",
@@ -7912,9 +7994,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0445,
-        "output_per_mtok": 0.1633,
-        "cache_read_per_mtok": 0.0125
+        "input_per_mtok": 0.0765,
+        "output_per_mtok": 0.2295,
+        "cache_read_per_mtok": 0.0382
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -7955,9 +8037,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.045,
-        "output_per_mtok": 0.165,
-        "cache_read_per_mtok": 0.0045
+        "input_per_mtok": 0.0433,
+        "output_per_mtok": 0.159,
+        "cache_read_per_mtok": 0.0043
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -8009,6 +8091,49 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/google/gemma-4-31b-it",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image/video"
+      ]
+    },
+    {
+      "id": "google/gemma-4-31b-it:tee",
+      "name": "Gemma 4 31B (TEE)",
+      "vendor": "Google",
+      "released": "2026-04-02",
+      "created": 1775148486,
+      "context_length": 131072,
+      "max_output": 65536,
+      "is_open_weight": true,
+      "hugging_face_id": "google/gemma-4-31B-it",
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "image",
+        "text",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.096,
+        "output_per_mtok": 0.296,
+        "cache_read_per_mtok": 0.0096
+      },
+      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+      "canonical_slug": "google/gemma-4-31b-it-20260402",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/google/gemma-4-31b-it:tee",
       "types": [
         "llm"
       ],
@@ -8961,6 +9086,49 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3.5-27b",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image/video"
+      ]
+    },
+    {
+      "id": "qwen/qwen3.5-27b:tee",
+      "name": "Qwen3.5-27B (TEE)",
+      "vendor": "Alibaba Qwen",
+      "released": "2026-02-25",
+      "created": 1772053810,
+      "context_length": 262144,
+      "max_output": 235929,
+      "is_open_weight": true,
+      "hugging_face_id": "Qwen/Qwen3.5-27B",
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.18,
+        "output_per_mtok": 1.5,
+        "cache_read_per_mtok": 0.018
+      },
+      "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
+      "canonical_slug": "qwen/qwen3.5-27b-20260224",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/qwen/qwen3.5-27b:tee",
       "types": [
         "llm"
       ],
@@ -13054,7 +13222,7 @@
       "released": "2025-03-13",
       "created": 1741905510,
       "context_length": 131072,
-      "max_output": 16384,
+      "max_output": 117964,
       "is_open_weight": true,
       "hugging_face_id": "google/gemma-3-4b-it",
       "modality": "text+image->text",
@@ -13066,9 +13234,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.05,
-        "output_per_mtok": 0.1,
-        "cache_read_per_mtok": null
+        "input_per_mtok": 0.04,
+        "output_per_mtok": 0.05,
+        "cache_read_per_mtok": 0.02
       },
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
       "canonical_slug": "google/gemma-3-4b-it",
@@ -14642,6 +14810,7 @@
       "openrouter/bodybuilder"
     ],
     "variants": [
+      "meta/muse-ember-1.1:free",
       "~recursive/flint-latest:free",
       "recursive/flint-v1.1:free",
       "scaledown/toolcall:free",

@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T10:03:02+00:00",
+  "updated_at": "2026-12-08T23:12:59+00:00",
   "sources": {
     "OpenAI::rss::https://openai.com/news/rss.xml": {
       "company": "OpenAI",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "checked_at": "2026-12-08T10:02:06+00:00",
+      "checked_at": "2026-12-08T23:12:04+00:00",
       "items": {
         "b8403734b9e4d76e": {
           "title": "Strengthening NATO and allied cyber defenses with AI",
@@ -354,6 +354,24 @@
           "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
           "date": "2026-12-05",
           "published_at": "2026-12-05T09:00:00+00:00"
+        },
+        "462686eb80de4124": {
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "date": "2026-12-08",
+          "published_at": "2026-12-08T18:00:00+00:00"
+        },
+        "4146c437ba95b2b9": {
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "date": "2026-12-08",
+          "published_at": "2026-12-08T08:00:00+00:00"
+        },
+        "57b0836c5e894e0b": {
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "date": "2026-12-08",
+          "published_at": "2026-12-08T05:00:00+00:00"
         }
       }
     },
@@ -361,7 +379,7 @@
       "company": "Alibaba Qwen",
       "type": "rss",
       "url": "https://qwenlm.github.io/blog/index.xml",
-      "checked_at": "2026-12-08T10:02:14+00:00",
+      "checked_at": "2026-12-08T23:12:12+00:00",
       "items": {
         "5cb4f6bea2a29d52": {
           "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
@@ -549,7 +567,7 @@
       "company": "Hugging Face (Transformers)",
       "type": "github_releases",
       "url": "https://github.com/huggingface/transformers/releases.atom",
-      "checked_at": "2026-12-08T10:02:32+00:00",
+      "checked_at": "2026-12-08T23:12:30+00:00",
       "items": {
         "5697744b8031b154": {
           "title": "Release v5.23.0",
@@ -648,7 +666,7 @@
       "company": "Ollama",
       "type": "github_releases",
       "url": "https://github.com/ollama/ollama/releases.atom",
-      "checked_at": "2026-12-08T10:02:34+00:00",
+      "checked_at": "2026-12-08T23:12:32+00:00",
       "items": {
         "4637a93f9cf25386": {
           "title": "v0.40.17",
@@ -771,6 +789,12 @@
           "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
           "date": "2026-12-05",
           "published_at": "2026-12-05T16:41:42+00:00"
+        },
+        "5972f2f98333a611": {
+          "title": "v0.40.22",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
+          "date": "2026-12-08",
+          "published_at": "2026-12-08T18:24:16+00:00"
         }
       }
     },
@@ -778,7 +802,7 @@
       "company": "Anthropic",
       "type": "web",
       "url": "https://www.anthropic.com/news",
-      "checked_at": "2026-12-08T10:02:37+00:00",
+      "checked_at": "2026-12-08T23:12:34+00:00",
       "items": {
         "edbc45ff0bcbb723": {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -993,7 +1017,7 @@
       "company": "DeepSeek",
       "type": "web",
       "url": "https://api-docs.deepseek.com/updates",
-      "checked_at": "2026-12-08T10:02:40+00:00",
+      "checked_at": "2026-12-08T23:12:37+00:00",
       "items": {
         "395764be1390d155": {
           "title": "Click here to view the guide",
@@ -1221,7 +1245,7 @@
       "company": "OpenAI",
       "type": "web",
       "url": "https://openai.com/index/",
-      "checked_at": "2026-12-08T10:02:08+00:00",
+      "checked_at": "2026-12-08T23:12:06+00:00",
       "items": {
         "3d396a13cd5a10b6": {
           "title": "Foundation (opens in a new window)",
@@ -1408,6 +1432,18 @@
           "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
           "date": null,
           "published_at": ""
+        },
+        "66240c2df988d801": {
+          "title": "Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026",
+          "url": "https://openai.com/index/vulnerability-response-with-ai/",
+          "date": null,
+          "published_at": ""
+        },
+        "369d805d194a3a13": {
+          "title": "Millennium expands access to OpenAI models and expertise Company Dec 8, 2026",
+          "url": "https://openai.com/index/millennium-expands-openai-access/",
+          "date": null,
+          "published_at": ""
         }
       }
     },
@@ -1415,7 +1451,7 @@
       "company": "Google DeepMind",
       "type": "rss",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked_at": "2026-12-08T10:02:10+00:00",
+      "checked_at": "2026-12-08T23:12:08+00:00",
       "items": {
         "b2b7e14225b71300": {
           "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -1596,6 +1632,12 @@
           "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
           "date": "2026-09-23",
           "published_at": "2026-09-23T15:25:14+00:00"
+        },
+        "d4aa322a4ff64d64": {
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "date": "2026-12-08",
+          "published_at": "2026-12-08T14:20:38+00:00"
         }
       }
     },
@@ -1603,7 +1645,7 @@
       "company": "Google AI",
       "type": "rss",
       "url": "https://blog.google/technology/ai/rss/",
-      "checked_at": "2026-12-08T10:02:12+00:00",
+      "checked_at": "2026-12-08T23:12:10+00:00",
       "items": {
         "c8f8256405cbd725": {
           "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -1730,6 +1772,18 @@
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
           "date": "2026-12-07",
           "published_at": "2026-12-07T18:00:00+00:00"
+        },
+        "f33b2ef8d6c114a8": {
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "date": "2026-12-08",
+          "published_at": "2026-12-08T17:00:00+00:00"
+        },
+        "ae87cc080c61e57e": {
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "date": "2026-12-08",
+          "published_at": "2026-12-08T17:00:00+00:00"
         }
       }
     },
@@ -1737,7 +1791,7 @@
       "company": "Zhipu AI",
       "type": "web",
       "url": "https://docs.bigmodel.cn/cn/update",
-      "checked_at": "2026-12-08T10:02:44+00:00",
+      "checked_at": "2026-12-08T23:12:42+00:00",
       "items": {
         "c4b1ea89c7b446bf": {
           "title": "Managed Agents (Beta)",
@@ -1781,7 +1835,7 @@
       "company": "Moonshot AI",
       "type": "web",
       "url": "https://www.moonshot.cn/news",
-      "checked_at": "2026-12-08T10:02:48+00:00",
+      "checked_at": "2026-12-08T23:12:46+00:00",
       "items": {
         "fafc19fd9ecd35a7": {
           "title": "Kimi K3.1 Pro",
@@ -1819,7 +1873,7 @@
       "company": "MiniMax",
       "type": "web",
       "url": "https://www.minimaxi.com/news",
-      "checked_at": "2026-12-08T10:02:54+00:00",
+      "checked_at": "2026-12-08T23:12:51+00:00",
       "items": {
         "52abff887ce65983": {
           "title": "MiniMax M3.1 Flash NEW",
@@ -1857,7 +1911,7 @@
       "company": "Baidu ERNIE",
       "type": "web",
       "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/",
-      "checked_at": "2026-12-08T10:02:59+00:00",
+      "checked_at": "2026-12-08T23:12:56+00:00",
       "items": {
         "25af7eb4fb5ce904": {
           "title": "云数据库 DocDB for MongoDB",
@@ -1889,7 +1943,7 @@
       "company": "xAI",
       "type": "web",
       "url": "https://x.ai/news",
-      "checked_at": "2026-12-08T10:02:42+00:00",
+      "checked_at": "2026-12-08T23:12:39+00:00",
       "items": {
         "15fc6f391b70a785": {
           "title": "Grok svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors...",
@@ -2077,7 +2131,7 @@
       "company": "Tencent Hunyuan",
       "type": "web",
       "url": "https://cloud.tencent.com/document/product/1729",
-      "checked_at": "2026-12-08T10:03:02+00:00",
+      "checked_at": "2026-12-08T23:12:59+00:00",
       "items": {
         "05a9b831acb573cf": {
           "title": ".detail-new__tag-svg--workbuddy { overflow: visible; } @keyframes workbuddy-kf_Vector_3_transform_0 { 0% { animation-timing-function: ease-out; transform:...",

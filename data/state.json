@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T10:00:52+00:00",
+  "updated_at": "2026-12-10T02:32:14+00:00",
   "sources": {
     "OpenAI::rss::https://openai.com/news/rss.xml": {
       "company": "OpenAI",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "checked_at": "2026-12-09T09:59:51+00:00",
+      "checked_at": "2026-12-10T02:31:18+00:00",
       "items": {
         "b8403734b9e4d76e": {
           "title": "Strengthening NATO and allied cyber defenses with AI",
@@ -372,6 +372,24 @@
           "url": "https://openai.com/index/millennium-expands-openai-access",
           "date": "2026-12-08",
           "published_at": "2026-12-08T05:00:00+00:00"
+        },
+        "354a2abfdee8bcff": {
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "date": "2026-12-09",
+          "published_at": "2026-12-09T18:00:00+00:00"
+        },
+        "8af659f0e2127b70": {
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "date": "2026-12-09",
+          "published_at": "2026-12-09T16:00:00+00:00"
+        },
+        "bbebcd2e99b45448": {
+          "title": "How much water and electricity does AI use?",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "date": "2026-12-09",
+          "published_at": "2026-12-09T09:00:00+00:00"
         }
       }
     },
@@ -379,7 +397,7 @@
       "company": "Alibaba Qwen",
       "type": "rss",
       "url": "https://qwenlm.github.io/blog/index.xml",
-      "checked_at": "2026-12-09T09:59:59+00:00",
+      "checked_at": "2026-12-10T02:31:27+00:00",
       "items": {
         "5cb4f6bea2a29d52": {
           "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
@@ -567,7 +585,7 @@
       "company": "Hugging Face (Transformers)",
       "type": "github_releases",
       "url": "https://github.com/huggingface/transformers/releases.atom",
-      "checked_at": "2026-12-09T10:00:17+00:00",
+      "checked_at": "2026-12-10T02:31:44+00:00",
       "items": {
         "5697744b8031b154": {
           "title": "Release v5.23.0",
@@ -666,7 +684,7 @@
       "company": "Ollama",
       "type": "github_releases",
       "url": "https://github.com/ollama/ollama/releases.atom",
-      "checked_at": "2026-12-09T10:00:19+00:00",
+      "checked_at": "2026-12-10T02:31:46+00:00",
       "items": {
         "4637a93f9cf25386": {
           "title": "v0.40.17",
@@ -802,7 +820,7 @@
       "company": "Anthropic",
       "type": "web",
       "url": "https://www.anthropic.com/news",
-      "checked_at": "2026-12-09T10:00:22+00:00",
+      "checked_at": "2026-12-10T02:31:49+00:00",
       "items": {
         "edbc45ff0bcbb723": {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -1017,7 +1035,7 @@
       "company": "DeepSeek",
       "type": "web",
       "url": "https://api-docs.deepseek.com/updates",
-      "checked_at": "2026-12-09T10:00:28+00:00",
+      "checked_at": "2026-12-10T02:31:52+00:00",
       "items": {
         "395764be1390d155": {
           "title": "Click here to view the guide",
@@ -1245,7 +1263,7 @@
       "company": "OpenAI",
       "type": "web",
       "url": "https://openai.com/index/",
-      "checked_at": "2026-12-09T09:59:53+00:00",
+      "checked_at": "2026-12-10T02:31:20+00:00",
       "items": {
         "3d396a13cd5a10b6": {
           "title": "Foundation (opens in a new window)",
@@ -1444,6 +1462,24 @@
           "url": "https://openai.com/index/millennium-expands-openai-access/",
           "date": null,
           "published_at": ""
+        },
+        "95321e83b85bb91e": {
+          "title": "Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+          "date": null,
+          "published_at": ""
+        },
+        "e051043ea999e9ac": {
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+          "date": null,
+          "published_at": ""
+        },
+        "a72943ab23b32575": {
+          "title": "How much water and electricity does AI use? Global Affairs Dec 9, 2026",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+          "date": null,
+          "published_at": ""
         }
       }
     },
@@ -1451,7 +1487,7 @@
       "company": "Google DeepMind",
       "type": "rss",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked_at": "2026-12-09T09:59:55+00:00",
+      "checked_at": "2026-12-10T02:31:22+00:00",
       "items": {
         "b2b7e14225b71300": {
           "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -1645,7 +1681,7 @@
       "company": "Google AI",
       "type": "rss",
       "url": "https://blog.google/technology/ai/rss/",
-      "checked_at": "2026-12-09T09:59:57+00:00",
+      "checked_at": "2026-12-10T02:31:25+00:00",
       "items": {
         "c8f8256405cbd725": {
           "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -1784,6 +1820,18 @@
           "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
           "date": "2026-12-08",
           "published_at": "2026-12-08T17:00:00+00:00"
+        },
+        "e3bbcb28f7f97d3e": {
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "date": "2026-12-09",
+          "published_at": "2026-12-09T22:30:00+00:00"
+        },
+        "6259380d88d60f4c": {
+          "title": "We’re co-designing an AI research assistant for policymakers.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+          "date": "2026-12-09",
+          "published_at": "2026-12-09T17:00:00+00:00"
         }
       }
     },
@@ -1791,7 +1839,7 @@
       "company": "Zhipu AI",
       "type": "web",
       "url": "https://docs.bigmodel.cn/cn/update",
-      "checked_at": "2026-12-09T10:00:33+00:00",
+      "checked_at": "2026-12-10T02:31:57+00:00",
       "items": {
         "c4b1ea89c7b446bf": {
           "title": "Managed Agents (Beta)",
@@ -1835,7 +1883,7 @@
       "company": "Moonshot AI",
       "type": "web",
       "url": "https://www.moonshot.cn/news",
-      "checked_at": "2026-12-09T10:00:38+00:00",
+      "checked_at": "2026-12-10T02:32:03+00:00",
       "items": {
         "fafc19fd9ecd35a7": {
           "title": "Kimi K3.1 Pro",
@@ -1873,7 +1921,7 @@
       "company": "MiniMax",
       "type": "web",
       "url": "https://www.minimaxi.com/news",
-      "checked_at": "2026-12-09T10:00:43+00:00",
+      "checked_at": "2026-12-10T02:32:07+00:00",
       "items": {
         "52abff887ce65983": {
           "title": "MiniMax M3.1 Flash NEW",
@@ -1911,7 +1959,7 @@
       "company": "Baidu ERNIE",
       "type": "web",
       "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/",
-      "checked_at": "2026-12-09T10:00:49+00:00",
+      "checked_at": "2026-12-10T02:32:11+00:00",
       "items": {
         "25af7eb4fb5ce904": {
           "title": "云数据库 DocDB for MongoDB",
@@ -1943,7 +1991,7 @@
       "company": "xAI",
       "type": "web",
       "url": "https://x.ai/news",
-      "checked_at": "2026-12-09T10:00:30+00:00",
+      "checked_at": "2026-12-10T02:31:55+00:00",
       "items": {
         "15fc6f391b70a785": {
           "title": "Grok svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors...",

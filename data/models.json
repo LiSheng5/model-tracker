@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T02:32:47+00:00",
+  "updated_at": "2026-12-10T19:19:22+00:00",
   "models": [
     {
       "id": "google/gemini-nano-banana-3",
@@ -293,7 +293,7 @@
       "pricing": {
         "input_per_mtok": 0.765,
         "output_per_mtok": 2.385,
-        "cache_read_per_mtok": 0.0295
+        "cache_read_per_mtok": 0.0256
       },
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
       "canonical_slug": "amazon/ergo-1.0-20261201",
@@ -2131,9 +2131,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -5015,7 +5015,7 @@
       ],
       "pricing": {
         "input_per_mtok": 0.034,
-        "output_per_mtok": 1.44,
+        "output_per_mtok": 1.25,
         "cache_read_per_mtok": 0.0163
       },
       "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
@@ -5191,9 +5191,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.1294,
-        "output_per_mtok": 4.4,
-        "cache_read_per_mtok": 0.13
+        "input_per_mtok": 0.55,
+        "output_per_mtok": 2.0,
+        "cache_read_per_mtok": 0.3
       },
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
@@ -6383,9 +6383,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.132,
-        "output_per_mtok": 0.528,
-        "cache_read_per_mtok": 0.033
+        "input_per_mtok": 0.0825,
+        "output_per_mtok": 0.33,
+        "cache_read_per_mtok": 0.0206
       },
       "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
       "canonical_slug": "tencent/hy3-20260706",
@@ -7394,9 +7394,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.12,
-        "output_per_mtok": 0.9,
-        "cache_read_per_mtok": 0.108
+        "input_per_mtok": 0.116,
+        "output_per_mtok": 0.867,
+        "cache_read_per_mtok": 0.104
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -7609,9 +7609,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.5443,
-        "output_per_mtok": 1.5427,
-        "cache_read_per_mtok": 0.22
+        "input_per_mtok": 0.715,
+        "output_per_mtok": 1.5369,
+        "cache_read_per_mtok": 0.21
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -7952,9 +7952,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0445,
-        "output_per_mtok": 0.1633,
-        "cache_read_per_mtok": 0.0125
+        "input_per_mtok": 0.0765,
+        "output_per_mtok": 0.2295,
+        "cache_read_per_mtok": 0.0382
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -7995,9 +7995,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0498,
+        "input_per_mtok": 0.0433,
         "output_per_mtok": 0.159,
-        "cache_read_per_mtok": 0.0134
+        "cache_read_per_mtok": 0.0117
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -8025,7 +8025,7 @@
       "released": "2026-04-02",
       "created": 1775148486,
       "context_length": 262144,
-      "max_output": 65024,
+      "max_output": 16384,
       "is_open_weight": true,
       "hugging_face_id": "google/gemma-4-31B-it",
       "modality": "text+image+video->text",
@@ -8038,9 +8038,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.1,
-        "output_per_mtok": 0.34,
-        "cache_read_per_mtok": 0.1
+        "input_per_mtok": 0.2,
+        "output_per_mtok": 0.4,
+        "cache_read_per_mtok": null
       },
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "canonical_slug": "google/gemma-4-31b-it-20260402",
@@ -8081,9 +8081,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.1104,
+        "input_per_mtok": 0.096,
         "output_per_mtok": 0.296,
-        "cache_read_per_mtok": 0.0651
+        "cache_read_per_mtok": 0.0566
       },
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "canonical_slug": "google/gemma-4-31b-it-20260402",
@@ -9077,7 +9077,7 @@
       ],
       "pricing": {
         "input_per_mtok": 0.18,
-        "output_per_mtok": 1.725,
+        "output_per_mtok": 1.5,
         "cache_read_per_mtok": 0.018
       },
       "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
@@ -9461,7 +9461,7 @@
       "released": "2026-02-16",
       "created": 1771223018,
       "context_length": 262144,
-      "max_output": 235929,
+      "max_output": 81920,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen3.5-397B-A17B",
       "modality": "text+image+video->text",
@@ -9474,9 +9474,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.5,
-        "output_per_mtok": 3.6,
-        "cache_read_per_mtok": 0.3
+        "input_per_mtok": 0.45,
+        "output_per_mtok": 3.0,
+        "cache_read_per_mtok": 0.22
       },
       "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers...",
       "canonical_slug": "qwen/qwen3.5-397b-a17b-20260216",
@@ -14781,7 +14781,6 @@
       "google/gemini-4-carbon:batch",
       "anthropic/claude-fable-5.2:batch",
       "liquid/lfm-3-1.7b:free",
-      "particle-ai/particle-1:free",
       "openai/gpt-6.1-terra-pro:batch",
       "openai/gpt-6.1-terra:batch",
       "moonshotai/kimi-k3.1-pro:batch",

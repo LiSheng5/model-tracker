@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T02:32:14+00:00",
+  "updated_at": "2026-12-10T19:18:56+00:00",
   "sources": {
     "OpenAI::rss::https://openai.com/news/rss.xml": {
       "company": "OpenAI",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "checked_at": "2026-12-10T02:31:18+00:00",
+      "checked_at": "2026-12-10T19:18:01+00:00",
       "items": {
         "b8403734b9e4d76e": {
           "title": "Strengthening NATO and allied cyber defenses with AI",
@@ -390,6 +390,18 @@
           "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
           "date": "2026-12-09",
           "published_at": "2026-12-09T09:00:00+00:00"
+        },
+        "cb30daf6d1acaef3": {
+          "title": "Investing in San Francisco",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "date": "2026-12-10",
+          "published_at": "2026-12-10T15:00:00+00:00"
+        },
+        "6795e89ab97378d2": {
+          "title": "Honoring human rights defenders",
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "date": "2026-12-10",
+          "published_at": "2026-12-10T14:00:00+00:00"
         }
       }
     },
@@ -397,7 +409,7 @@
       "company": "Alibaba Qwen",
       "type": "rss",
       "url": "https://qwenlm.github.io/blog/index.xml",
-      "checked_at": "2026-12-10T02:31:27+00:00",
+      "checked_at": "2026-12-10T19:18:10+00:00",
       "items": {
         "5cb4f6bea2a29d52": {
           "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
@@ -585,7 +597,7 @@
       "company": "Hugging Face (Transformers)",
       "type": "github_releases",
       "url": "https://github.com/huggingface/transformers/releases.atom",
-      "checked_at": "2026-12-10T02:31:44+00:00",
+      "checked_at": "2026-12-10T19:18:27+00:00",
       "items": {
         "5697744b8031b154": {
           "title": "Release v5.23.0",
@@ -684,7 +696,7 @@
       "company": "Ollama",
       "type": "github_releases",
       "url": "https://github.com/ollama/ollama/releases.atom",
-      "checked_at": "2026-12-10T02:31:46+00:00",
+      "checked_at": "2026-12-10T19:18:29+00:00",
       "items": {
         "4637a93f9cf25386": {
           "title": "v0.40.17",
@@ -820,7 +832,7 @@
       "company": "Anthropic",
       "type": "web",
       "url": "https://www.anthropic.com/news",
-      "checked_at": "2026-12-10T02:31:49+00:00",
+      "checked_at": "2026-12-10T19:18:32+00:00",
       "items": {
         "edbc45ff0bcbb723": {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -1035,7 +1047,7 @@
       "company": "DeepSeek",
       "type": "web",
       "url": "https://api-docs.deepseek.com/updates",
-      "checked_at": "2026-12-10T02:31:52+00:00",
+      "checked_at": "2026-12-10T19:18:35+00:00",
       "items": {
         "395764be1390d155": {
           "title": "Click here to view the guide",
@@ -1263,7 +1275,7 @@
       "company": "OpenAI",
       "type": "web",
       "url": "https://openai.com/index/",
-      "checked_at": "2026-12-10T02:31:20+00:00",
+      "checked_at": "2026-12-10T19:18:03+00:00",
       "items": {
         "3d396a13cd5a10b6": {
           "title": "Foundation (opens in a new window)",
@@ -1487,7 +1499,7 @@
       "company": "Google DeepMind",
       "type": "rss",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked_at": "2026-12-10T02:31:22+00:00",
+      "checked_at": "2026-12-10T19:18:05+00:00",
       "items": {
         "b2b7e14225b71300": {
           "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -1674,6 +1686,18 @@
           "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
           "date": "2026-12-08",
           "published_at": "2026-12-08T14:20:38+00:00"
+        },
+        "d38097dd02f753aa": {
+          "title": "Accurate, robust transcription for real-world audio",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+          "date": "2026-12-10",
+          "published_at": "2026-12-10T17:06:40+00:00"
+        },
+        "d60217cef1bc5195": {
+          "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "date": "2026-12-10",
+          "published_at": "2026-12-10T13:59:25+00:00"
         }
       }
     },
@@ -1681,7 +1705,7 @@
       "company": "Google AI",
       "type": "rss",
       "url": "https://blog.google/technology/ai/rss/",
-      "checked_at": "2026-12-10T02:31:25+00:00",
+      "checked_at": "2026-12-10T19:18:07+00:00",
       "items": {
         "c8f8256405cbd725": {
           "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -1832,6 +1856,30 @@
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
           "date": "2026-12-09",
           "published_at": "2026-12-09T17:00:00+00:00"
+        },
+        "094107d07fc5a518": {
+          "title": "New updates to SynthID Detector",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "date": "2026-12-10",
+          "published_at": "2026-12-10T17:00:00+00:00"
+        },
+        "ee9238407ce3ec43": {
+          "title": "Playground is expanding to more countries and languages around the world.",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+          "date": "2026-12-10",
+          "published_at": "2026-12-10T17:00:00+00:00"
+        },
+        "62d3bf7cef368741": {
+          "title": "Search Live adds new visual responses for your voice conversations.",
+          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+          "date": "2026-12-10",
+          "published_at": "2026-12-10T17:00:00+00:00"
+        },
+        "7420af7d6bf85840": {
+          "title": "Our work with the Farm Bureau to support U.S. farmers",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+          "date": "2026-12-10",
+          "published_at": "2026-12-10T16:00:00+00:00"
         }
       }
     },
@@ -1839,7 +1887,7 @@
       "company": "Zhipu AI",
       "type": "web",
       "url": "https://docs.bigmodel.cn/cn/update",
-      "checked_at": "2026-12-10T02:31:57+00:00",
+      "checked_at": "2026-12-10T19:18:40+00:00",
       "items": {
         "c4b1ea89c7b446bf": {
           "title": "Managed Agents (Beta)",
@@ -1883,7 +1931,7 @@
       "company": "Moonshot AI",
       "type": "web",
       "url": "https://www.moonshot.cn/news",
-      "checked_at": "2026-12-10T02:32:03+00:00",
+      "checked_at": "2026-12-10T19:18:43+00:00",
       "items": {
         "fafc19fd9ecd35a7": {
           "title": "Kimi K3.1 Pro",
@@ -1921,7 +1969,7 @@
       "company": "MiniMax",
       "type": "web",
       "url": "https://www.minimaxi.com/news",
-      "checked_at": "2026-12-10T02:32:07+00:00",
+      "checked_at": "2026-12-10T19:18:49+00:00",
       "items": {
         "52abff887ce65983": {
           "title": "MiniMax M3.1 Flash NEW",
@@ -1959,7 +2007,7 @@
       "company": "Baidu ERNIE",
       "type": "web",
       "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/",
-      "checked_at": "2026-12-10T02:32:11+00:00",
+      "checked_at": "2026-12-10T19:18:53+00:00",
       "items": {
         "25af7eb4fb5ce904": {
           "title": "云数据库 DocDB for MongoDB",
@@ -1991,7 +2039,7 @@
       "company": "xAI",
       "type": "web",
       "url": "https://x.ai/news",
-      "checked_at": "2026-12-10T02:31:55+00:00",
+      "checked_at": "2026-12-10T19:18:37+00:00",
       "items": {
         "15fc6f391b70a785": {
           "title": "Grok svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors...",
@@ -2179,7 +2227,7 @@
       "company": "Tencent Hunyuan",
       "type": "web",
       "url": "https://cloud.tencent.com/document/product/1729",
-      "checked_at": "2026-12-09T10:00:52+00:00",
+      "checked_at": "2026-12-10T19:18:56+00:00",
       "items": {
         "05a9b831acb573cf": {
           "title": ".detail-new__tag-svg--workbuddy { overflow: visible; } @keyframes workbuddy-kf_Vector_3_transform_0 { 0% { animation-timing-function: ease-out; transform:...",

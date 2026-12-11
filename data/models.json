@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T19:19:22+00:00",
+  "updated_at": "2026-12-11T10:01:26+00:00",
   "models": [
     {
       "id": "google/gemini-nano-banana-3",
@@ -324,7 +324,7 @@
       "released": "2026-11-30",
       "created": 1796019325,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 64000,
       "is_open_weight": true,
       "hugging_face_id": "stepfun-ai/Step-5",
       "modality": "text+image+video->text",
@@ -1680,7 +1680,7 @@
       "released": "2026-11-04",
       "created": 1793766031,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 65536,
       "is_open_weight": true,
       "hugging_face_id": "tencent/Hy4",
       "modality": "text+image->text",
@@ -1692,9 +1692,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.834,
-        "output_per_mtok": 2.501,
-        "cache_read_per_mtok": 0.042
+        "input_per_mtok": 0.417,
+        "output_per_mtok": 1.2505,
+        "cache_read_per_mtok": 0.021
       },
       "description": "The official release of Hy4 delivers comprehensive and substantial improvements over Hy4 Preview, with particularly strong gains in agentic capabilities and performance across a wide range of long-horizon, real-world productivity...",
       "canonical_slug": "tencent/hy4-20261104",
@@ -2131,9 +2131,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.3,
-        "cache_read_per_mtok": 0.0075
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cache_read_per_mtok": 0.015
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -6366,48 +6366,6 @@
       ]
     },
     {
-      "id": "tencent/hy3",
-      "name": "Hy3",
-      "vendor": "Tencent",
-      "released": "2026-07-06",
-      "created": 1783344048,
-      "context_length": 262144,
-      "max_output": 128000,
-      "is_open_weight": true,
-      "hugging_face_id": "tencent/Hy3",
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 0.0825,
-        "output_per_mtok": 0.33,
-        "cache_read_per_mtok": 0.0206
-      },
-      "description": "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort:...",
-      "canonical_slug": "tencent/hy3-20260706",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/tencent/hy3",
-      "types": [
-        "llm"
-      ],
-      "multimodal": false,
-      "tags": [
-        "agentic",
-        "open_weight"
-      ],
-      "type_reasons": [
-        "输出文本，无专用品类标识",
-        "标签 agentic：命中「agentic」"
-      ]
-    },
-    {
       "id": "anthropic/claude-sonnet-5",
       "name": "Claude Sonnet 5",
       "vendor": "Anthropic",
@@ -7394,9 +7352,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.116,
-        "output_per_mtok": 0.867,
-        "cache_read_per_mtok": 0.104
+        "input_per_mtok": 0.12,
+        "output_per_mtok": 0.9,
+        "cache_read_per_mtok": 0.108
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -7609,9 +7567,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.715,
-        "output_per_mtok": 1.5369,
-        "cache_read_per_mtok": 0.21
+        "input_per_mtok": 0.857,
+        "output_per_mtok": 1.5082,
+        "cache_read_per_mtok": 0.2
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -7952,9 +7910,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0765,
-        "output_per_mtok": 0.2295,
-        "cache_read_per_mtok": 0.0382
+        "input_per_mtok": 0.0329,
+        "output_per_mtok": 0.1206,
+        "cache_read_per_mtok": 0.0092
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -8730,9 +8688,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.085,
-        "output_per_mtok": 0.125,
-        "cache_read_per_mtok": 0.0765
+        "input_per_mtok": 0.083,
+        "output_per_mtok": 0.122,
+        "cache_read_per_mtok": 0.074
       },
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "canonical_slug": "qwen/qwen3.5-9b-20260310",
@@ -11547,7 +11505,7 @@
       "released": "2025-09-11",
       "created": 1757612213,
       "context_length": 262144,
-      "max_output": 235929,
+      "max_output": 16384,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
       "modality": "text->text",
@@ -11558,9 +11516,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.1,
+        "input_per_mtok": 0.09,
         "output_per_mtok": 1.1,
-        "cache_read_per_mtok": 0.07
+        "cache_read_per_mtok": null
       },
       "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces. It targets complex tasks across reasoning, code generation, knowledge QA, and multilingual...",
       "canonical_slug": "qwen/qwen3-next-80b-a3b-instruct-2509",

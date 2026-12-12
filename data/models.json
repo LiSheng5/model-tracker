@@ -1,7 +1,54 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T10:01:26+00:00",
+  "updated_at": "2026-12-12T05:18:07+00:00",
   "models": [
+    {
+      "id": "openai/gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "released": "2026-12-11",
+      "created": 1796996550,
+      "context_length": 1050000,
+      "max_output": 128000,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text+image+file+audio->text",
+      "input_modalities": [
+        "file",
+        "image",
+        "text",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 8.0,
+        "output_per_mtok": 40.0,
+        "cache_read_per_mtok": 0.4
+      },
+      "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work,...",
+      "canonical_slug": "openai/gpt-6.3-astra-20261211",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/openai/gpt-6.3-astra",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "agentic",
+        "long_context"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：audio/image",
+        "标签 agentic：命中「agentic」",
+        "标签 long_context：上下文 1,050,000"
+      ]
+    },
     {
       "id": "google/gemini-nano-banana-3",
       "name": "Nano Banana 3",
@@ -637,7 +684,7 @@
       "pricing": {
         "input_per_mtok": 0.0241,
         "output_per_mtok": 0.0965,
-        "cache_read_per_mtok": 0.007
+        "cache_read_per_mtok": 0.0114
       },
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
       "canonical_slug": "thinkingmachines/inkling-2-mini-20261120",
@@ -1064,7 +1111,7 @@
       "vendor": "InclusionAI",
       "released": "2026-11-13",
       "created": 1794591958,
-      "context_length": 1048576,
+      "context_length": 262144,
       "max_output": 235929,
       "is_open_weight": true,
       "hugging_face_id": "inclusionAI/Ling-3.2-flash",
@@ -1093,13 +1140,11 @@
       ],
       "multimodal": true,
       "tags": [
-        "long_context",
         "open_weight"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
-        "支持多模态输入：image",
-        "标签 long_context：上下文 1,048,576"
+        "支持多模态输入：image"
       ]
     },
     {
@@ -1302,8 +1347,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.5,
+        "input_per_mtok": 0.3,
+        "output_per_mtok": 1.0,
         "cache_read_per_mtok": 0.03
       },
       "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
@@ -2165,7 +2210,7 @@
       "released": "2026-10-17",
       "created": 1792225624,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 393216,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "modality": "text+image->text",
@@ -2177,9 +2222,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.045,
-        "output_per_mtok": 0.25,
-        "cache_read_per_mtok": 0.0025
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cache_read_per_mtok": 0.003
       },
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
@@ -4146,7 +4191,7 @@
       "released": "2026-09-10",
       "created": 1789021285,
       "context_length": 1048576,
-      "max_output": 393216,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash",
       "modality": "text+image->text",
@@ -4158,9 +4203,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.12,
+        "input_per_mtok": 0.05,
         "output_per_mtok": 0.48,
-        "cache_read_per_mtok": 0.0024
+        "cache_read_per_mtok": 0.018
       },
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
@@ -4565,9 +4610,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.113,
-        "output_per_mtok": 0.382,
-        "cache_read_per_mtok": 0.014
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.47,
+        "cache_read_per_mtok": 0.016
       },
       "description": "Qwen3.8 Flash is a multimodal reasoning model from Alibaba. It is suited for coding assistance, agentic workflows, visual understanding, document and codebase analysis, desktop interaction, chart analysis, and long-video analysis.",
       "canonical_slug": "qwen/qwen3.8-flash-20260826",
@@ -4612,8 +4657,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.105,
-        "output_per_mtok": 0.34,
+        "input_per_mtok": 0.074,
+        "output_per_mtok": 0.24,
         "cache_read_per_mtok": 0.02
       },
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
@@ -4954,7 +4999,7 @@
       "released": "2026-08-14",
       "created": 1786722910,
       "context_length": 1024000,
-      "max_output": 235929,
+      "max_output": 65536,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen3.8-27B",
       "modality": "text+image+video->text",
@@ -4967,9 +5012,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.06,
-        "output_per_mtok": 1.96,
-        "cache_read_per_mtok": 0.059
+        "input_per_mtok": 0.04,
+        "output_per_mtok": 1.35,
+        "cache_read_per_mtok": 0.018
       },
       "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
       "canonical_slug": "qwen/qwen3.8-27b-20260814",
@@ -5014,7 +5059,7 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.034,
+        "input_per_mtok": 0.06,
         "output_per_mtok": 1.25,
         "cache_read_per_mtok": 0.0163
       },
@@ -5263,7 +5308,7 @@
       "released": "2026-08-11",
       "created": 1786452751,
       "context_length": 1048576,
-      "max_output": 235929,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
       "modality": "text->text",
@@ -5274,9 +5319,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.025,
-        "output_per_mtok": 0.1,
-        "cache_read_per_mtok": 0.005
+        "input_per_mtok": 0.05,
+        "output_per_mtok": 0.16,
+        "cache_read_per_mtok": 0.01
       },
       "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
       "canonical_slug": "nvidia/nemotron-3.5-lightning-20260807",
@@ -5799,7 +5844,7 @@
       "released": "2026-07-17",
       "created": 1784325956,
       "context_length": 1048576,
-      "max_output": 471859,
+      "max_output": 262144,
       "is_open_weight": true,
       "hugging_face_id": "thinkingmachines/Inkling",
       "modality": "text+image+audio->text",
@@ -5812,9 +5857,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 1.25,
-        "output_per_mtok": 5.0625,
-        "cache_read_per_mtok": 0.2125
+        "input_per_mtok": 1.2,
+        "output_per_mtok": 5.0,
+        "cache_read_per_mtok": 0.27
       },
       "description": "Inkling is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 41B active parameters out of 975B total. It is designed for general-purpose reasoning, coding, agentic and tool-use systems,...",
       "canonical_slug": "thinkingmachines/inkling-20260715",
@@ -7352,9 +7397,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.12,
-        "output_per_mtok": 0.9,
-        "cache_read_per_mtok": 0.108
+        "input_per_mtok": 0.11,
+        "output_per_mtok": 0.824,
+        "cache_read_per_mtok": 0.099
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -7567,9 +7612,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.857,
-        "output_per_mtok": 1.5082,
-        "cache_read_per_mtok": 0.2
+        "input_per_mtok": 0.2891,
+        "output_per_mtok": 1.5579,
+        "cache_read_per_mtok": 0.24
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -7739,9 +7784,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.95,
-        "output_per_mtok": 4.0,
-        "cache_read_per_mtok": 0.16
+        "input_per_mtok": 0.65,
+        "output_per_mtok": 3.41,
+        "cache_read_per_mtok": 0.15
       },
       "description": "Kimi K2.6 is Moonshot AI's next-generation multimodal model, designed for long-horizon coding, coding-driven UI/UX generation, and multi-agent orchestration. It handles complex end-to-end coding tasks across Python, Rust, and Go, and...",
       "canonical_slug": "moonshotai/kimi-k2.6-20260420",
@@ -7870,7 +7915,7 @@
       "pricing": {
         "input_per_mtok": 0.94,
         "output_per_mtok": 2.95,
-        "cache_read_per_mtok": 0.141
+        "cache_read_per_mtok": 0.1701
       },
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "canonical_slug": "z-ai/glm-5.1-20260406",
@@ -7910,9 +7955,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0329,
-        "output_per_mtok": 0.1206,
-        "cache_read_per_mtok": 0.0092
+        "input_per_mtok": 0.0675,
+        "output_per_mtok": 0.2025,
+        "cache_read_per_mtok": 0.0338
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -7953,9 +7998,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0433,
-        "output_per_mtok": 0.159,
-        "cache_read_per_mtok": 0.0117
+        "input_per_mtok": 0.032,
+        "output_per_mtok": 0.117,
+        "cache_read_per_mtok": 0.0086
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -8688,9 +8733,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.083,
-        "output_per_mtok": 0.122,
-        "cache_read_per_mtok": 0.074
+        "input_per_mtok": 0.085,
+        "output_per_mtok": 0.125,
+        "cache_read_per_mtok": 0.0765
       },
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "canonical_slug": "qwen/qwen3.5-9b-20260310",
@@ -9036,7 +9081,7 @@
       "pricing": {
         "input_per_mtok": 0.18,
         "output_per_mtok": 1.5,
-        "cache_read_per_mtok": 0.018
+        "cache_read_per_mtok": 0.045
       },
       "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
       "canonical_slug": "qwen/qwen3.5-27b-20260224",
@@ -10997,50 +11042,6 @@
       ]
     },
     {
-      "id": "openai/gpt-5-image",
-      "name": "GPT-5 Image",
-      "vendor": "OpenAI",
-      "released": "2025-10-14",
-      "created": 1760447986,
-      "context_length": 400000,
-      "max_output": 128000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "modality": "text+image+file->text+image",
-      "input_modalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "image",
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 10.0,
-        "output_per_mtok": 10.0,
-        "cache_read_per_mtok": 1.25
-      },
-      "description": "[GPT-5](https://openrouter.ai/openai/gpt-5) Image combines OpenAI's GPT-5 model with state-of-the-art image generation capabilities. It offers major improvements in reasoning, code quality, and user experience while incorporating GPT Image 1's superior instruction following,...",
-      "canonical_slug": "openai/gpt-5-image",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/openai/gpt-5-image",
-      "types": [
-        "image_gen",
-        "llm"
-      ],
-      "multimodal": true,
-      "tags": [],
-      "type_reasons": [
-        "输出模态含 image",
-        "输出文本，同时具备生成能力（双修模型）",
-        "支持多模态输入：image"
-      ]
-    },
-    {
       "id": "google/gemini-2.5-flash-image",
       "name": "Nano Banana (Gemini 2.5 Flash Image)",
       "vendor": "Google",
@@ -11119,47 +11120,6 @@
       "tags": [
         "open_weight"
       ],
-      "type_reasons": [
-        "输出文本，无专用品类标识",
-        "支持多模态输入：image"
-      ]
-    },
-    {
-      "id": "openai/gpt-5-pro",
-      "name": "GPT-5 Pro",
-      "vendor": "OpenAI",
-      "released": "2025-10-06",
-      "created": 1759776663,
-      "context_length": 400000,
-      "max_output": 128000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "modality": "text+image+file->text",
-      "input_modalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 15.0,
-        "output_per_mtok": 120.0,
-        "cache_read_per_mtok": null
-      },
-      "description": "GPT-5 Pro is OpenAI’s most advanced model, offering major improvements in reasoning, code quality, and user experience. It is optimized for complex tasks that require step-by-step reasoning, instruction following, and...",
-      "canonical_slug": "openai/gpt-5-pro-2025-10-06",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/openai/gpt-5-pro",
-      "types": [
-        "llm"
-      ],
-      "multimodal": true,
-      "tags": [],
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
@@ -11710,7 +11670,7 @@
       "released": "2025-08-07",
       "created": 1754587407,
       "context_length": 400000,
-      "max_output": 128000,
+      "max_output": 360000,
       "is_open_weight": false,
       "hugging_face_id": null,
       "modality": "text+image+file->text",
@@ -11725,7 +11685,7 @@
       "pricing": {
         "input_per_mtok": 0.25,
         "output_per_mtok": 2.0,
-        "cache_read_per_mtok": 0.025
+        "cache_read_per_mtok": 0.03
       },
       "description": "GPT-5 Mini is a compact version of GPT-5, designed to handle lighter-weight reasoning tasks. It provides the same instruction-following and safety-tuning benefits as GPT-5, but with reduced latency and cost....",
       "canonical_slug": "openai/gpt-5-mini-2025-08-07",
@@ -11751,7 +11711,7 @@
       "released": "2025-08-07",
       "created": 1754587402,
       "context_length": 400000,
-      "max_output": 128000,
+      "max_output": 360000,
       "is_open_weight": false,
       "hugging_face_id": null,
       "modality": "text+image+file->text",
@@ -11766,7 +11726,7 @@
       "pricing": {
         "input_per_mtok": 0.05,
         "output_per_mtok": 0.4,
-        "cache_read_per_mtok": 0.005
+        "cache_read_per_mtok": 0.01
       },
       "description": "GPT-5-Nano is the smallest and fastest variant in the GPT-5 system, optimized for developer tools, rapid interactions, and ultra-low latency environments. While limited in reasoning depth compared to its larger...",
       "canonical_slug": "openai/gpt-5-nano-2025-08-07",
@@ -12493,50 +12453,6 @@
       ]
     },
     {
-      "id": "openai/o3-pro",
-      "name": "o3 Pro",
-      "vendor": "OpenAI",
-      "released": "2025-06-10",
-      "created": 1749598352,
-      "context_length": 200000,
-      "max_output": 100000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "modality": "text+image+file->text",
-      "input_modalities": [
-        "text",
-        "file",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 20.0,
-        "output_per_mtok": 80.0,
-        "cache_read_per_mtok": null
-      },
-      "description": "The o-series of models are trained with reinforcement learning to think before they answer and perform complex reasoning. The o3-pro model uses more compute to think harder and provide consistently...",
-      "canonical_slug": "openai/o3-pro-2025-06-10",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/openai/o3-pro",
-      "types": [
-        "llm"
-      ],
-      "multimodal": true,
-      "tags": [
-        "reasoning"
-      ],
-      "type_reasons": [
-        "输出文本，无专用品类标识",
-        "支持多模态输入：image",
-        "标签 reasoning：模型名含「o3-pro」"
-      ]
-    },
-    {
       "id": "google/gemini-2.5-pro-preview",
       "name": "Gemini 2.5 Pro Preview 06-05",
       "vendor": "Google",
@@ -12785,50 +12701,6 @@
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ]
-    },
-    {
-      "id": "openai/o3",
-      "name": "o3",
-      "vendor": "OpenAI",
-      "released": "2025-04-16",
-      "created": 1744823457,
-      "context_length": 200000,
-      "max_output": 100000,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "modality": "text+image+file->text",
-      "input_modalities": [
-        "image",
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 2.0,
-        "output_per_mtok": 8.0,
-        "cache_read_per_mtok": 0.5
-      },
-      "description": "o3 is a well-rounded and powerful model across domains. It sets a new standard for math, science, coding, and visual reasoning tasks. It also excels at technical writing and instruction-following....",
-      "canonical_slug": "openai/o3-2025-04-16",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/openai/o3",
-      "types": [
-        "llm"
-      ],
-      "multimodal": true,
-      "tags": [
-        "reasoning"
-      ],
-      "type_reasons": [
-        "输出文本，无专用品类标识",
-        "支持多模态输入：image",
-        "标签 reasoning：模型名含「o3」"
       ]
     },
     {
@@ -14726,6 +14598,7 @@
       "openrouter/bodybuilder"
     ],
     "variants": [
+      "openai/gpt-6.3-astra:batch",
       "meta/muse-ember-1.1:free",
       "~recursive/flint-latest:free",
       "recursive/flint-v1.1:free",
@@ -14814,17 +14687,12 @@
       "anthropic/claude-opus-4.5:batch",
       "openai/gpt-5.1:batch",
       "anthropic/claude-haiku-4.5:batch",
-      "openai/gpt-5-pro:batch",
-      "openai/gpt-5:batch",
-      "openai/gpt-5-mini:batch",
-      "openai/gpt-5-nano:batch",
       "openai/gpt-oss-120b:batch",
       "openai/gpt-oss-20b:batch",
       "anthropic/claude-opus-4.1:batch",
       "mistralai/codestral-2508:batch",
       "morph/morph-v3-large:batch",
       "morph/morph-v3-fast:batch",
-      "openai/o3:batch",
       "openai/gpt-4.1:batch",
       "openai/gpt-4.1-mini:batch",
       "openai/gpt-4o-mini:batch",

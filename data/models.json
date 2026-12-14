@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T11:59:23+00:00",
+  "updated_at": "2026-12-14T03:42:36+00:00",
   "models": [
     {
       "id": "openai/gpt-6.3-astra",
@@ -624,7 +624,7 @@
       "released": "2026-11-21",
       "created": 1795227585,
       "context_length": 1048576,
-      "max_output": 65536,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "thinkingmachines/Inkling-2-Mini",
       "modality": "text+image->text",
@@ -636,9 +636,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.06,
-        "output_per_mtok": 0.24,
-        "cache_read_per_mtok": 0.012
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.015
       },
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
       "canonical_slug": "thinkingmachines/inkling-2-mini-20261120",
@@ -2131,7 +2131,7 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.253,
+        "input_per_mtok": 0.23,
         "output_per_mtok": 8.1,
         "cache_read_per_mtok": 0.18
       },
@@ -2222,9 +2222,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.003
+        "input_per_mtok": 0.3,
+        "output_per_mtok": 1.2,
+        "cache_read_per_mtok": 0.006
       },
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
@@ -2339,7 +2339,7 @@
       "released": "2026-10-16",
       "created": 1792160499,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 131072,
       "is_open_weight": true,
       "hugging_face_id": "reflection/Beam-1.0-501B-A23B",
       "modality": "text->text",
@@ -2350,9 +2350,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.3,
+        "input_per_mtok": 0.25,
         "output_per_mtok": 1.0,
-        "cache_read_per_mtok": 0.04
+        "cache_read_per_mtok": 0.05
       },
       "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
       "canonical_slug": "reflection/beam-1.0-501b-a23b-20261016",
@@ -4999,7 +4999,7 @@
       "released": "2026-08-14",
       "created": 1786722910,
       "context_length": 1024000,
-      "max_output": 235929,
+      "max_output": 900000,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen3.8-27B",
       "modality": "text+image+video->text",
@@ -5012,9 +5012,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.06,
-        "output_per_mtok": 1.96,
-        "cache_read_per_mtok": 0.059
+        "input_per_mtok": 0.45,
+        "output_per_mtok": 3.0,
+        "cache_read_per_mtok": 0.1
       },
       "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
       "canonical_slug": "qwen/qwen3.8-27b-20260814",
@@ -5319,9 +5319,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.05,
-        "output_per_mtok": 0.16,
-        "cache_read_per_mtok": 0.01
+        "input_per_mtok": 0.02,
+        "output_per_mtok": 0.09,
+        "cache_read_per_mtok": 0.005
       },
       "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
       "canonical_slug": "nvidia/nemotron-3.5-lightning-20260807",
@@ -5434,7 +5434,7 @@
       "released": "2026-08-09",
       "created": 1786302394,
       "context_length": 131072,
-      "max_output": 16384,
+      "max_output": 117964,
       "is_open_weight": true,
       "hugging_face_id": "meta-models/Muse-Glimmer-30B",
       "modality": "text+image->text",
@@ -5446,9 +5446,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.3,
-        "output_per_mtok": 1.2,
-        "cache_read_per_mtok": 0.04
+        "input_per_mtok": 0.13,
+        "output_per_mtok": 0.9,
+        "cache_read_per_mtok": 0.02
       },
       "description": "Muse Glimmer 30B is a dense, open-weight multimodal model from Meta Superintelligence Labs, distilled from Muse Spark and optimized for autonomous agents on consumer hardware. It is suited for long-horizon...",
       "canonical_slug": "meta/muse-glimmer-30b-20260810",
@@ -7427,7 +7427,7 @@
       "released": "2026-04-27",
       "created": 1777255064,
       "context_length": 262144,
-      "max_output": 65536,
+      "max_output": 81920,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen3.6-27B",
       "modality": "text+image+video->text",
@@ -7440,9 +7440,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.249,
-        "output_per_mtok": 2.43,
-        "cache_read_per_mtok": 0.0946
+        "input_per_mtok": 0.32,
+        "output_per_mtok": 3.2,
+        "cache_read_per_mtok": null
       },
       "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
       "canonical_slug": "qwen/qwen3.6-27b-20260422",
@@ -9464,7 +9464,7 @@
       "released": "2026-02-16",
       "created": 1771223018,
       "context_length": 262144,
-      "max_output": 81920,
+      "max_output": 64000,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen3.5-397B-A17B",
       "modality": "text+image+video->text",
@@ -9477,9 +9477,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.45,
-        "output_per_mtok": 3.0,
-        "cache_read_per_mtok": 0.22
+        "input_per_mtok": 0.6,
+        "output_per_mtok": 3.6,
+        "cache_read_per_mtok": 0.12
       },
       "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers...",
       "canonical_slug": "qwen/qwen3.5-397b-a17b-20260216",
@@ -9986,9 +9986,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.4,
-        "output_per_mtok": 1.75,
-        "cache_read_per_mtok": 0.08
+        "input_per_mtok": 0.6,
+        "output_per_mtok": 2.2,
+        "cache_read_per_mtok": 0.11
       },
       "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while...",
       "canonical_slug": "z-ai/glm-4.7-20251222",

@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T03:42:08+00:00",
+  "updated_at": "2026-12-14T20:30:29+00:00",
   "sources": {
     "OpenAI::rss::https://openai.com/news/rss.xml": {
       "company": "OpenAI",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "checked_at": "2026-12-14T03:41:07+00:00",
+      "checked_at": "2026-12-14T20:29:38+00:00",
       "items": {
         "b8403734b9e4d76e": {
           "title": "Strengthening NATO and allied cyber defenses with AI",
@@ -426,6 +426,24 @@
           "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
           "date": "2026-12-11",
           "published_at": "2026-12-11T00:00:00+00:00"
+        },
+        "fa9d115c8fd0196a": {
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T20:00:00+00:00"
+        },
+        "f7e3bd11af5cad5f": {
+          "title": "Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T18:00:00+00:00"
+        },
+        "6c6e849d7ea71c29": {
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T00:00:00+00:00"
         }
       }
     },
@@ -433,7 +451,7 @@
       "company": "Alibaba Qwen",
       "type": "rss",
       "url": "https://qwenlm.github.io/blog/index.xml",
-      "checked_at": "2026-12-14T03:41:15+00:00",
+      "checked_at": "2026-12-14T20:29:46+00:00",
       "items": {
         "5cb4f6bea2a29d52": {
           "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
@@ -621,7 +639,7 @@
       "company": "Hugging Face (Transformers)",
       "type": "github_releases",
       "url": "https://github.com/huggingface/transformers/releases.atom",
-      "checked_at": "2026-12-14T03:41:33+00:00",
+      "checked_at": "2026-12-14T20:30:02+00:00",
       "items": {
         "5697744b8031b154": {
           "title": "Release v5.23.0",
@@ -726,7 +744,7 @@
       "company": "Ollama",
       "type": "github_releases",
       "url": "https://github.com/ollama/ollama/releases.atom",
-      "checked_at": "2026-12-14T03:41:35+00:00",
+      "checked_at": "2026-12-14T20:30:04+00:00",
       "items": {
         "4637a93f9cf25386": {
           "title": "v0.40.17",
@@ -873,6 +891,12 @@
           "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
           "date": "2026-12-08",
           "published_at": "2026-12-08T04:56:11+00:00"
+        },
+        "bb91caa4c2a2a107": {
+          "title": "v0.40.23-rc0",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T19:57:38+00:00"
         }
       }
     },
@@ -880,7 +904,7 @@
       "company": "Anthropic",
       "type": "web",
       "url": "https://www.anthropic.com/news",
-      "checked_at": "2026-12-14T03:41:37+00:00",
+      "checked_at": "2026-12-14T20:30:06+00:00",
       "items": {
         "edbc45ff0bcbb723": {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -1101,7 +1125,7 @@
       "company": "DeepSeek",
       "type": "web",
       "url": "https://api-docs.deepseek.com/updates",
-      "checked_at": "2026-12-14T03:41:41+00:00",
+      "checked_at": "2026-12-14T20:30:09+00:00",
       "items": {
         "395764be1390d155": {
           "title": "Click here to view the guide",
@@ -1322,6 +1346,12 @@
           "url": "https://api-docs.deepseek.com/news/news0725/",
           "date": null,
           "published_at": ""
+        },
+        "47301eed3b31b852": {
+          "title": "DeepSeek-V4.1-Flash-1214 Update",
+          "url": "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update",
+          "date": "2026-12-14",
+          "published_at": "2026-12-14"
         }
       }
     },
@@ -1329,7 +1359,7 @@
       "company": "OpenAI",
       "type": "web",
       "url": "https://openai.com/index/",
-      "checked_at": "2026-12-14T03:41:09+00:00",
+      "checked_at": "2026-12-14T20:29:39+00:00",
       "items": {
         "3d396a13cd5a10b6": {
           "title": "Foundation (opens in a new window)",
@@ -1564,6 +1594,12 @@
           "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
           "date": null,
           "published_at": ""
+        },
+        "c3ee56c32946358b": {
+          "title": "Meet Skydive Product Dec 14, 2026",
+          "url": "https://openai.com/index/meet-skydive/",
+          "date": null,
+          "published_at": ""
         }
       }
     },
@@ -1571,7 +1607,7 @@
       "company": "Google DeepMind",
       "type": "rss",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked_at": "2026-12-14T03:41:11+00:00",
+      "checked_at": "2026-12-14T20:29:41+00:00",
       "items": {
         "b2b7e14225b71300": {
           "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -1783,7 +1819,7 @@
       "company": "Google AI",
       "type": "rss",
       "url": "https://blog.google/technology/ai/rss/",
-      "checked_at": "2026-12-14T03:41:13+00:00",
+      "checked_at": "2026-12-14T20:29:44+00:00",
       "items": {
         "c8f8256405cbd725": {
           "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -1965,7 +2001,7 @@
       "company": "Zhipu AI",
       "type": "web",
       "url": "https://docs.bigmodel.cn/cn/update",
-      "checked_at": "2026-12-14T03:41:46+00:00",
+      "checked_at": "2026-12-14T20:30:14+00:00",
       "items": {
         "c4b1ea89c7b446bf": {
           "title": "Managed Agents (Beta)",
@@ -2009,7 +2045,7 @@
       "company": "Moonshot AI",
       "type": "web",
       "url": "https://www.moonshot.cn/news",
-      "checked_at": "2026-12-14T03:41:49+00:00",
+      "checked_at": "2026-12-14T20:30:18+00:00",
       "items": {
         "fafc19fd9ecd35a7": {
           "title": "Kimi K3.1 Pro",
@@ -2047,7 +2083,7 @@
       "company": "MiniMax",
       "type": "web",
       "url": "https://www.minimaxi.com/news",
-      "checked_at": "2026-12-14T03:41:54+00:00",
+      "checked_at": "2026-12-14T20:30:23+00:00",
       "items": {
         "52abff887ce65983": {
           "title": "MiniMax M3.1 Flash NEW",
@@ -2085,7 +2121,7 @@
       "company": "Baidu ERNIE",
       "type": "web",
       "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/",
-      "checked_at": "2026-12-14T03:42:01+00:00",
+      "checked_at": "2026-12-14T20:30:27+00:00",
       "items": {
         "25af7eb4fb5ce904": {
           "title": "云数据库 DocDB for MongoDB",
@@ -2117,7 +2153,7 @@
       "company": "xAI",
       "type": "web",
       "url": "https://x.ai/news",
-      "checked_at": "2026-12-14T03:41:43+00:00",
+      "checked_at": "2026-12-14T20:30:12+00:00",
       "items": {
         "15fc6f391b70a785": {
           "title": "Grok svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors...",

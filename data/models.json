@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T20:30:53+00:00",
+  "updated_at": "2026-12-15T18:39:49+00:00",
   "models": [
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
@@ -2256,7 +2256,7 @@
       "released": "2026-10-17",
       "created": 1792225624,
       "context_length": 1048576,
-      "max_output": 384000,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "modality": "text+image->text",
@@ -2268,9 +2268,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.026,
-        "output_per_mtok": 0.26,
-        "cache_read_per_mtok": 0.0013
+        "input_per_mtok": 0.036,
+        "output_per_mtok": 0.5,
+        "cache_read_per_mtok": 0.01
       },
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
@@ -2385,7 +2385,7 @@
       "released": "2026-10-16",
       "created": 1792160499,
       "context_length": 1048576,
-      "max_output": 131072,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "reflection/Beam-1.0-501B-A23B",
       "modality": "text->text",
@@ -2396,9 +2396,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.25,
+        "input_per_mtok": 0.3,
         "output_per_mtok": 1.0,
-        "cache_read_per_mtok": 0.05
+        "cache_read_per_mtok": 0.04
       },
       "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
       "canonical_slug": "reflection/beam-1.0-501b-a23b-20261016",
@@ -2938,9 +2938,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.3,
-        "output_per_mtok": 0.9,
-        "cache_read_per_mtok": 0.06
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.225,
+        "cache_read_per_mtok": 0.015
       },
       "description": "Ling 3.1 Flash is a hybrid reasoning mixture-of-experts model from inclusionAI, with 25B active parameters out of 560B total.",
       "canonical_slug": "inclusionai/ling-3.1-flash-20261002",
@@ -4185,49 +4185,6 @@
         "支持多模态输入：image",
         "标签 agentic：命中「agent」",
         "标签 long_context：上下文 1,000,000"
-      ]
-    },
-    {
-      "id": "inclusionai/ling-3.0-flash-vl",
-      "name": "Ling 3.0 Flash VL",
-      "vendor": "InclusionAI",
-      "released": "2026-09-10",
-      "created": 1789056114,
-      "context_length": 131072,
-      "max_output": 32768,
-      "is_open_weight": true,
-      "hugging_face_id": "inclusionAI/Ling-3.0-flash-VL",
-      "modality": "text+image+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 0.06,
-        "output_per_mtok": 0.18,
-        "cache_read_per_mtok": 0.012
-      },
-      "description": "Ling 3.0 Flash VL builds on Ling 3.0 Flash (124B total / 5.5B active MoE from InclusionAI), further strengthening its language capabilities while adding native visual perception and advanced visual...",
-      "canonical_slug": "inclusionai/ling-3.0-flash-vl-20260910",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/inclusionai/ling-3.0-flash-vl",
-      "types": [
-        "llm"
-      ],
-      "multimodal": true,
-      "tags": [
-        "open_weight"
-      ],
-      "type_reasons": [
-        "输出文本，无专用品类标识",
-        "支持多模态输入：image/video"
       ]
     },
     {
@@ -6853,7 +6810,7 @@
       "released": "2026-06-04",
       "created": 1780551208,
       "context_length": 262144,
-      "max_output": 235929,
+      "max_output": 16384,
       "is_open_weight": true,
       "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
       "modality": "text->text",
@@ -6864,9 +6821,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.3,
-        "output_per_mtok": 1.2,
-        "cache_read_per_mtok": 0.06
+        "input_per_mtok": 0.5,
+        "output_per_mtok": 2.2,
+        "cache_read_per_mtok": 0.1
       },
       "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
       "canonical_slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
@@ -7443,9 +7400,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.117,
-        "output_per_mtok": 0.878,
-        "cache_read_per_mtok": 0.105
+        "input_per_mtok": 0.111,
+        "output_per_mtok": 0.835,
+        "cache_read_per_mtok": 0.1
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -7658,9 +7615,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.7622,
-        "output_per_mtok": 1.5625,
-        "cache_read_per_mtok": 0.29
+        "input_per_mtok": 0.7758,
+        "output_per_mtok": 1.5863,
+        "cache_read_per_mtok": 0.2
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -8001,9 +7958,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0765,
-        "output_per_mtok": 0.2295,
-        "cache_read_per_mtok": 0.0382
+        "input_per_mtok": 0.09,
+        "output_per_mtok": 0.27,
+        "cache_read_per_mtok": 0.045
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -10032,9 +9989,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.6,
-        "output_per_mtok": 2.2,
-        "cache_read_per_mtok": 0.11
+        "input_per_mtok": 0.4,
+        "output_per_mtok": 1.75,
+        "cache_read_per_mtok": 0.08
       },
       "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while...",
       "canonical_slug": "z-ai/glm-4.7-20251222",
@@ -14644,6 +14601,7 @@
       "openrouter/bodybuilder"
     ],
     "variants": [
+      "deepseek/deepseek-v4.1-flash-1214:batch",
       "openai/gpt-6.3-astra:batch",
       "meta/muse-ember-1.1:free",
       "~recursive/flint-latest:free",

@@ -18,6 +18,7 @@ import {
 import { buildHref, parseQuery } from "../lib/query";
 import VendorPicker from "../components/VendorPicker";
 import SavedVendorTags from "../components/SavedVendorTags";
+import ScrollableTable from "../components/ScrollableTable";
 
 export const dynamic = "force-dynamic";
 
@@ -316,7 +317,7 @@ export default async function HomePage({ searchParams }) {
         </div>
       ) : (
         <>
-          <div className="table-wrap">
+          <ScrollableTable>
             <table className="models">
             <thead>
               <tr>
@@ -422,7 +423,7 @@ export default async function HomePage({ searchParams }) {
               ))}
             </tbody>
           </table>
-          </div>
+          </ScrollableTable>
           <Pager current={current} page={page} pages={pages} from={from} to={to} total={total} />
         </>
       )}

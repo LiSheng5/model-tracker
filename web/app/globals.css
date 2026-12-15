@@ -314,6 +314,22 @@ a:hover {
   margin-bottom: 40px;
 }
 
+/* 可横滑表格的外壳：margin 从 .table-wrap 挪上来，让绝对定位的滑块能贴着表格上下边 */
+.table-shell {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.table-shell > .table-wrap {
+  margin-bottom: 0;
+}
+
+/* 横滑提示默认不显示，只在 ≤720px 且表格溢出时由响应式段打开 */
+.scroll-rail,
+.scroll-fade {
+  display: none;
+}
+
 table.models {
   width: 100%;
   border-collapse: collapse;
@@ -903,6 +919,89 @@ table.models tbody tr:last-child td {
   table.models th,
   table.models td {
     padding: 8px 8px;
+  }
+
+  /* 可横滑表格：顶/底细滑块管位置，右侧渐隐 + 箭头管「还有内容」，滑到最右淡出 */
+  .table-shell.is-scrollable .scroll-rail {
+    display: block;
+    position: absolute;
+    left: 8px;
+    right: 8px;
+    height: 3px;
+    z-index: 2;
+    pointer-events: none;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  .table-shell.is-scrollable .scroll-rail-top {
+    top: 0;
+  }
+
+  .table-shell.is-scrollable .scroll-rail-bottom {
+    bottom: 0;
+  }
+
+  .scroll-thumb {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    border-radius: inherit;
+    background: var(--accent);
+    opacity: 0.85;
+  }
+
+  .table-shell.is-scrollable .scroll-fade {
+    display: block;
+    position: absolute;
+    top: 1px;
+    right: 1px;
+    bottom: 1px;
+    width: 52px;
+    z-index: 1;
+    pointer-events: none;
+    border-radius: 0 5px 5px 0;
+    background: linear-gradient(to left, var(--bg-1) 25%, transparent);
+    transition: opacity 0.18s ease;
+  }
+
+  .table-shell.is-scrollable.at-end .scroll-fade {
+    opacity: 0;
+  }
+
+  /* 渐变层和整张表一样高，箭头用 sticky 停在视口中间，长表格滚下去也一直看得见 */
+  .scroll-cue {
+    display: grid;
+    place-items: center;
+    position: sticky;
+    top: 45vh;
+    width: 20px;
+    height: 20px;
+    margin: 8px 6px 0 auto;
+    border-radius: 999px;
+    color: var(--accent);
+    background: var(--bg-2);
+    border: 1px solid var(--border-strong);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  }
+
+  .scroll-cue svg {
+    animation: scroll-cue-nudge 1.2s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes scroll-cue-nudge {
+  from {
+    transform: translateX(-1.5px);
+  }
+  to {
+    transform: translateX(1.5px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-cue svg {
+    animation: none;
   }
 }
 

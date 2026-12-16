@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T09:09:43+00:00",
+  "updated_at": "2026-12-16T20:52:04+00:00",
   "models": [
     {
       "id": "google/lyria-4",
@@ -66,8 +66,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 4.0,
-        "output_per_mtok": 22.0,
+        "input_per_mtok": 3.2,
+        "output_per_mtok": 17.6,
         "cache_read_per_mtok": null
       },
       "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
@@ -137,7 +137,7 @@
       "released": "2026-12-14",
       "created": 1797250980,
       "context_length": 1048576,
-      "max_output": 393216,
+      "max_output": 131072,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "modality": "text+image->text",
@@ -149,9 +149,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.3,
-        "output_per_mtok": 1.2,
-        "cache_read_per_mtok": 0.006
+        "input_per_mtok": 0.035,
+        "output_per_mtok": 0.22,
+        "cache_read_per_mtok": 0.001
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -2398,9 +2398,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -5414,9 +5414,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 1.32,
-        "output_per_mtok": 3.96,
-        "cache_read_per_mtok": 0.044
+        "input_per_mtok": 0.66,
+        "output_per_mtok": 1.98,
+        "cache_read_per_mtok": 0.022
       },
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
@@ -6091,7 +6091,7 @@
         "output_per_mtok": 0.0,
         "cache_read_per_mtok": null
       },
-      "description": "The experimental version of our Auto Router where we test new improvements. Use it to get the latest and greatest version of our general purpose auto router, but expect beta...",
+      "description": "The experimental version of our Auto Router where we test new improvements. Each request bills at the routed model's rate (API pricing shows -1). Use it to get the latest...",
       "canonical_slug": "openrouter/auto-beta",
       "is_variant": false,
       "is_floating_alias": false,
@@ -6871,7 +6871,7 @@
         "output_per_mtok": 0.0,
         "cache_read_per_mtok": null
       },
-      "description": "Fusion turns your prompt into a small multi-model deliberation. A panel of expert models (see below) analyzes your prompt in parallel with web search and web fetch enabled, then a...",
+      "description": "Fusion turns your prompt into a small multi-model deliberation. Each request bills at the rates of the models it calls (API pricing shows -1). A panel of expert models (see...",
       "canonical_slug": "openrouter/fusion",
       "is_variant": false,
       "is_floating_alias": false,
@@ -7790,9 +7790,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.8882,
-        "output_per_mtok": 1.5082,
-        "cache_read_per_mtok": 0.2
+        "input_per_mtok": 0.7235,
+        "output_per_mtok": 1.524,
+        "cache_read_per_mtok": 0.21
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -7922,7 +7922,7 @@
         "output_per_mtok": 0.0,
         "cache_read_per_mtok": null
       },
-      "description": "The Pareto Router maintains a tiered shortlist of strong coding models, ranked by [Artificial Analysis](https://artificialanalysis.ai/) coding percentiles. Set min_coding_score between 0 and 1 on the [pareto-router plugin](https://openrouter.ai/docs/guides/routing/routers/pareto-router#the-min_coding_score-parameter) to control how...",
+      "description": "The Pareto Router maintains a tiered shortlist of strong coding models, ranked by [Artificial Analysis](https://artificialanalysis.ai/) coding percentiles. Each request bills at the routed model's rate (API pricing shows -1). Set...",
       "canonical_slug": "openrouter/pareto-code",
       "is_variant": false,
       "is_floating_alias": false,
@@ -8051,9 +8051,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 1.4,
-        "output_per_mtok": 4.4,
-        "cache_read_per_mtok": 0.26
+        "input_per_mtok": 0.9394,
+        "output_per_mtok": 2.9524,
+        "cache_read_per_mtok": 0.1745
       },
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "canonical_slug": "z-ai/glm-5.1-20260406",
@@ -8133,9 +8133,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.09,
-        "output_per_mtok": 0.27,
-        "cache_read_per_mtok": 0.045
+        "input_per_mtok": 0.0765,
+        "output_per_mtok": 0.2295,
+        "cache_read_per_mtok": 0.0382
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -9158,7 +9158,7 @@
       "released": "2026-02-25",
       "created": 1772053822,
       "context_length": 262144,
-      "max_output": 235929,
+      "max_output": 131072,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen3.5-35B-A3B",
       "modality": "text+image+video->text",
@@ -9171,9 +9171,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 1.0,
-        "cache_read_per_mtok": 0.05
+        "input_per_mtok": 0.065,
+        "output_per_mtok": 0.75,
+        "cache_read_per_mtok": 0.0325
       },
       "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall...",
       "canonical_slug": "qwen/qwen3.5-35b-a3b-20260224",
@@ -11514,7 +11514,7 @@
       "released": "2025-09-23",
       "created": 1758668687,
       "context_length": 262144,
-      "max_output": 16384,
+      "max_output": 32768,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen3-VL-235B-A22B-Instruct",
       "modality": "text+image->text",
@@ -11526,9 +11526,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.2,
-        "output_per_mtok": 0.88,
-        "cache_read_per_mtok": 0.11
+        "input_per_mtok": 0.21,
+        "output_per_mtok": 1.9,
+        "cache_read_per_mtok": 0.1
       },
       "description": "Qwen3-VL-235B-A22B Instruct is an open-weight multimodal model that unifies strong text generation with visual understanding across images and video. The Instruct model targets general vision-language use (VQA, document parsing, chart/table...",
       "canonical_slug": "qwen/qwen3-vl-235b-a22b-instruct",
@@ -11643,7 +11643,7 @@
       "released": "2025-09-11",
       "created": 1757612213,
       "context_length": 262144,
-      "max_output": 16384,
+      "max_output": 235929,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
       "modality": "text->text",
@@ -11654,9 +11654,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.09,
+        "input_per_mtok": 0.1,
         "output_per_mtok": 1.1,
-        "cache_read_per_mtok": null
+        "cache_read_per_mtok": 0.07
       },
       "description": "Qwen3-Next-80B-A3B-Instruct is an instruction-tuned chat model in the Qwen3-Next series optimized for fast, stable responses without “thinking” traces. It targets complex tasks across reasoning, code generation, knowledge QA, and multilingual...",
       "canonical_slug": "qwen/qwen3-next-80b-a3b-instruct-2509",

@@ -1,7 +1,135 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T18:39:49+00:00",
+  "updated_at": "2026-12-16T09:09:43+00:00",
   "models": [
+    {
+      "id": "google/lyria-4",
+      "name": "Lyria 4",
+      "vendor": "Google",
+      "released": "2026-12-15",
+      "created": 1797376078,
+      "context_length": 1048576,
+      "max_output": 65536,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text+audio->text+audio",
+      "input_modalities": [
+        "text",
+        "audio"
+      ],
+      "output_modalities": [
+        "text",
+        "audio"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.0,
+        "output_per_mtok": 0.0,
+        "cache_read_per_mtok": null
+      },
+      "description": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...",
+      "canonical_slug": "google/lyria-4-20261215",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/google/lyria-4",
+      "types": [
+        "speech"
+      ],
+      "multimodal": true,
+      "tags": [
+        "long_context"
+      ],
+      "type_reasons": [
+        "输出模态含 audio",
+        "输出文本，但模型名表明是专用生成/识别模型，不归入语言模型",
+        "支持多模态输入：audio",
+        "标签 long_context：上下文 1,048,576"
+      ]
+    },
+    {
+      "id": "juice/juice-1",
+      "name": "Juice 1",
+      "vendor": "Juice",
+      "released": "2026-12-15",
+      "created": 1797368414,
+      "context_length": 32000,
+      "max_output": 28800,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 4.0,
+        "output_per_mtok": 22.0,
+        "cache_read_per_mtok": null
+      },
+      "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
+      "canonical_slug": "juice/juice-1-20261215",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/juice/juice-1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image"
+      ]
+    },
+    {
+      "id": "qwen/qwen3.8-flash-next",
+      "name": "Qwen3.8 Flash Next",
+      "vendor": "Alibaba Qwen",
+      "released": "2026-12-15",
+      "created": 1797366751,
+      "context_length": 262144,
+      "max_output": 32768,
+      "is_open_weight": true,
+      "hugging_face_id": "Qwen/Qwen3.8-Flash-Next",
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.5,
+        "cache_read_per_mtok": 0.03
+      },
+      "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...",
+      "canonical_slug": "qwen/qwen3.8-flash-next-20260826",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/qwen/qwen3.8-flash-next",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image/video"
+      ]
+    },
     {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
@@ -21,9 +149,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.003
+        "input_per_mtok": 0.3,
+        "output_per_mtok": 1.2,
+        "cache_read_per_mtok": 0.006
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -135,6 +263,54 @@
         "输出模态含 image",
         "输出文本，但模型名表明是专用生成/识别模型，不归入语言模型",
         "支持多模态输入：image"
+      ]
+    },
+    {
+      "id": "meta/muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "vendor": "Meta",
+      "released": "2026-12-08",
+      "created": 1796741635,
+      "context_length": 1048576,
+      "max_output": 943718,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text+image+file+audio+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.07,
+        "output_per_mtok": 0.35,
+        "cache_read_per_mtok": 0.002
+      },
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+      "canonical_slug": "meta/muse-ember-1.1-20261208",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/meta/muse-ember-1.1",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "agentic",
+        "long_context"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：audio/image/video",
+        "标签 agentic：命中「agent」",
+        "标签 long_context：上下文 1,048,576"
       ]
     },
     {
@@ -417,7 +593,7 @@
       "released": "2026-11-30",
       "created": 1796019325,
       "context_length": 1048576,
-      "max_output": 64000,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "stepfun-ai/Step-5",
       "modality": "text+image+video->text",
@@ -559,9 +735,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.01,
-        "output_per_mtok": 0.04,
-        "cache_read_per_mtok": 0.001
+        "input_per_mtok": 0.03,
+        "output_per_mtok": 0.12,
+        "cache_read_per_mtok": 0.003
       },
       "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is a step...",
       "canonical_slug": "upstage/solar-mini-4-5-20261125",
@@ -1393,8 +1569,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.3,
-        "output_per_mtok": 1.0,
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.5,
         "cache_read_per_mtok": 0.03
       },
       "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
@@ -1471,7 +1647,7 @@
       "released": "2026-11-09",
       "created": 1794247648,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 524288,
       "is_open_weight": false,
       "hugging_face_id": null,
       "modality": "text+image+file+audio+video->text",
@@ -2222,9 +2398,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.3,
-        "cache_read_per_mtok": 0.0075
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cache_read_per_mtok": 0.015
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -2268,9 +2444,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.036,
-        "output_per_mtok": 0.5,
-        "cache_read_per_mtok": 0.01
+        "input_per_mtok": 0.045,
+        "output_per_mtok": 0.25,
+        "cache_read_per_mtok": 0.0025
       },
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
@@ -4601,8 +4777,8 @@
       "created": 1787773060,
       "context_length": 1000000,
       "max_output": 131072,
-      "is_open_weight": true,
-      "hugging_face_id": "Qwen/Qwen3.8-Flash-Next",
+      "is_open_weight": false,
+      "hugging_face_id": null,
       "modality": "text+image+video->text",
       "input_modalities": [
         "text",
@@ -4630,8 +4806,7 @@
       "multimodal": true,
       "tags": [
         "agentic",
-        "long_context",
-        "open_weight"
+        "long_context"
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
@@ -5239,9 +5414,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.55,
-        "output_per_mtok": 2.0,
-        "cache_read_per_mtok": 0.3
+        "input_per_mtok": 1.32,
+        "output_per_mtok": 3.96,
+        "cache_read_per_mtok": 0.044
       },
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
@@ -7400,9 +7575,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.111,
-        "output_per_mtok": 0.835,
-        "cache_read_per_mtok": 0.1
+        "input_per_mtok": 0.12,
+        "output_per_mtok": 0.9,
+        "cache_read_per_mtok": 0.108
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -7615,8 +7790,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.7758,
-        "output_per_mtok": 1.5863,
+        "input_per_mtok": 0.8882,
+        "output_per_mtok": 1.5082,
         "cache_read_per_mtok": 0.2
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
@@ -8736,9 +8911,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.085,
-        "output_per_mtok": 0.125,
-        "cache_read_per_mtok": 0.0765
+        "input_per_mtok": 0.074,
+        "output_per_mtok": 0.108,
+        "cache_read_per_mtok": 0.066
       },
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "canonical_slug": "qwen/qwen3.5-9b-20260310",
@@ -8983,7 +9158,7 @@
       "released": "2026-02-25",
       "created": 1772053822,
       "context_length": 262144,
-      "max_output": 81920,
+      "max_output": 235929,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen3.5-35B-A3B",
       "modality": "text+image+video->text",
@@ -8996,7 +9171,7 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.14,
+        "input_per_mtok": 0.15,
         "output_per_mtok": 1.0,
         "cache_read_per_mtok": 0.05
       },
@@ -13627,7 +13802,7 @@
       "released": "2024-12-26",
       "created": 1735241320,
       "context_length": 163840,
-      "max_output": 16384,
+      "max_output": 16000,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V3",
       "modality": "text->text",
@@ -13638,8 +13813,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.32,
-        "output_per_mtok": 0.89,
+        "input_per_mtok": 0.2574,
+        "output_per_mtok": 1.0287,
         "cache_read_per_mtok": null
       },
       "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",
@@ -14601,9 +14776,9 @@
       "openrouter/bodybuilder"
     ],
     "variants": [
+      "scaledown/toolcall-fast:free",
       "deepseek/deepseek-v4.1-flash-1214:batch",
       "openai/gpt-6.3-astra:batch",
-      "meta/muse-ember-1.1:free",
       "~recursive/flint-latest:free",
       "recursive/flint-v1.1:free",
       "scaledown/toolcall:free",

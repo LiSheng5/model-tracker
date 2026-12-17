@@ -335,7 +335,8 @@ table.models th {
   text-transform: uppercase;
   letter-spacing: 0.05em;
   text-align: left;
-  padding: 9px 12px;
+  /* 左右 10px（原 12px）：省出来的宽度让「模型」列能放下更长的 model id，不换行 */
+  padding: 9px 10px;
   border-bottom: 1px solid var(--border);
   white-space: nowrap;
 }
@@ -348,7 +349,7 @@ table.models td.num {
 }
 
 table.models td {
-  padding: 10px 12px;
+  padding: 10px 10px;
   border-bottom: 1px solid var(--border);
   vertical-align: top;
 }
@@ -369,6 +370,8 @@ table.models tbody tr:last-child td {
 .model-id {
   font-family: var(--mono);
   font-size: 11px;
+  /* 轻微收紧字距：30~35 字符的 id 在模型列里能单行放下，整行高度才一致 */
+  letter-spacing: -0.02em;
   color: var(--fg-3);
   margin-top: 2px;
 }

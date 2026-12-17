@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T20:52:04+00:00",
+  "updated_at": "2026-12-17T04:54:57+00:00",
   "models": [
     {
       "id": "google/lyria-4",
@@ -137,7 +137,7 @@
       "released": "2026-12-14",
       "created": 1797250980,
       "context_length": 1048576,
-      "max_output": 131072,
+      "max_output": 393216,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "modality": "text+image->text",
@@ -149,9 +149,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.035,
-        "output_per_mtok": 0.22,
-        "cache_read_per_mtok": 0.001
+        "input_per_mtok": 0.034,
+        "output_per_mtok": 0.46,
+        "cache_read_per_mtok": 0.009
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -2398,9 +2398,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.3,
-        "cache_read_per_mtok": 0.0075
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cache_read_per_mtok": 0.015
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -2572,7 +2572,7 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.3,
+        "input_per_mtok": 0.26,
         "output_per_mtok": 1.0,
         "cache_read_per_mtok": 0.04
       },
@@ -6985,7 +6985,7 @@
       "released": "2026-06-04",
       "created": 1780551208,
       "context_length": 262144,
-      "max_output": 16384,
+      "max_output": 235929,
       "is_open_weight": true,
       "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
       "modality": "text->text",
@@ -6996,9 +6996,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.5,
-        "output_per_mtok": 2.2,
-        "cache_read_per_mtok": 0.1
+        "input_per_mtok": 0.3,
+        "output_per_mtok": 1.2,
+        "cache_read_per_mtok": 0.06
       },
       "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
       "canonical_slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
@@ -7575,9 +7575,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.12,
-        "output_per_mtok": 0.9,
-        "cache_read_per_mtok": 0.108
+        "input_per_mtok": 0.117,
+        "output_per_mtok": 0.878,
+        "cache_read_per_mtok": 0.105
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -7790,9 +7790,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.7235,
-        "output_per_mtok": 1.524,
-        "cache_read_per_mtok": 0.21
+        "input_per_mtok": 0.8882,
+        "output_per_mtok": 1.5082,
+        "cache_read_per_mtok": 0.2
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -8051,9 +8051,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.9394,
-        "output_per_mtok": 2.9524,
-        "cache_read_per_mtok": 0.1745
+        "input_per_mtok": 1.4,
+        "output_per_mtok": 4.4,
+        "cache_read_per_mtok": 0.26
       },
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "canonical_slug": "z-ai/glm-5.1-20260406",
@@ -8911,9 +8911,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.074,
-        "output_per_mtok": 0.108,
-        "cache_read_per_mtok": 0.066
+        "input_per_mtok": 0.077,
+        "output_per_mtok": 0.113,
+        "cache_read_per_mtok": 0.069
       },
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "canonical_slug": "qwen/qwen3.5-9b-20260310",
@@ -9642,7 +9642,7 @@
       "released": "2026-02-16",
       "created": 1771223018,
       "context_length": 262144,
-      "max_output": 64000,
+      "max_output": 81920,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen3.5-397B-A17B",
       "modality": "text+image+video->text",
@@ -9655,9 +9655,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.6,
-        "output_per_mtok": 3.6,
-        "cache_read_per_mtok": 0.12
+        "input_per_mtok": 0.45,
+        "output_per_mtok": 3.0,
+        "cache_read_per_mtok": 0.22
       },
       "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers...",
       "canonical_slug": "qwen/qwen3.5-397b-a17b-20260216",

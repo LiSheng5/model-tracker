@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T04:54:57+00:00",
+  "updated_at": "2026-12-17T14:55:54+00:00",
   "models": [
     {
       "id": "google/lyria-4",
@@ -85,49 +85,6 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ]
-    },
-    {
-      "id": "qwen/qwen3.8-flash-next",
-      "name": "Qwen3.8 Flash Next",
-      "vendor": "Alibaba Qwen",
-      "released": "2026-12-15",
-      "created": 1797366751,
-      "context_length": 262144,
-      "max_output": 32768,
-      "is_open_weight": true,
-      "hugging_face_id": "Qwen/Qwen3.8-Flash-Next",
-      "modality": "text+image+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.5,
-        "cache_read_per_mtok": 0.03
-      },
-      "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...",
-      "canonical_slug": "qwen/qwen3.8-flash-next-20260826",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/qwen/qwen3.8-flash-next",
-      "types": [
-        "llm"
-      ],
-      "multimodal": true,
-      "tags": [
-        "open_weight"
-      ],
-      "type_reasons": [
-        "输出文本，无专用品类标识",
-        "支持多模态输入：image/video"
       ]
     },
     {
@@ -333,9 +290,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.024,
-        "output_per_mtok": 0.144,
-        "cache_read_per_mtok": 0.0012
+        "input_per_mtok": 0.02,
+        "output_per_mtok": 0.15,
+        "cache_read_per_mtok": null
       },
       "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
       "canonical_slug": "qwen/qwen4-35b-a3b-20261203",
@@ -948,9 +905,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 1.875,
-        "cache_read_per_mtok": 0.0375
+        "input_per_mtok": 0.2,
+        "output_per_mtok": 2.5,
+        "cache_read_per_mtok": 0.05
       },
       "description": "DaisyRose 27B is an open-weight multimodal reasoning model from RadixArk, trained from [Qwen3.8 27B](https://openrouter.ai/qwen/qwen3.8-27b) using reinforcement learning only on long-horizon agent tasks, with no supervised fine-tuning or distillation. It is...",
       "canonical_slug": "radixark/daisyrose-27b-20261120",
@@ -2353,9 +2310,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.21,
+        "input_per_mtok": 0.207,
         "output_per_mtok": 8.1,
-        "cache_read_per_mtok": 0.18
+        "cache_read_per_mtok": 0.155
       },
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
       "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
@@ -2561,7 +2518,7 @@
       "released": "2026-10-16",
       "created": 1792160499,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 131072,
       "is_open_weight": true,
       "hugging_face_id": "reflection/Beam-1.0-501B-A23B",
       "modality": "text->text",
@@ -2572,9 +2529,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.26,
-        "output_per_mtok": 1.0,
-        "cache_read_per_mtok": 0.04
+        "input_per_mtok": 0.125,
+        "output_per_mtok": 0.4,
+        "cache_read_per_mtok": 0.015
       },
       "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
       "canonical_slug": "reflection/beam-1.0-501b-a23b-20261016",
@@ -4822,7 +4779,7 @@
       "released": "2026-08-26",
       "created": 1787752741,
       "context_length": 1048576,
-      "max_output": 131072,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "zai-org/GLM-5.3-Flash",
       "modality": "text+image+video->text",
@@ -4835,9 +4792,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.074,
-        "output_per_mtok": 0.24,
-        "cache_read_per_mtok": 0.02
+        "input_per_mtok": 0.042,
+        "output_per_mtok": 0.184,
+        "cache_read_per_mtok": 0.041
       },
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
       "canonical_slug": "z-ai/glm-5.3-flash-20260826",
@@ -5177,7 +5134,7 @@
       "released": "2026-08-14",
       "created": 1786722910,
       "context_length": 1024000,
-      "max_output": 131072,
+      "max_output": 900000,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen3.8-27B",
       "modality": "text+image+video->text",
@@ -5190,9 +5147,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.035,
-        "output_per_mtok": 1.5,
-        "cache_read_per_mtok": 0.0175
+        "input_per_mtok": 0.45,
+        "output_per_mtok": 3.0,
+        "cache_read_per_mtok": 0.1
       },
       "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
       "canonical_slug": "qwen/qwen3.8-27b-20260814",
@@ -7575,9 +7532,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.117,
-        "output_per_mtok": 0.878,
-        "cache_read_per_mtok": 0.105
+        "input_per_mtok": 0.12,
+        "output_per_mtok": 0.9,
+        "cache_read_per_mtok": 0.108
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -7790,7 +7747,7 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.8882,
+        "input_per_mtok": 0.8773,
         "output_per_mtok": 1.5082,
         "cache_read_per_mtok": 0.2
       },
@@ -8133,9 +8090,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0765,
-        "output_per_mtok": 0.2295,
-        "cache_read_per_mtok": 0.0382
+        "input_per_mtok": 0.09,
+        "output_per_mtok": 0.27,
+        "cache_read_per_mtok": 0.045
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -8911,9 +8868,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.077,
-        "output_per_mtok": 0.113,
-        "cache_read_per_mtok": 0.069
+        "input_per_mtok": 0.085,
+        "output_per_mtok": 0.125,
+        "cache_read_per_mtok": 0.0765
       },
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "canonical_slug": "qwen/qwen3.5-9b-20260310",
@@ -10757,7 +10714,7 @@
       "released": "2025-12-01",
       "created": 1764594642,
       "context_length": 163840,
-      "max_output": 65536,
+      "max_output": 147456,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V3.2",
       "modality": "text->text",
@@ -10768,9 +10725,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.28,
-        "output_per_mtok": 0.42,
-        "cache_read_per_mtok": 0.028
+        "input_per_mtok": 0.26,
+        "output_per_mtok": 0.38,
+        "cache_read_per_mtok": 0.13
       },
       "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
       "canonical_slug": "deepseek/deepseek-v3.2-20251201",

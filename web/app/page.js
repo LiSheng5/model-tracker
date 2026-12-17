@@ -434,36 +434,40 @@ export default async function HomePage({ searchParams }) {
                       {OPENNESS_LABEL[opennessOf(model)]}
                     </span>
                   </td>
-                  {/* 外链直接放在目录里，不用进详情页再找；三个竖排：官网 / OpenRouter / HF。
+                  {/* 外链直接放在目录里，不用进详情页再找。
+                      第一行 OpenRouter + 官网并排，Hugging Face 放第二行 ——
+                      官网放到右边而不是另起一行，行高和原来两个链接时一样。
                       「官网」有官方定价页时直达定价页，方便核对官网价 */}
                   <td className="col-links ext-cell">
                     <div className="ext-links">
-                      {vlinks && (
-                        <a
-                          href={officialHref(vendorKey(model.vendor))}
-                          className="ext-link"
-                          target="_blank"
-                          rel="noreferrer"
-                          title={
-                            vlinks.pricing
-                              ? `${model.vendor} 官方定价页（可核对官网价格）`
-                              : `${model.vendor} 官网`
-                          }
-                        >
-                          官网 ↗
-                        </a>
-                      )}
-                      {model.source_url && (
-                        <a
-                          href={model.source_url}
-                          className="ext-link"
-                          target="_blank"
-                          rel="noreferrer"
-                          title={`在 OpenRouter 查看 ${model.name}`}
-                        >
-                          OpenRouter ↗
-                        </a>
-                      )}
+                      <div className="ext-links-row">
+                        {model.source_url && (
+                          <a
+                            href={model.source_url}
+                            className="ext-link"
+                            target="_blank"
+                            rel="noreferrer"
+                            title={`在 OpenRouter 查看 ${model.name}`}
+                          >
+                            OpenRouter ↗
+                          </a>
+                        )}
+                        {vlinks && (
+                          <a
+                            href={officialHref(vendorKey(model.vendor))}
+                            className="ext-link"
+                            target="_blank"
+                            rel="noreferrer"
+                            title={
+                              vlinks.pricing
+                                ? `${model.vendor} 官方定价页（可核对官网价格）`
+                                : `${model.vendor} 官网`
+                            }
+                          >
+                            官网 ↗
+                          </a>
+                        )}
+                      </div>
                       {model.hugging_face_id && (
                         <a
                           href={`https://huggingface.co/${model.hugging_face_id}`}

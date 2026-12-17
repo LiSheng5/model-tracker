@@ -928,12 +928,13 @@ table.models tbody tr:last-child td {
 
 /* ---------------------------------------------------------------- 窄屏卡片（模型目录） */
 
-/* 表格 9 列的最小宽度约 1080px，比这窄时横滑根本看不全：每行改成一张卡片，
- * 9 个字段全部竖排可见。断点取 1120px —— 刚好是表格能完整放下的最小视口
- * （1080 + 左右 padding 40）。手机单列，平板 / 半屏窗口两列（见下一段）。
+/* 表格 9 列的最小宽度约 1140px（链接列并排两个链接后从 1080 涨了一点），比这窄时
+ * 横滑根本看不全：每行改成一张卡片，9 个字段全部竖排可见。断点取 1180px ——
+ * 表格能完整放下的最小视口（约 1140 + 左右 padding 40）再留点余量。
+ * 手机单列，平板 / 半屏窗口两列（见下一段）。
  * 桌面端表头承担字段名，卡片里用 td[data-label] 的 ::before 显示。
  * 只作用于目录表（.models-cards），API 页的小表不受影响。 */
-@media (max-width: 1120px) {
+@media (max-width: 1180px) {
   table.models-cards,
   table.models-cards tbody {
     display: block;
@@ -1070,7 +1071,7 @@ table.models tbody tr:last-child td {
 }
 
 /* 平板 / 窄桌面窗口：卡片两列，用 1px 缝隙露出底色当分隔线（不用处理奇偶行的边框） */
-@media (min-width: 640px) and (max-width: 1120px) {
+@media (min-width: 640px) and (max-width: 1180px) {
   table.models-cards tbody {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1446,12 +1447,21 @@ table.models tbody tr:last-child td {
   font-size: 12px;
 }
 
-/* 两个外链竖排：OpenRouter 在上，Hugging Face 在下 */
+/* 第一行 OpenRouter + 官网并排，Hugging Face 在第二行 ——
+   官网放右边而不是另起一行，整列行高和原来两个链接时一样 */
 .ext-links {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 3px;
+}
+
+.ext-links-row {
+  display: flex;
+  /* 不换行：让表格按两个链接并排的宽度给列留位置，而不是把「官网」挤到下一行 */
+  flex-wrap: nowrap;
+  align-items: baseline;
+  gap: 2px 10px;
 }
 
 .ext-link {

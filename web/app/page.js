@@ -14,11 +14,13 @@ import {
   paginate,
   tagLabel,
   typeShort,
+  vendorKey,
 } from "../lib/data";
 import { buildHref, parseQuery } from "../lib/query";
+import { officialHref, vendorLinksOf } from "../lib/vendorLinks";
 import VendorPicker from "../components/VendorPicker";
 import SavedVendorTags from "../components/SavedVendorTags";
-import ScrollableTable from "../components/ScrollableTable";
+import FilterDisclosure from "../components/FilterDisclosure";
 
 export const dynamic = "force-dynamic";
 
@@ -72,6 +74,23 @@ function hiddenInputs(current) {
   return fields
     .filter(([, value]) => value)
     .map(([name, value]) => <input key={name} type="hidden" name={name} value={value} />);
+}
+
+/**
+ * 筛选面板里非默认条件的数量 —— 手机端折叠时显示「已选 N 项」，>0 时默认展开。
+ * 只数面板内的条件：类型 / 标签用的是面板外的类型条，点了不该把面板顶开。
+ */
+function activeFilterCount(current) {
+  const flags = [
+    current.vendors.length > 0,
+    current.openness !== "all",
+    Boolean(current.modality),
+    Boolean(current.multimodal),
+    current.range !== "all",
+    current.sort !== "new",
+    Boolean(current.q),
+  ];
+  return flags.filter(Boolean).length;
 }
 
 /** 页码条：页数少时全列，多时只留当前页附近的窗口。 */
@@ -143,14 +162,15 @@ export default async function HomePage({ searchParams }) {
   const counts = Object.fromEntries(vendors.map((v) => [v.key, v.models]));
   // 已选厂商保留 key，移除单个厂商时要按 key 过滤
   const selectedVendors = vendors.filter((v) => current.vendors.includes(v.key));
+  const activeFilters = activeFilterCount(current);
 
   return (
     <>
       <div className="page-head">
         <h1 className="page-title">模型目录</h1>
         <p className="page-sub">
-          {total} 个模型 · {stats.vendors} 家厂商 · 结构化元数据来自 OpenRouter
-          API，含上下文长度、定价、权重开放状态与模态。
+          {total} 个模型 · {stats.vendors} 家厂商 · 元数据与价格来自 OpenRouter API
+          （美元 / 百万 token 标价），不是各厂商官网价。
         </p>
       </div>
 
@@ -192,6 +212,9 @@ export default async function HomePage({ searchParams }) {
         </p>
       )}
 
+      {/* 手机上面板默认折叠：否则筛选区占满首屏，模型数据要滑很久才看得到。
+          有筛选条件时默认展开（服务端算好传进来，避免水合闪烁）。 */}
+      <FilterDisclosure defaultOpen={activeFilters > 0} activeCount={activeFilters}>
       <form className="filters" action="/" method="get">
         {hiddenInputs(current)}
 
@@ -286,6 +309,7 @@ export default async function HomePage({ searchParams }) {
           </button>
         </div>
       </form>
+      </FilterDisclosure>
 
       {selectedVendors.length > 0 && (
         <p className="active-vendors">
@@ -317,8 +341,8 @@ export default async function HomePage({ searchParams }) {
         </div>
       ) : (
         <>
-          <ScrollableTable>
-            <table className="models">
+          <div className="table-wrap">
+            <table className="models models-cards">
             <thead>
               <tr>
                 <th>发布</th>
@@ -326,16 +350,28 @@ export default async function HomePage({ searchParams }) {
                 <th>厂商</th>
                 <th>类型</th>
                 <th className="num">上下文</th>
-                <th className="num">输入 $/Mtok</th>
-                <th className="num">输出 $/Mtok</th>
+                <th
+                  className="num"
+                  title="OpenRouter API 标价：美元 / 百万输入 token，不是厂商官网价"
+                >
+                  输入 $/Mtok
+                </th>
+                <th
+                  className="num"
+                  title="OpenRouter API 标价：美元 / 百万输出 token，不是厂商官网价"
+                >
+                  输出 $/Mtok
+                </th>
                 <th title="「未开源」= 权重目前不可公开下载，不代表厂商承诺闭源">权重</th>
                 <th>链接</th>
               </tr>
             </thead>
             <tbody>
-              {items.map(({ model, time }) => (
+              {items.map(({ model, time }) => {
+                const vlinks = vendorLinksOf(vendorKey(model.vendor));
+                return (
                 <tr key={model.id}>
-                  <td className="mono" style={{ whiteSpace: "nowrap" }}>
+                  <td className="col-date mono">
                     {model.released || "—"}
                     {isNew(time) && (
                       <>
@@ -344,7 +380,7 @@ export default async function HomePage({ searchParams }) {
                       </>
                     )}
                   </td>
-                  <td>
+                  <td className="col-model">
                     <Link
                       href={`/models/${encodeURIComponent(model.id)}`}
                       className="model-name"
@@ -353,8 +389,8 @@ export default async function HomePage({ searchParams }) {
                     </Link>
                     <div className="model-id">{model.id}</div>
                   </td>
-                  <td className="vendor-cell">{model.vendor}</td>
-                  <td>
+                  <td className="col-vendor vendor-cell">{model.vendor}</td>
+                  <td className="col-tags">
                     <div className="type-cell">
                       {modelTypes(model).map((t) => (
                         <span key={t} className={`tag type-${t}`}>
@@ -384,17 +420,39 @@ export default async function HomePage({ searchParams }) {
                       </div>
                     )}
                   </td>
-                  <td className="num">{formatContext(model.context_length)}</td>
-                  <td className="num">{formatPrice(model.pricing?.input_per_mtok)}</td>
-                  <td className="num">{formatPrice(model.pricing?.output_per_mtok)}</td>
-                  <td>
+                  <td className="col-ctx num" data-label="上下文">
+                    {formatContext(model.context_length)}
+                  </td>
+                  <td className="col-pin num" data-label="输入 $/Mtok">
+                    {formatPrice(model.pricing?.input_per_mtok)}
+                  </td>
+                  <td className="col-pout num" data-label="输出 $/Mtok">
+                    {formatPrice(model.pricing?.output_per_mtok)}
+                  </td>
+                  <td className="col-open" data-label="权重">
                     <span className={`tag ${opennessOf(model)}`}>
                       {OPENNESS_LABEL[opennessOf(model)]}
                     </span>
                   </td>
-                  {/* 外链直接放在目录里，不用进详情页再找；两个链接竖排，HF 在下 */}
-                  <td className="ext-cell">
+                  {/* 外链直接放在目录里，不用进详情页再找；三个竖排：官网 / OpenRouter / HF。
+                      「官网」有官方定价页时直达定价页，方便核对官网价 */}
+                  <td className="col-links ext-cell">
                     <div className="ext-links">
+                      {vlinks && (
+                        <a
+                          href={officialHref(vendorKey(model.vendor))}
+                          className="ext-link"
+                          target="_blank"
+                          rel="noreferrer"
+                          title={
+                            vlinks.pricing
+                              ? `${model.vendor} 官方定价页（可核对官网价格）`
+                              : `${model.vendor} 官网`
+                          }
+                        >
+                          官网 ↗
+                        </a>
+                      )}
                       {model.source_url && (
                         <a
                           href={model.source_url}
@@ -420,10 +478,11 @@ export default async function HomePage({ searchParams }) {
                     </div>
                   </td>
                 </tr>
-              ))}
+                );
+              })}
             </tbody>
           </table>
-          </ScrollableTable>
+          </div>
           <Pager current={current} page={page} pages={pages} from={from} to={to} total={total} />
         </>
       )}
@@ -431,7 +490,7 @@ export default async function HomePage({ searchParams }) {
       <div className="notice">
         <span>
           「未开源」表示权重目前不可公开下载，不代表厂商承诺闭源 —— 有些模型只是还没放出权重。
-          数据每 4 小时从 OpenRouter API 同步一次。
+          价格是 OpenRouter API 的美元标价（每百万 token），不是厂商官网价：官网的人民币价、促销价、阶梯计价可能不同，实际计费以 OpenRouter 或厂商官网为准。数据每 4 小时同步一次。
         </span>
       </div>
     </>

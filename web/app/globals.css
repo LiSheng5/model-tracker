@@ -213,6 +213,11 @@ a:hover {
   border-radius: var(--radius);
 }
 
+/* 筛选面板折叠开关：只在手机端显示（见下方响应式段），桌面端始终展开 */
+.filter-toggle {
+  display: none;
+}
+
 .filter-group {
   display: flex;
   align-items: center;
@@ -314,22 +319,6 @@ a:hover {
   margin-bottom: 40px;
 }
 
-/* 可横滑表格的外壳：margin 从 .table-wrap 挪上来，让绝对定位的滑块能贴着表格上下边 */
-.table-shell {
-  position: relative;
-  margin-bottom: 40px;
-}
-
-.table-shell > .table-wrap {
-  margin-bottom: 0;
-}
-
-/* 横滑提示默认不显示，只在 ≤720px 且表格溢出时由响应式段打开 */
-.scroll-rail,
-.scroll-fade {
-  display: none;
-}
-
 table.models {
   width: 100%;
   border-collapse: collapse;
@@ -386,6 +375,10 @@ table.models tbody tr:last-child td {
 
 .vendor-cell {
   color: var(--fg-1);
+  white-space: nowrap;
+}
+
+.col-date {
   white-space: nowrap;
 }
 
@@ -730,9 +723,19 @@ table.models tbody tr:last-child td {
   max-width: 72ch;
 }
 
+/* 价格口径说明：标价来自 OpenRouter，不是厂商官网价 */
+.detail-note {
+  margin: 10px 0 0;
+  max-width: 640px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--fg-3);
+}
+
 .kv {
   display: grid;
-  grid-template-columns: 140px 1fr;
+  /* 第二列 minmax(0,1fr)：长模型 ID / 官方链接才能换行，否则会把格子撑宽被 overflow 裁掉 */
+  grid-template-columns: 140px minmax(0, 1fr);
   gap: 1px;
   background: var(--border);
   border: 1px solid var(--border);
@@ -755,6 +758,7 @@ table.models tbody tr:last-child td {
   font-family: var(--mono);
   font-size: 13px;
   color: var(--fg-0);
+  overflow-wrap: anywhere;
 }
 
 /* ---------------------------------------------------------------- 空状态 / 提示 */
@@ -913,95 +917,226 @@ table.models tbody tr:last-child td {
   }
 
   .kv {
-    grid-template-columns: 110px 1fr;
+    grid-template-columns: 110px minmax(0, 1fr);
   }
 
   table.models th,
   table.models td {
     padding: 8px 8px;
   }
+}
 
-  /* 可横滑表格：顶/底细滑块管位置，右侧渐隐 + 箭头管「还有内容」，滑到最右淡出 */
-  .table-shell.is-scrollable .scroll-rail {
+/* ---------------------------------------------------------------- 窄屏卡片（模型目录） */
+
+/* 表格 9 列的最小宽度约 1080px，比这窄时横滑根本看不全：每行改成一张卡片，
+ * 9 个字段全部竖排可见。断点取 1120px —— 刚好是表格能完整放下的最小视口
+ * （1080 + 左右 padding 40）。手机单列，平板 / 半屏窗口两列（见下一段）。
+ * 桌面端表头承担字段名，卡片里用 td[data-label] 的 ::before 显示。
+ * 只作用于目录表（.models-cards），API 页的小表不受影响。 */
+@media (max-width: 1120px) {
+  table.models-cards,
+  table.models-cards tbody {
     display: block;
-    position: absolute;
-    left: 8px;
-    right: 8px;
-    height: 3px;
-    z-index: 2;
-    pointer-events: none;
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.06);
   }
 
-  .table-shell.is-scrollable .scroll-rail-top {
-    top: 0;
+  table.models-cards thead {
+    display: none;
   }
 
-  .table-shell.is-scrollable .scroll-rail-bottom {
-    bottom: 0;
-  }
-
-  .scroll-thumb {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    border-radius: inherit;
-    background: var(--accent);
-    opacity: 0.85;
-  }
-
-  .table-shell.is-scrollable .scroll-fade {
-    display: block;
-    position: absolute;
-    top: 1px;
-    right: 1px;
-    bottom: 1px;
-    width: 52px;
-    z-index: 1;
-    pointer-events: none;
-    border-radius: 0 5px 5px 0;
-    background: linear-gradient(to left, var(--bg-1) 25%, transparent);
-    transition: opacity 0.18s ease;
-  }
-
-  .table-shell.is-scrollable.at-end .scroll-fade {
-    opacity: 0;
-  }
-
-  /* 渐变层和整张表一样高，箭头用 sticky 停在视口中间，长表格滚下去也一直看得见 */
-  .scroll-cue {
+  table.models-cards tr {
     display: grid;
-    place-items: center;
-    position: sticky;
-    top: 45vh;
-    width: 20px;
-    height: 20px;
-    margin: 8px 6px 0 auto;
-    border-radius: 999px;
-    color: var(--accent);
-    background: var(--bg-2);
-    border: 1px solid var(--border-strong);
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-areas:
+      "model model model model"
+      "vendor vendor date date"
+      "tags tags tags tags"
+      "ctx pin pout open"
+      "links links links links";
+    gap: 8px;
+    padding: 14px 12px;
+    border-bottom: 1px solid var(--border);
+    align-items: start;
   }
 
-  .scroll-cue svg {
-    animation: scroll-cue-nudge 1.2s ease-in-out infinite alternate;
+  table.models-cards tbody tr:last-child {
+    border-bottom: none;
+  }
+
+  table.models-cards td {
+    padding: 0;
+    border: none;
+    min-width: 0;
+  }
+
+  table.models-cards .col-model {
+    grid-area: model;
+  }
+
+  table.models-cards .col-vendor {
+    grid-area: vendor;
+    align-self: center;
+    white-space: normal;
+    font-size: 12px;
+    color: var(--fg-2);
+  }
+
+  table.models-cards .col-date {
+    grid-area: date;
+    align-self: center;
+    text-align: right;
+    font-size: 12px;
+    color: var(--fg-2);
+    white-space: nowrap;
+  }
+
+  table.models-cards .col-tags {
+    grid-area: tags;
+  }
+
+  table.models-cards .col-ctx {
+    grid-area: ctx;
+  }
+
+  table.models-cards .col-pin {
+    grid-area: pin;
+  }
+
+  table.models-cards .col-pout {
+    grid-area: pout;
+  }
+
+  table.models-cards .col-open {
+    grid-area: open;
+  }
+
+  table.models-cards .col-links {
+    grid-area: links;
+  }
+
+  table.models-cards .col-model .model-name {
+    display: inline-block;
+    font-size: 15px;
+    line-height: 1.35;
+  }
+
+  table.models-cards .model-id {
+    font-size: 11px;
+    overflow-wrap: anywhere;
+  }
+
+  /* 卡片里标签放得下就一行，放不下换行，不再强制不换行 */
+  table.models-cards .col-tags .type-cell {
+    flex-wrap: wrap;
+    white-space: normal;
+  }
+
+  table.models-cards .type-cell-sub {
+    margin-top: 5px;
+  }
+
+  table.models-cards td.num {
+    text-align: left;
+    font-size: 13px;
+  }
+
+  /* 字段名：桌面端在表头，卡片里靠 data-label 显示在数值上方 */
+  table.models-cards td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 2px;
+    font-family: var(--sans);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--fg-3);
+    white-space: nowrap;
+  }
+
+  table.models-cards .col-links {
+    padding-top: 8px;
+    border-top: 1px dashed var(--border);
+  }
+
+  table.models-cards .col-links .ext-links {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2px 16px;
+  }
+
+  table.models-cards .col-links .ext-link {
+    padding: 4px 0;
+    font-size: 13px;
   }
 }
 
-@keyframes scroll-cue-nudge {
-  from {
-    transform: translateX(-1.5px);
+/* 平板 / 窄桌面窗口：卡片两列，用 1px 缝隙露出底色当分隔线（不用处理奇偶行的边框） */
+@media (min-width: 640px) and (max-width: 1120px) {
+  table.models-cards tbody {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    background: var(--border);
   }
-  to {
-    transform: translateX(1.5px);
+
+  table.models-cards tr {
+    background: var(--bg-1);
+    border-bottom: none;
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .scroll-cue svg {
-    animation: none;
+@media (max-width: 720px) {
+  .filter-shell {
+    margin: 14px 0;
+  }
+
+  .filter-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--fg-1);
+    background: var(--bg-1);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    cursor: pointer;
+    text-align: left;
+  }
+
+  .filter-shell.is-open .filter-toggle {
+    border-radius: var(--radius) var(--radius) 0 0;
+    border-bottom-color: transparent;
+  }
+
+  .filter-shell:not(.is-open) .filter-body {
+    display: none;
+  }
+
+  .filter-toggle-title {
+    font-weight: 600;
+    color: var(--fg-0);
+  }
+
+  .filter-toggle-meta {
+    flex: 1;
+    font-size: 12px;
+    color: var(--fg-3);
+  }
+
+  .filter-toggle-caret {
+    color: var(--fg-2);
+    transition: transform 0.15s ease;
+  }
+
+  .filter-shell.is-open .filter-toggle-caret {
+    transform: rotate(180deg);
+  }
+
+  .filter-shell .filters {
+    margin: 0;
+    border-radius: 0 0 var(--radius) var(--radius);
   }
 }
 

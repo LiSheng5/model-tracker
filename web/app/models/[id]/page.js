@@ -13,6 +13,7 @@ import {
   tagLabel,
   vendorKey,
 } from "../../../lib/data";
+import { displayUrl, vendorLinksOf } from "../../../lib/vendorLinks";
 
 export const dynamic = "force-dynamic";
 
@@ -29,9 +30,20 @@ export default async function ModelDetailPage({ params }) {
     .slice(0, 8);
 
   const types = modelTypes(model);
+  const vlinks = vendorLinksOf(vendorKey(model.vendor));
   const rows = [
     ["模型 ID", model.id],
     ["厂商", model.vendor],
+    [
+      "官网",
+      vlinks ? (
+        <a href={vlinks.site} target="_blank" rel="noreferrer">
+          {displayUrl(vlinks.site)}
+        </a>
+      ) : (
+        "—"
+      ),
+    ],
     ["类型", types.map((t) => MODEL_TYPE_MAP[t]?.label || t).join(" + ") || "未分类"],
     ["多模态输入", isMultimodal(model) ? "支持（图 / 音 / 视频）" : "否（纯文本）"],
     ["发布日期", model.released || "—"],
@@ -45,6 +57,16 @@ export default async function ModelDetailPage({ params }) {
         ? `${formatPrice(model.pricing.cache_read_per_mtok)} / Mtok`
         : "—",
     ],
+    ...(vlinks?.pricing
+      ? [
+          [
+            "官方定价",
+            <a href={vlinks.pricing} target="_blank" rel="noreferrer">
+              {displayUrl(vlinks.pricing)}
+            </a>,
+          ],
+        ]
+      : []),
     ["模态", `${model.modality || "—"}（${formatModalities(model)}）`],
     [
       "权重",
@@ -117,6 +139,19 @@ export default async function ModelDetailPage({ params }) {
           </div>
         ))}
       </dl>
+
+      <p className="detail-note">
+        价格为 OpenRouter API 标价（美元 / 百万 token），不是厂商官网价 ——
+        官网的人民币价、促销价、阶梯计价可能不同，实际计费以 OpenRouter 或{" "}
+        {vlinks?.pricing ? (
+          <a href={vlinks.pricing} target="_blank" rel="noreferrer">
+            厂商官方定价页
+          </a>
+        ) : (
+          "厂商官网"
+        )}
+        为准。
+      </p>
 
       <p style={{ marginTop: 20, fontSize: 13 }}>
         <a href={model.source_url} target="_blank" rel="noreferrer">

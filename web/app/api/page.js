@@ -92,9 +92,9 @@ export default function ApiPage() {
         <dt>max_output</dt>
         <dd>单次最大输出 token 数</dd>
         <dt>pricing.input_per_mtok</dt>
-        <dd>输入价格，美元 / 百万 token</dd>
+        <dd>输入价格，OpenRouter API 标价，美元 / 百万 token（不是厂商官网价）</dd>
         <dt>pricing.output_per_mtok</dt>
-        <dd>输出价格，美元 / 百万 token</dd>
+        <dd>输出价格，OpenRouter API 标价，美元 / 百万 token（不是厂商官网价）</dd>
         <dt>is_open_weight</dt>
         <dd>
           权重是否可公开下载。false 只代表「目前不可下载」，不等于厂商承诺闭源

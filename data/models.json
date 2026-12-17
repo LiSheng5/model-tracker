@@ -1,7 +1,97 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T14:55:54+00:00",
+  "updated_at": "2026-12-17T20:21:33+00:00",
   "models": [
+    {
+      "id": "mistralai/mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "vendor": "Mistral AI",
+      "released": "2026-12-17",
+      "created": 1797522689,
+      "context_length": 1048576,
+      "max_output": 262144,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.105,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0125
+      },
+      "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
+      "canonical_slug": "mistralai/mistral-5-flash-20261217",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/mistralai/mistral-5-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "agentic",
+        "long_context"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image",
+        "标签 agentic：命中「agentic」",
+        "标签 long_context：上下文 1,048,576"
+      ]
+    },
+    {
+      "id": "mistralai/mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "vendor": "Mistral AI",
+      "released": "2026-12-17",
+      "created": 1797522689,
+      "context_length": 1048576,
+      "max_output": 262144,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.0525,
+        "output_per_mtok": 0.15,
+        "cache_read_per_mtok": 0.0062
+      },
+      "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
+      "canonical_slug": "mistralai/mistral-5-nano-20261217",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/mistralai/mistral-5-nano",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "agentic",
+        "long_context"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image",
+        "标签 agentic：命中「agentic」",
+        "标签 long_context：上下文 1,048,576"
+      ]
+    },
     {
       "id": "google/lyria-4",
       "name": "Lyria 4",
@@ -370,7 +460,7 @@
       "vendor": "MiniMax",
       "released": "2026-12-03",
       "created": 1796311489,
-      "context_length": 1000000,
+      "context_length": 1048576,
       "max_output": 524288,
       "is_open_weight": false,
       "hugging_face_id": null,
@@ -407,7 +497,7 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 agentic：命中「agentic」",
-        "标签 long_context：上下文 1,000,000"
+        "标签 long_context：上下文 1,048,576"
       ]
     },
     {
@@ -2355,9 +2445,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -2401,9 +2491,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.045,
-        "output_per_mtok": 0.25,
-        "cache_read_per_mtok": 0.0025
+        "input_per_mtok": 0.1,
+        "output_per_mtok": 0.4,
+        "cache_read_per_mtok": 0.002
       },
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
@@ -4779,7 +4869,7 @@
       "released": "2026-08-26",
       "created": 1787752741,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 131072,
       "is_open_weight": true,
       "hugging_face_id": "zai-org/GLM-5.3-Flash",
       "modality": "text+image+video->text",
@@ -4792,9 +4882,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.042,
-        "output_per_mtok": 0.184,
-        "cache_read_per_mtok": 0.041
+        "input_per_mtok": 0.074,
+        "output_per_mtok": 0.24,
+        "cache_read_per_mtok": 0.02
       },
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
       "canonical_slug": "z-ai/glm-5.3-flash-20260826",
@@ -7747,8 +7837,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.8773,
-        "output_per_mtok": 1.5082,
+        "input_per_mtok": 0.8435,
+        "output_per_mtok": 1.5381,
         "cache_read_per_mtok": 0.2
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
@@ -8090,9 +8180,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.09,
-        "output_per_mtok": 0.27,
-        "cache_read_per_mtok": 0.045
+        "input_per_mtok": 0.0765,
+        "output_per_mtok": 0.2295,
+        "cache_read_per_mtok": 0.0382
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -14830,7 +14920,6 @@
       "anthropic/claude-opus-4.1:batch",
       "mistralai/codestral-2508:batch",
       "morph/morph-v3-large:batch",
-      "morph/morph-v3-fast:batch",
       "openai/gpt-4.1:batch",
       "openai/gpt-4.1-mini:batch",
       "openai/gpt-4o-mini:batch",

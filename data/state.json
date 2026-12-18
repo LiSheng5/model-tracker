@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T14:45:00+00:00",
+  "updated_at": "2026-12-18T20:22:07+00:00",
   "sources": {
     "OpenAI::rss::https://openai.com/news/rss.xml": {
       "company": "OpenAI",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "checked_at": "2026-12-18T14:44:02+00:00",
+      "checked_at": "2026-12-18T20:21:11+00:00",
       "items": {
         "b8403734b9e4d76e": {
           "title": "Strengthening NATO and allied cyber defenses with AI",
@@ -516,6 +516,30 @@
           "url": "https://openai.com/index/global-post-election-report",
           "date": "2026-12-17",
           "published_at": "2026-12-17T17:00:00+00:00"
+        },
+        "ccc839f2586a774d": {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T11:30:00+00:00"
+        },
+        "ffbc58520edbac73": {
+          "title": "How we built Intelligent UI in ChatGPT",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T08:00:00+00:00"
+        },
+        "9e886fa1a7a360f4": {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T08:00:00+00:00"
+        },
+        "7ea20260c6c9054b": {
+          "title": "Market beyond your means",
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T00:00:00+00:00"
         }
       }
     },
@@ -523,7 +547,7 @@
       "company": "Alibaba Qwen",
       "type": "rss",
       "url": "https://qwenlm.github.io/blog/index.xml",
-      "checked_at": "2026-12-18T14:44:10+00:00",
+      "checked_at": "2026-12-18T20:21:19+00:00",
       "items": {
         "5cb4f6bea2a29d52": {
           "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
@@ -711,7 +735,7 @@
       "company": "Hugging Face (Transformers)",
       "type": "github_releases",
       "url": "https://github.com/huggingface/transformers/releases.atom",
-      "checked_at": "2026-12-18T14:44:29+00:00",
+      "checked_at": "2026-12-18T20:21:37+00:00",
       "items": {
         "5697744b8031b154": {
           "title": "Release v5.23.0",
@@ -816,7 +840,7 @@
       "company": "Ollama",
       "type": "github_releases",
       "url": "https://github.com/ollama/ollama/releases.atom",
-      "checked_at": "2026-12-18T14:44:31+00:00",
+      "checked_at": "2026-12-18T20:21:39+00:00",
       "items": {
         "4637a93f9cf25386": {
           "title": "v0.40.17",
@@ -1054,7 +1078,7 @@
       "company": "Anthropic",
       "type": "web",
       "url": "https://www.anthropic.com/news",
-      "checked_at": "2026-12-18T14:44:33+00:00",
+      "checked_at": "2026-12-18T20:21:41+00:00",
       "items": {
         "edbc45ff0bcbb723": {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -1299,7 +1323,7 @@
       "company": "DeepSeek",
       "type": "web",
       "url": "https://api-docs.deepseek.com/updates",
-      "checked_at": "2026-12-18T14:44:37+00:00",
+      "checked_at": "2026-12-18T20:21:44+00:00",
       "items": {
         "395764be1390d155": {
           "title": "Click here to view the guide",
@@ -1533,7 +1557,7 @@
       "company": "OpenAI",
       "type": "web",
       "url": "https://openai.com/index/",
-      "checked_at": "2026-12-18T14:44:04+00:00",
+      "checked_at": "2026-12-18T20:21:13+00:00",
       "items": {
         "3d396a13cd5a10b6": {
           "title": "Foundation (opens in a new window)",
@@ -1804,6 +1828,30 @@
           "url": "https://openai.com/index/is-insurance-the-answer/",
           "date": null,
           "published_at": ""
+        },
+        "05d22240393ab5de": {
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research Research Dec 18, 2026",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/",
+          "date": null,
+          "published_at": ""
+        },
+        "e6e2f6370df58f88": {
+          "title": "How we built Intelligent UI in ChatGPT Engineering Dec 18, 2026",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+          "date": null,
+          "published_at": ""
+        },
+        "3f61266a4dd7f661": {
+          "title": "Introducing GPT-Live-1.2 with full-duplex video Release Dec 18, 2026",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "date": null,
+          "published_at": ""
+        },
+        "a43ab4ee1de10b86": {
+          "title": "Market beyond your means Product Dec 18, 2026",
+          "url": "https://openai.com/index/market-beyond-your-means/",
+          "date": null,
+          "published_at": ""
         }
       }
     },
@@ -1811,7 +1859,7 @@
       "company": "Google DeepMind",
       "type": "rss",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked_at": "2026-12-18T14:44:06+00:00",
+      "checked_at": "2026-12-18T20:21:15+00:00",
       "items": {
         "b2b7e14225b71300": {
           "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -2046,6 +2094,12 @@
           "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
           "date": "2026-12-16",
           "published_at": "2026-12-16T16:00:35+00:00"
+        },
+        "7e29b7a52122f03b": {
+          "title": "Introducing Gemini Helium",
+          "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+          "date": "2026-12-08",
+          "published_at": "2026-12-08T14:20:38+00:00"
         }
       }
     },
@@ -2053,7 +2107,7 @@
       "company": "Google AI",
       "type": "rss",
       "url": "https://blog.google/technology/ai/rss/",
-      "checked_at": "2026-12-18T14:44:08+00:00",
+      "checked_at": "2026-12-18T20:21:17+00:00",
       "items": {
         "c8f8256405cbd725": {
           "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -2276,6 +2330,12 @@
           "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
           "date": "2026-12-17",
           "published_at": "2026-12-17T17:00:00+00:00"
+        },
+        "770aec8c42c77b34": {
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T16:00:00+00:00"
         }
       }
     },
@@ -2283,7 +2343,7 @@
       "company": "Zhipu AI",
       "type": "web",
       "url": "https://docs.bigmodel.cn/cn/update",
-      "checked_at": "2026-12-18T14:44:42+00:00",
+      "checked_at": "2026-12-18T20:21:49+00:00",
       "items": {
         "c4b1ea89c7b446bf": {
           "title": "Managed Agents (Beta)",
@@ -2327,7 +2387,7 @@
       "company": "Moonshot AI",
       "type": "web",
       "url": "https://www.moonshot.cn/news",
-      "checked_at": "2026-12-18T14:44:46+00:00",
+      "checked_at": "2026-12-18T20:21:53+00:00",
       "items": {
         "fafc19fd9ecd35a7": {
           "title": "Kimi K3.1 Pro",
@@ -2365,7 +2425,7 @@
       "company": "MiniMax",
       "type": "web",
       "url": "https://www.minimaxi.com/news",
-      "checked_at": "2026-12-18T14:44:53+00:00",
+      "checked_at": "2026-12-18T20:21:58+00:00",
       "items": {
         "52abff887ce65983": {
           "title": "MiniMax M3.1 Flash NEW",
@@ -2403,7 +2463,7 @@
       "company": "Baidu ERNIE",
       "type": "web",
       "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/",
-      "checked_at": "2026-12-18T14:44:57+00:00",
+      "checked_at": "2026-12-18T20:22:04+00:00",
       "items": {
         "25af7eb4fb5ce904": {
           "title": "云数据库 DocDB for MongoDB",
@@ -2435,7 +2495,7 @@
       "company": "xAI",
       "type": "web",
       "url": "https://x.ai/news",
-      "checked_at": "2026-12-18T14:44:39+00:00",
+      "checked_at": "2026-12-18T20:21:46+00:00",
       "items": {
         "15fc6f391b70a785": {
           "title": "Grok svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors...",

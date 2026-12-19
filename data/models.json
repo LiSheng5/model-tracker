@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T13:54:39+00:00",
+  "updated_at": "2026-12-19T19:34:31+00:00",
   "models": [
     {
       "id": "prime-intellect/intellect-4",
@@ -369,7 +369,7 @@
       "released": "2026-12-14",
       "created": 1797250980,
       "context_length": 1048576,
-      "max_output": 393216,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "modality": "text+image->text",
@@ -381,9 +381,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.003
+        "input_per_mtok": 0.019,
+        "output_per_mtok": 0.095,
+        "cache_read_per_mtok": 0.0006
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -2676,9 +2676,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -7806,9 +7806,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.117,
-        "output_per_mtok": 0.878,
-        "cache_read_per_mtok": 0.105
+        "input_per_mtok": 0.12,
+        "output_per_mtok": 0.9,
+        "cache_read_per_mtok": 0.108
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",

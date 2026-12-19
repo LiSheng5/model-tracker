@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T20:22:37+00:00",
+  "updated_at": "2026-12-19T04:09:08+00:00",
   "models": [
+    {
+      "id": "prime-intellect/intellect-4",
+      "name": "INTELLECT-4",
+      "vendor": "Prime Intellect",
+      "released": "2026-12-19",
+      "created": 1797646072,
+      "context_length": 1048576,
+      "max_output": 131072,
+      "is_open_weight": true,
+      "hugging_face_id": "PrimeIntellect/INTELLECT-4",
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.1,
+        "output_per_mtok": 0.4,
+        "cache_read_per_mtok": 0.01
+      },
+      "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+      "canonical_slug": "prime-intellect/intellect-4-20261218",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/prime-intellect/intellect-4",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
+      "tags": [
+        "agentic",
+        "long_context",
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "标签 agentic：命中「agentic」",
+        "标签 long_context：上下文 1,048,576"
+      ]
+    },
     {
       "id": "google/gemini-helium",
       "name": "Gemini Helium",
@@ -292,7 +336,7 @@
       "pricing": {
         "input_per_mtok": 0.034,
         "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.0165
+        "cache_read_per_mtok": 0.0135
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -520,9 +564,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.06,
-        "output_per_mtok": 0.36,
-        "cache_read_per_mtok": 0.003
+        "input_per_mtok": 0.02,
+        "output_per_mtok": 0.15,
+        "cache_read_per_mtok": null
       },
       "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
       "canonical_slug": "qwen/qwen4-35b-a3b-20261203",
@@ -554,7 +598,7 @@
       "released": "2026-12-04",
       "created": 1796350868,
       "context_length": 1048576,
-      "max_output": 65536,
+      "max_output": 235929,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen4-35B-A3B",
       "modality": "text+image+video->text",
@@ -567,9 +611,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.036,
-        "output_per_mtok": 0.22,
-        "cache_read_per_mtok": 0.0018
+        "input_per_mtok": 0.029,
+        "output_per_mtok": 0.175,
+        "cache_read_per_mtok": 0.0014
       },
       "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
       "canonical_slug": "qwen/qwen4-35b-a3b-20261203",
@@ -2585,9 +2629,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.3,
-        "cache_read_per_mtok": 0.0075
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cache_read_per_mtok": 0.015
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -3466,7 +3510,7 @@
       "released": "2026-09-25",
       "created": 1790363560,
       "context_length": 1000000,
-      "max_output": 65536,
+      "max_output": 128000,
       "is_open_weight": false,
       "hugging_face_id": null,
       "modality": "text+image+file+audio+video->text",
@@ -5272,7 +5316,7 @@
       "released": "2026-08-14",
       "created": 1786722910,
       "context_length": 1024000,
-      "max_output": 65536,
+      "max_output": 235929,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen3.8-27B",
       "modality": "text+image+video->text",
@@ -5285,9 +5329,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.04,
-        "output_per_mtok": 1.35,
-        "cache_read_per_mtok": 0.018
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 1.96,
+        "cache_read_per_mtok": 0.059
       },
       "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
       "canonical_slug": "qwen/qwen3.8-27b-20260814",
@@ -6164,7 +6208,7 @@
       "released": "2026-07-17",
       "created": 1784311165,
       "context_length": 2000000,
-      "max_output": 65536,
+      "max_output": 128000,
       "is_open_weight": false,
       "hugging_face_id": null,
       "modality": "text+image+file+audio+video->text+image",
@@ -6231,6 +6275,53 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k3",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "agentic",
+        "long_context",
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image/video",
+        "标签 agentic：命中「agentic」",
+        "标签 long_context：上下文 1,048,576"
+      ]
+    },
+    {
+      "id": "moonshotai/kimi-k3:tee",
+      "name": "Kimi K3 (TEE)",
+      "vendor": "Moonshot AI",
+      "released": "2026-07-16",
+      "created": 1784215858,
+      "context_length": 1048576,
+      "max_output": 65535,
+      "is_open_weight": true,
+      "hugging_face_id": "moonshotai/Kimi-K3",
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 1.85,
+        "output_per_mtok": 9.5,
+        "cache_read_per_mtok": 0.14
+      },
+      "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
+      "canonical_slug": "moonshotai/kimi-k3-20260715",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k3:tee",
       "types": [
         "llm"
       ],
@@ -7668,9 +7759,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.12,
-        "output_per_mtok": 0.9,
-        "cache_read_per_mtok": 0.108
+        "input_per_mtok": 0.117,
+        "output_per_mtok": 0.878,
+        "cache_read_per_mtok": 0.105
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -8133,7 +8224,7 @@
       "released": "2026-04-07",
       "created": 1775578025,
       "context_length": 204800,
-      "max_output": 131072,
+      "max_output": 65535,
       "is_open_weight": true,
       "hugging_face_id": "zai-org/GLM-5.1",
       "modality": "text->text",
@@ -8144,9 +8235,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 1.4,
-        "output_per_mtok": 4.4,
-        "cache_read_per_mtok": 0.26
+        "input_per_mtok": 0.94,
+        "output_per_mtok": 2.95,
+        "cache_read_per_mtok": 0.1701
       },
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "canonical_slug": "z-ai/glm-5.1-20260406",
@@ -8226,9 +8317,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0329,
-        "output_per_mtok": 0.1206,
-        "cache_read_per_mtok": 0.0092
+        "input_per_mtok": 0.0562,
+        "output_per_mtok": 0.1688,
+        "cache_read_per_mtok": 0.0281
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -8256,7 +8347,7 @@
       "released": "2026-04-03",
       "created": 1775227989,
       "context_length": 262144,
-      "max_output": 65536,
+      "max_output": 235929,
       "is_open_weight": true,
       "hugging_face_id": "google/gemma-4-26B-A4B-it",
       "modality": "text+image+video->text",
@@ -8269,9 +8360,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.04,
-        "output_per_mtok": 0.146,
-        "cache_read_per_mtok": 0.0108
+        "input_per_mtok": 0.032,
+        "output_per_mtok": 0.117,
+        "cache_read_per_mtok": 0.0086
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -8341,8 +8432,8 @@
       "vendor": "Google",
       "released": "2026-04-02",
       "created": 1775148486,
-      "context_length": 131072,
-      "max_output": 65536,
+      "context_length": 262144,
+      "max_output": 235929,
       "is_open_weight": true,
       "hugging_face_id": "google/gemma-4-31B-it",
       "modality": "text+image+video->text",
@@ -8355,9 +8446,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.12,
-        "output_per_mtok": 0.37,
-        "cache_read_per_mtok": 0.0708
+        "input_per_mtok": 0.096,
+        "output_per_mtok": 0.296,
+        "cache_read_per_mtok": 0.0566
       },
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "canonical_slug": "google/gemma-4-31b-it-20260402",
@@ -8858,47 +8949,6 @@
       ]
     },
     {
-      "id": "z-ai/glm-5-turbo",
-      "name": "GLM 5 Turbo",
-      "vendor": "Zhipu AI",
-      "released": "2026-03-15",
-      "created": 1773583573,
-      "context_length": 202752,
-      "max_output": 131072,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 1.2,
-        "output_per_mtok": 4.0,
-        "cache_read_per_mtok": 0.24
-      },
-      "description": "GLM-5 Turbo is a new model from Z.ai designed for fast inference and strong performance in agent-driven environments such as OpenClaw scenarios. It is deeply optimized for real-world agent workflows...",
-      "canonical_slug": "z-ai/glm-5-turbo-20260315",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/z-ai/glm-5-turbo",
-      "types": [
-        "llm"
-      ],
-      "multimodal": false,
-      "tags": [
-        "agentic"
-      ],
-      "type_reasons": [
-        "输出文本，无专用品类标识",
-        "标签 agentic：命中「agent」"
-      ]
-    },
-    {
       "id": "nvidia/nemotron-3-super-120b-a12b",
       "name": "Nemotron 3 Super",
       "vendor": "NVIDIA",
@@ -9004,9 +9054,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.043,
-        "output_per_mtok": 0.063,
-        "cache_read_per_mtok": 0.038
+        "input_per_mtok": 0.06,
+        "output_per_mtok": 0.088,
+        "cache_read_per_mtok": 0.054
       },
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "canonical_slug": "qwen/qwen3.5-9b-20260310",
@@ -9818,7 +9868,7 @@
       "released": "2026-02-11",
       "created": 1770829182,
       "context_length": 204800,
-      "max_output": 131072,
+      "max_output": 128000,
       "is_open_weight": true,
       "hugging_face_id": "zai-org/GLM-5",
       "modality": "text->text",
@@ -9829,9 +9879,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 1.0,
-        "output_per_mtok": 3.2,
-        "cache_read_per_mtok": 0.2
+        "input_per_mtok": 0.6,
+        "output_per_mtok": 1.92,
+        "cache_read_per_mtok": 0.12
       },
       "description": "GLM-5 is Z.ai’s flagship open-source foundation model engineered for complex systems design and long-horizon agent workflows. Built for expert developers, it delivers production-grade performance on large-scale programming tasks, rivaling leading...",
       "canonical_slug": "z-ai/glm-5-20260211",
@@ -10257,9 +10307,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.6,
-        "output_per_mtok": 2.2,
-        "cache_read_per_mtok": 0.11
+        "input_per_mtok": 0.4,
+        "output_per_mtok": 1.75,
+        "cache_read_per_mtok": 0.08
       },
       "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while...",
       "canonical_slug": "z-ai/glm-4.7-20251222",
@@ -11850,50 +11900,6 @@
       ]
     },
     {
-      "id": "z-ai/glm-4.5v",
-      "name": "GLM 4.5V",
-      "vendor": "Zhipu AI",
-      "released": "2025-08-11",
-      "created": 1754922288,
-      "context_length": 65536,
-      "max_output": 16384,
-      "is_open_weight": true,
-      "hugging_face_id": "zai-org/GLM-4.5V",
-      "modality": "text+image->text",
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 0.6,
-        "output_per_mtok": 1.8,
-        "cache_read_per_mtok": 0.11
-      },
-      "description": "GLM-4.5V is a vision-language foundation model for multimodal agent applications. Built on a Mixture-of-Experts (MoE) architecture with 106B parameters and 12B activated parameters, it achieves state-of-the-art results in video understanding,...",
-      "canonical_slug": "z-ai/glm-4.5v",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/z-ai/glm-4.5v",
-      "types": [
-        "llm"
-      ],
-      "multimodal": true,
-      "tags": [
-        "agentic",
-        "open_weight"
-      ],
-      "type_reasons": [
-        "输出文本，无专用品类标识",
-        "支持多模态输入：image",
-        "标签 agentic：命中「agent」"
-      ]
-    },
-    {
       "id": "openai/gpt-5",
       "name": "GPT-5",
       "vendor": "OpenAI",
@@ -12034,9 +12040,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.09,
-        "output_per_mtok": 0.36,
-        "cache_read_per_mtok": null
+        "input_per_mtok": 0.037,
+        "output_per_mtok": 0.17,
+        "cache_read_per_mtok": 0.0185
       },
       "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
       "canonical_slug": "openai/gpt-oss-120b",
@@ -12263,48 +12269,6 @@
       ],
       "type_reasons": [
         "输出文本，无专用品类标识"
-      ]
-    },
-    {
-      "id": "z-ai/glm-4.5",
-      "name": "GLM 4.5",
-      "vendor": "Zhipu AI",
-      "released": "2025-07-25",
-      "created": 1753471347,
-      "context_length": 131072,
-      "max_output": 98304,
-      "is_open_weight": true,
-      "hugging_face_id": "zai-org/GLM-4.5",
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 0.6,
-        "output_per_mtok": 2.2,
-        "cache_read_per_mtok": 0.11
-      },
-      "description": "GLM-4.5 is our latest flagship foundation model, purpose-built for agent-based applications. It leverages a Mixture-of-Experts (MoE) architecture and supports a context length of up to 128k tokens. GLM-4.5 delivers significantly...",
-      "canonical_slug": "z-ai/glm-4.5",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/z-ai/glm-4.5",
-      "types": [
-        "llm"
-      ],
-      "multimodal": false,
-      "tags": [
-        "agentic",
-        "open_weight"
-      ],
-      "type_reasons": [
-        "输出文本，无专用品类标识",
-        "标签 agentic：命中「agent」"
       ]
     },
     {
@@ -13449,7 +13413,7 @@
       "released": "2025-03-12",
       "created": 1741756359,
       "context_length": 131072,
-      "max_output": 16384,
+      "max_output": 117964,
       "is_open_weight": true,
       "hugging_face_id": "google/gemma-3-27b-it",
       "modality": "text+image->text",
@@ -13462,8 +13426,8 @@
       ],
       "pricing": {
         "input_per_mtok": 0.08,
-        "output_per_mtok": 0.16,
-        "cache_read_per_mtok": null
+        "output_per_mtok": 0.45,
+        "cache_read_per_mtok": 0.04
       },
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
       "canonical_slug": "google/gemma-3-27b-it",
@@ -14875,6 +14839,7 @@
       "openai/gpt-6.3-astra:batch",
       "~recursive/flint-latest:free",
       "recursive/flint-v1.1:free",
+      "amazon/ergo-1.0:batch",
       "scaledown/toolcall:free",
       "google/gemini-4-neon:batch",
       "openai/gpt-6.2-astra-pro:batch",
@@ -14998,6 +14963,7 @@
       "~openai/gpt-mini-latest",
       "~google/gemini-pro-latest",
       "~moonshotai/kimi-latest",
+      "~moonshotai/kimi-latest:tee",
       "~google/gemini-flash-latest",
       "~anthropic/claude-sonnet-latest",
       "~anthropic/claude-opus-latest"

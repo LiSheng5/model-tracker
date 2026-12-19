@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T20:22:07+00:00",
+  "updated_at": "2026-12-19T04:08:40+00:00",
   "sources": {
     "OpenAI::rss::https://openai.com/news/rss.xml": {
       "company": "OpenAI",
       "type": "rss",
       "url": "https://openai.com/news/rss.xml",
-      "checked_at": "2026-12-18T20:21:11+00:00",
+      "checked_at": "2026-12-19T04:07:44+00:00",
       "items": {
         "b8403734b9e4d76e": {
           "title": "Strengthening NATO and allied cyber defenses with AI",
@@ -540,6 +540,24 @@
           "url": "https://openai.com/index/market-beyond-your-means",
           "date": "2026-12-18",
           "published_at": "2026-12-18T00:00:00+00:00"
+        },
+        "cd7fe708c039294d": {
+          "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T00:00:00+00:00"
+        },
+        "916d67daf4364976": {
+          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "url": "https://openai.com/business/customer-stories/qodo",
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T00:00:00+00:00"
+        },
+        "f5a266288f5976d7": {
+          "title": "From better models to faster inference with Etched",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T00:00:00+00:00"
         }
       }
     },
@@ -547,7 +565,7 @@
       "company": "Alibaba Qwen",
       "type": "rss",
       "url": "https://qwenlm.github.io/blog/index.xml",
-      "checked_at": "2026-12-18T20:21:19+00:00",
+      "checked_at": "2026-12-19T04:07:52+00:00",
       "items": {
         "5cb4f6bea2a29d52": {
           "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
@@ -735,7 +753,7 @@
       "company": "Hugging Face (Transformers)",
       "type": "github_releases",
       "url": "https://github.com/huggingface/transformers/releases.atom",
-      "checked_at": "2026-12-18T20:21:37+00:00",
+      "checked_at": "2026-12-19T04:08:10+00:00",
       "items": {
         "5697744b8031b154": {
           "title": "Release v5.23.0",
@@ -840,7 +858,7 @@
       "company": "Ollama",
       "type": "github_releases",
       "url": "https://github.com/ollama/ollama/releases.atom",
-      "checked_at": "2026-12-18T20:21:39+00:00",
+      "checked_at": "2026-12-19T04:08:12+00:00",
       "items": {
         "4637a93f9cf25386": {
           "title": "v0.40.17",
@@ -1078,7 +1096,7 @@
       "company": "Anthropic",
       "type": "web",
       "url": "https://www.anthropic.com/news",
-      "checked_at": "2026-12-18T20:21:41+00:00",
+      "checked_at": "2026-12-19T04:08:15+00:00",
       "items": {
         "edbc45ff0bcbb723": {
           "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
@@ -1316,6 +1334,12 @@
           "url": "https://www.anthropic.com/conjectures",
           "date": null,
           "published_at": ""
+        },
+        "28262a1f0a00df03": {
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "date": null,
+          "published_at": ""
         }
       }
     },
@@ -1323,7 +1347,7 @@
       "company": "DeepSeek",
       "type": "web",
       "url": "https://api-docs.deepseek.com/updates",
-      "checked_at": "2026-12-18T20:21:44+00:00",
+      "checked_at": "2026-12-19T04:08:18+00:00",
       "items": {
         "395764be1390d155": {
           "title": "Click here to view the guide",
@@ -1557,7 +1581,7 @@
       "company": "OpenAI",
       "type": "web",
       "url": "https://openai.com/index/",
-      "checked_at": "2026-12-18T20:21:13+00:00",
+      "checked_at": "2026-12-19T04:07:46+00:00",
       "items": {
         "3d396a13cd5a10b6": {
           "title": "Foundation (opens in a new window)",
@@ -1859,7 +1883,7 @@
       "company": "Google DeepMind",
       "type": "rss",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checked_at": "2026-12-18T20:21:15+00:00",
+      "checked_at": "2026-12-19T04:07:48+00:00",
       "items": {
         "b2b7e14225b71300": {
           "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -2107,7 +2131,7 @@
       "company": "Google AI",
       "type": "rss",
       "url": "https://blog.google/technology/ai/rss/",
-      "checked_at": "2026-12-18T20:21:17+00:00",
+      "checked_at": "2026-12-19T04:07:50+00:00",
       "items": {
         "c8f8256405cbd725": {
           "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -2343,7 +2367,7 @@
       "company": "Zhipu AI",
       "type": "web",
       "url": "https://docs.bigmodel.cn/cn/update",
-      "checked_at": "2026-12-18T20:21:49+00:00",
+      "checked_at": "2026-12-19T04:08:23+00:00",
       "items": {
         "c4b1ea89c7b446bf": {
           "title": "Managed Agents (Beta)",
@@ -2387,7 +2411,7 @@
       "company": "Moonshot AI",
       "type": "web",
       "url": "https://www.moonshot.cn/news",
-      "checked_at": "2026-12-18T20:21:53+00:00",
+      "checked_at": "2026-12-19T04:08:27+00:00",
       "items": {
         "fafc19fd9ecd35a7": {
           "title": "Kimi K3.1 Pro",
@@ -2425,7 +2449,7 @@
       "company": "MiniMax",
       "type": "web",
       "url": "https://www.minimaxi.com/news",
-      "checked_at": "2026-12-18T20:21:58+00:00",
+      "checked_at": "2026-12-19T04:08:32+00:00",
       "items": {
         "52abff887ce65983": {
           "title": "MiniMax M3.1 Flash NEW",
@@ -2463,7 +2487,7 @@
       "company": "Baidu ERNIE",
       "type": "web",
       "url": "https://cloud.baidu.com/doc/WENXINWORKSHOP/s/",
-      "checked_at": "2026-12-18T20:22:04+00:00",
+      "checked_at": "2026-12-19T04:08:37+00:00",
       "items": {
         "25af7eb4fb5ce904": {
           "title": "云数据库 DocDB for MongoDB",
@@ -2495,7 +2519,7 @@
       "company": "xAI",
       "type": "web",
       "url": "https://x.ai/news",
-      "checked_at": "2026-12-18T20:21:46+00:00",
+      "checked_at": "2026-12-19T04:08:20+00:00",
       "items": {
         "15fc6f391b70a785": {
           "title": "Grok svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors...",

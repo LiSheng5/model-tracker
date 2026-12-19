@@ -1696,12 +1696,12 @@
   {
     "company": "Anthropic",
     "title": "Introducing Claude Sonnet 5.5",
-    "date": null,
+    "date": "2026-09-28",
     "url": "https://www.anthropic.com/claude-sonnet-5-5",
     "summary": "",
     "category": "model_release",
     "status": "approved",
-    "published_at": "",
+    "published_at": "2026-09-28",
     "detected_at": "2026-11-18T01:28:24+08:00",
     "backfill": true,
     "agent": {
@@ -2180,7 +2180,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -2246,7 +2246,7 @@
         "仅摘要提及模型「Codex-powered」，标题无模型名，需人工确认"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -2764,7 +2764,7 @@
         "标题含模型名「Gemini 4」，但无明确发布动词，需人工确认"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -2957,7 +2957,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3006,7 +3006,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3028,7 +3028,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3050,7 +3050,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3072,7 +3072,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3116,7 +3116,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3138,7 +3138,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3160,7 +3160,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3231,7 +3231,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3524,7 +3524,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3813,7 +3813,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3835,7 +3835,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3857,7 +3857,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3901,7 +3901,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3923,7 +3923,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3945,7 +3945,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3967,7 +3967,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -3989,7 +3989,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4011,7 +4011,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4033,7 +4033,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4187,7 +4187,7 @@
         "仅摘要提及模型「Codex」，标题无模型名，需人工确认"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4209,7 +4209,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4231,7 +4231,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4253,7 +4253,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4363,7 +4363,7 @@
         "仅摘要提及模型「Gemini 4」，标题无模型名，需人工确认"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4385,7 +4385,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4407,7 +4407,7 @@
         "仅摘要提及模型「GPT-6.2」，标题无模型名，需人工确认"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4473,7 +4473,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4517,7 +4517,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4583,7 +4583,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4637,7 +4637,7 @@
         "仅摘要提及模型「GPT-6」，标题无模型名，需人工确认"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4708,7 +4708,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4779,7 +4779,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4801,7 +4801,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4845,7 +4845,7 @@
         "仅摘要提及模型「Codex」，标题无模型名，需人工确认"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4867,7 +4867,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4889,7 +4889,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4911,7 +4911,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -4955,7 +4955,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -5021,7 +5021,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -5070,7 +5070,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -5136,7 +5136,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -5202,7 +5202,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -5224,7 +5224,7 @@
         "未命中任何模型名或分类信号，无法判断"
       ],
       "auto": false,
-      "decided_at": "2026-12-18T20:22:37+00:00",
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   },
@@ -5247,6 +5247,72 @@
       ],
       "auto": true,
       "decided_at": "2026-12-18T20:22:37+00:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "date": "2026-12-18",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "category": "model_release",
+    "status": "pending",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "detected_at": "2026-12-19T04:07:44+00:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.55,
+      "reasons": [
+        "标题含模型名「Codex」，但无明确发布动词，需人工确认"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-19T04:09:08+00:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "date": "2026-12-18",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "category": "company_news",
+    "status": "rejected",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "detected_at": "2026-12-19T04:07:44+00:00",
+    "backfill": false,
+    "agent": {
+      "category": "company_news",
+      "confidence": 0.85,
+      "reasons": [
+        "摘要提及模型「GPT-5.6」，但标题是公司新闻语境"
+      ],
+      "auto": true,
+      "decided_at": "2026-12-19T04:09:08+00:00",
+      "rule_version": 1
+    }
+  },
+  {
+    "company": "OpenAI",
+    "title": "From better models to faster inference with Etched",
+    "date": "2026-12-18",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "category": "model_release",
+    "status": "pending",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "detected_at": "2026-12-19T04:07:44+00:00",
+    "backfill": false,
+    "agent": {
+      "category": "model_release",
+      "confidence": 0.45,
+      "reasons": [
+        "仅摘要提及模型「Kimi-K3」，标题无模型名，需人工确认"
+      ],
+      "auto": false,
+      "decided_at": "2026-12-19T04:09:08+00:00",
       "rule_version": 1
     }
   }

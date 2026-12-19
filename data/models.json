@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T04:09:08+00:00",
+  "updated_at": "2026-12-19T13:54:39+00:00",
   "models": [
     {
       "id": "prime-intellect/intellect-4",
@@ -42,6 +42,53 @@
       ],
       "type_reasons": [
         "输出文本，无专用品类标识",
+        "标签 agentic：命中「agentic」",
+        "标签 long_context：上下文 1,048,576"
+      ]
+    },
+    {
+      "id": "meta/muse-glimmer-1.5",
+      "name": "Muse Glimmer 1.5",
+      "vendor": "Meta",
+      "released": "2026-12-18",
+      "created": 1797630757,
+      "context_length": 1048576,
+      "max_output": 943718,
+      "is_open_weight": true,
+      "hugging_face_id": "meta-models/Muse-Glimmer-1.5-30B",
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.3,
+        "output_per_mtok": 1.2,
+        "cache_read_per_mtok": 0.04
+      },
+      "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
+      "canonical_slug": "meta/muse-glimmer-1.5-20261218",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/meta/muse-glimmer-1.5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "agentic",
+        "long_context",
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image/video",
         "标签 agentic：命中「agentic」",
         "标签 long_context：上下文 1,048,576"
       ]
@@ -322,7 +369,7 @@
       "released": "2026-12-14",
       "created": 1797250980,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 393216,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "modality": "text+image->text",
@@ -334,9 +381,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.034,
+        "input_per_mtok": 0.15,
         "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.0135
+        "cache_read_per_mtok": 0.003
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -824,7 +871,7 @@
       "released": "2026-11-30",
       "created": 1796019325,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 64000,
       "is_open_weight": true,
       "hugging_face_id": "stepfun-ai/Step-5",
       "modality": "text+image+video->text",
@@ -3510,7 +3557,7 @@
       "released": "2026-09-25",
       "created": 1790363560,
       "context_length": 1000000,
-      "max_output": 128000,
+      "max_output": 65536,
       "is_open_weight": false,
       "hugging_face_id": null,
       "modality": "text+image+file+audio+video->text",
@@ -6208,7 +6255,7 @@
       "released": "2026-07-17",
       "created": 1784311165,
       "context_length": 2000000,
-      "max_output": 128000,
+      "max_output": 65536,
       "is_open_weight": false,
       "hugging_face_id": null,
       "modality": "text+image+file+audio+video->text+image",
@@ -9054,9 +9101,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.06,
-        "output_per_mtok": 0.088,
-        "cache_read_per_mtok": 0.054
+        "input_per_mtok": 0.085,
+        "output_per_mtok": 0.125,
+        "cache_read_per_mtok": 0.0765
       },
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "canonical_slug": "qwen/qwen3.5-9b-20260310",
@@ -13413,7 +13460,7 @@
       "released": "2025-03-12",
       "created": 1741756359,
       "context_length": 131072,
-      "max_output": 117964,
+      "max_output": 16384,
       "is_open_weight": true,
       "hugging_face_id": "google/gemma-3-27b-it",
       "modality": "text+image->text",
@@ -13426,8 +13473,8 @@
       ],
       "pricing": {
         "input_per_mtok": 0.08,
-        "output_per_mtok": 0.45,
-        "cache_read_per_mtok": 0.04
+        "output_per_mtok": 0.16,
+        "cache_read_per_mtok": null
       },
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
       "canonical_slug": "google/gemma-3-27b-it",
@@ -14833,10 +14880,12 @@
       "openrouter/bodybuilder"
     ],
     "variants": [
+      "prime-intellect/intellect-4:free",
       "google/gemini-helium:batch",
       "scaledown/toolcall-fast:free",
       "deepseek/deepseek-v4.1-flash-1214:batch",
       "openai/gpt-6.3-astra:batch",
+      "qwen/qwen4-35b-a3b:batch",
       "~recursive/flint-latest:free",
       "recursive/flint-v1.1:free",
       "amazon/ergo-1.0:batch",

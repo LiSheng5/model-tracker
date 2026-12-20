@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T09:58:11+00:00",
+  "updated_at": "2026-12-20T16:57:27+00:00",
   "models": [
     {
       "id": "prime-intellect/intellect-4",
@@ -2676,9 +2676,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -8271,7 +8271,7 @@
       "released": "2026-04-07",
       "created": 1775578025,
       "context_length": 204800,
-      "max_output": 65535,
+      "max_output": 128000,
       "is_open_weight": true,
       "hugging_face_id": "zai-org/GLM-5.1",
       "modality": "text->text",
@@ -8282,9 +8282,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.94,
-        "output_per_mtok": 2.95,
-        "cache_read_per_mtok": 0.1701
+        "input_per_mtok": 0.966,
+        "output_per_mtok": 3.036,
+        "cache_read_per_mtok": 0.1794
       },
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "canonical_slug": "z-ai/glm-5.1-20260406",
@@ -8322,9 +8322,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.94,
-        "output_per_mtok": 2.95,
-        "cache_read_per_mtok": 0.1701
+        "input_per_mtok": 1.25,
+        "output_per_mtok": 4.0,
+        "cache_read_per_mtok": 0.2
       },
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "canonical_slug": "z-ai/glm-5.1-20260406",
@@ -10087,7 +10087,7 @@
       "released": "2026-01-27",
       "created": 1769487076,
       "context_length": 262144,
-      "max_output": 131072,
+      "max_output": 235929,
       "is_open_weight": true,
       "hugging_face_id": "moonshotai/Kimi-K2.5",
       "modality": "text+image->text",
@@ -10099,9 +10099,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.6,
-        "output_per_mtok": 3.0,
-        "cache_read_per_mtok": null
+        "input_per_mtok": 0.5,
+        "output_per_mtok": 2.5,
+        "cache_read_per_mtok": 0.15
       },
       "description": "Kimi K2.5 is Moonshot AI's native multimodal model, delivering state-of-the-art visual coding capability and a self-directed agent swarm paradigm. Built on Kimi K2 with continued pretraining over approximately 15T mixed...",
       "canonical_slug": "moonshotai/kimi-k2.5-0127",
@@ -13292,7 +13292,7 @@
       "released": "2025-03-13",
       "created": 1741905510,
       "context_length": 131072,
-      "max_output": 16384,
+      "max_output": 117964,
       "is_open_weight": true,
       "hugging_face_id": "google/gemma-3-4b-it",
       "modality": "text+image->text",
@@ -13304,9 +13304,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.05,
-        "output_per_mtok": 0.1,
-        "cache_read_per_mtok": null
+        "input_per_mtok": 0.04,
+        "output_per_mtok": 0.05,
+        "cache_read_per_mtok": 0.02
       },
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
       "canonical_slug": "google/gemma-3-4b-it",

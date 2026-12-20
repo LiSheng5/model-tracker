@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T22:49:59+00:00",
+  "updated_at": "2026-12-20T03:54:34+00:00",
   "models": [
     {
       "id": "prime-intellect/intellect-4",
@@ -2676,9 +2676,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.3,
-        "cache_read_per_mtok": 0.0075
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cache_read_per_mtok": 0.015
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -2710,7 +2710,7 @@
       "released": "2026-10-17",
       "created": 1792225624,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 393216,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "modality": "text+image->text",
@@ -2722,9 +2722,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.1,
-        "output_per_mtok": 0.4,
-        "cache_read_per_mtok": 0.002
+        "input_per_mtok": 0.098,
+        "output_per_mtok": 0.294,
+        "cache_read_per_mtok": 0.0029
       },
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
@@ -9348,7 +9348,7 @@
       "released": "2026-02-25",
       "created": 1772053822,
       "context_length": 262144,
-      "max_output": 131072,
+      "max_output": 235929,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen3.5-35B-A3B",
       "modality": "text+image+video->text",
@@ -9361,9 +9361,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.065,
-        "output_per_mtok": 0.75,
-        "cache_read_per_mtok": 0.0325
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 1.0,
+        "cache_read_per_mtok": 0.05
       },
       "description": "The Qwen3.5 Series 35B-A3B is a native vision-language model designed with a hybrid architecture that integrates linear attention mechanisms and a sparse mixture-of-experts model, achieving higher inference efficiency. Its overall...",
       "canonical_slug": "qwen/qwen3.5-35b-a3b-20260224",
@@ -10087,7 +10087,7 @@
       "released": "2026-01-27",
       "created": 1769487076,
       "context_length": 262144,
-      "max_output": 235929,
+      "max_output": 131072,
       "is_open_weight": true,
       "hugging_face_id": "moonshotai/Kimi-K2.5",
       "modality": "text+image->text",
@@ -10099,9 +10099,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.5,
-        "output_per_mtok": 2.5,
-        "cache_read_per_mtok": 0.15
+        "input_per_mtok": 0.6,
+        "output_per_mtok": 3.0,
+        "cache_read_per_mtok": null
       },
       "description": "Kimi K2.5 is Moonshot AI's native multimodal model, delivering state-of-the-art visual coding capability and a self-directed agent swarm paradigm. Built on Kimi K2 with continued pretraining over approximately 15T mixed...",
       "canonical_slug": "moonshotai/kimi-k2.5-0127",
@@ -13460,7 +13460,7 @@
       "released": "2025-03-12",
       "created": 1741756359,
       "context_length": 131072,
-      "max_output": 16384,
+      "max_output": 117964,
       "is_open_weight": true,
       "hugging_face_id": "google/gemma-3-27b-it",
       "modality": "text+image->text",
@@ -13473,8 +13473,8 @@
       ],
       "pricing": {
         "input_per_mtok": 0.08,
-        "output_per_mtok": 0.16,
-        "cache_read_per_mtok": null
+        "output_per_mtok": 0.45,
+        "cache_read_per_mtok": 0.04
       },
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
       "canonical_slug": "google/gemma-3-27b-it",

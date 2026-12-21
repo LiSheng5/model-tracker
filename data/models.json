@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T04:20:04+00:00",
+  "updated_at": "2026-12-21T17:40:03+00:00",
   "models": [
     {
       "id": "prime-intellect/intellect-4",
@@ -381,9 +381,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.032,
-        "output_per_mtok": 0.35,
-        "cache_read_per_mtok": 0.0089
+        "input_per_mtok": 0.034,
+        "output_per_mtok": 0.6,
+        "cache_read_per_mtok": 0.0165
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -692,7 +692,7 @@
       "released": "2026-12-03",
       "created": 1796311489,
       "context_length": 1048576,
-      "max_output": 524288,
+      "max_output": 943718,
       "is_open_weight": false,
       "hugging_face_id": null,
       "modality": "text+image+video->text",
@@ -2662,7 +2662,7 @@
       "released": "2026-10-23",
       "created": 1792778188,
       "context_length": 1048576,
-      "max_output": 693000,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
       "modality": "text+image+video->text",
@@ -2675,9 +2675,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.207,
-        "output_per_mtok": 8.1,
-        "cache_read_per_mtok": 0.155
+        "input_per_mtok": 0.2298,
+        "output_per_mtok": 8.991,
+        "cache_read_per_mtok": 0.1721
       },
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
       "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
@@ -2686,6 +2686,51 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "long_context",
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image/video",
+        "标签 long_context：上下文 1,048,576"
+      ]
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "name": "Kimi K3.1 Pro (TEE)",
+      "vendor": "Moonshot AI",
+      "released": "2026-10-23",
+      "created": 1792778188,
+      "context_length": 1048576,
+      "max_output": 943718,
+      "is_open_weight": true,
+      "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 4.0,
+        "output_per_mtok": 20.0,
+        "cache_read_per_mtok": 0.4
+      },
+      "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
+      "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee",
       "types": [
         "llm"
       ],
@@ -2720,9 +2765,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -5374,9 +5419,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0697,
-        "output_per_mtok": 1.4,
-        "cache_read_per_mtok": 0.0689
+        "input_per_mtok": 0.0774,
+        "output_per_mtok": 1.554,
+        "cache_read_per_mtok": 0.0765
       },
       "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
       "canonical_slug": "z-ai/glm-5.3-20260816",
@@ -5385,6 +5430,50 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/z-ai/glm-5.3",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
+      "tags": [
+        "agentic",
+        "long_context",
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "标签 agentic：命中「agent」",
+        "标签 long_context：上下文 1,048,576"
+      ]
+    },
+    {
+      "id": "z-ai/glm-5.3:tee",
+      "name": "GLM 5.3 (TEE)",
+      "vendor": "Zhipu AI",
+      "released": "2026-08-18",
+      "created": 1787086655,
+      "context_length": 1048576,
+      "max_output": 943718,
+      "is_open_weight": true,
+      "hugging_face_id": "zai-org/GLM-5.3",
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 1.8,
+        "output_per_mtok": 5.75,
+        "cache_read_per_mtok": 0.45
+      },
+      "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+      "canonical_slug": "z-ai/glm-5.3-20260816",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.3:tee",
       "types": [
         "llm"
       ],
@@ -7850,9 +7939,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.111,
-        "output_per_mtok": 0.835,
-        "cache_read_per_mtok": 0.1
+        "input_per_mtok": 0.12,
+        "output_per_mtok": 0.9,
+        "cache_read_per_mtok": 0.108
       },
       "description": "Qwen3.6-35B-A3B is an open-weight multimodal model from Alibaba Cloud with 35 billion total parameters and 3 billion active parameters per token. It uses a hybrid sparse mixture-of-experts architecture combining Gated...",
       "canonical_slug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -8065,8 +8154,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.8882,
-        "output_per_mtok": 1.5082,
+        "input_per_mtok": 0.857,
+        "output_per_mtok": 1.5228,
         "cache_read_per_mtok": 0.2
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
@@ -8408,9 +8497,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0562,
-        "output_per_mtok": 0.1688,
-        "cache_read_per_mtok": 0.0281
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.225,
+        "cache_read_per_mtok": 0.0375
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -9145,9 +9234,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.11,
-        "cache_read_per_mtok": 0.067
+        "input_per_mtok": 0.085,
+        "output_per_mtok": 0.125,
+        "cache_read_per_mtok": 0.0765
       },
       "description": "Qwen3.5-9B is a multimodal foundation model from the Qwen3.5 family, designed to deliver strong reasoning, coding, and visual understanding in an efficient 9B-parameter architecture. It uses a unified vision-language design...",
       "canonical_slug": "qwen/qwen3.5-9b-20260310",
@@ -15036,6 +15125,7 @@
       "~google/gemini-carbon-latest",
       "~google/gemini-neon-latest",
       "~moonshotai/kimi-pro-latest",
+      "~moonshotai/kimi-pro-latest:tee",
       "~unbiased/pareto-latest",
       "~deepseek/deepseek-pro-latest",
       "~deepseek/deepseek-flash-latest",
@@ -15048,6 +15138,7 @@
       "~z-ai/glm-flash-latest:tee",
       "~z-ai/glm-latest",
       "~z-ai/glm-latest:free",
+      "~z-ai/glm-latest:tee",
       "~deepseek/deepseek-v4-flash-latest",
       "~x-ai/grok-latest",
       "~anthropic/claude-fable-latest",

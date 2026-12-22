@@ -1,7 +1,184 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T17:40:03+00:00",
+  "updated_at": "2026-12-22T02:00:20+00:00",
   "models": [
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "name": "GPT-6.2 Cyber",
+      "vendor": "OpenAI",
+      "released": "2026-12-21",
+      "created": 1797888342,
+      "context_length": 1050000,
+      "max_output": 128000,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 40.0,
+        "output_per_mtok": 200.0,
+        "cache_read_per_mtok": 2.0
+      },
+      "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities. Access is limited...",
+      "canonical_slug": "openai/gpt-6.2-cyber-20261221",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/openai/gpt-6.2-cyber",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
+      "tags": [
+        "long_context"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "标签 long_context：上下文 1,050,000"
+      ]
+    },
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "name": "Claude Opus 5.6",
+      "vendor": "Anthropic",
+      "released": "2026-12-21",
+      "created": 1797877359,
+      "context_length": 1000000,
+      "max_output": 128000,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 4.0,
+        "output_per_mtok": 20.0,
+        "cache_read_per_mtok": 0.2
+      },
+      "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+      "canonical_slug": "anthropic/claude-opus-5.6-20261221",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/anthropic/claude-opus-5.6",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "agentic",
+        "long_context"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image",
+        "标签 agentic：命中「agentic」",
+        "标签 long_context：上下文 1,000,000"
+      ]
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "name": "Claude Sonnet 5.6",
+      "vendor": "Anthropic",
+      "released": "2026-12-21",
+      "created": 1797877358,
+      "context_length": 1000000,
+      "max_output": 128000,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 2.0,
+        "output_per_mtok": 10.0,
+        "cache_read_per_mtok": 0.1
+      },
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+      "canonical_slug": "anthropic/claude-sonnet-5.6-20261221",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "agentic",
+        "long_context"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image",
+        "标签 agentic：命中「agentic」",
+        "标签 long_context：上下文 1,000,000"
+      ]
+    },
+    {
+      "id": "subquadratic/subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "vendor": "Subquadratic",
+      "released": "2026-12-21",
+      "created": 1797869677,
+      "context_length": 4194304,
+      "max_output": 32768,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text+image+file->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.05,
+        "output_per_mtok": 0.25,
+        "cache_read_per_mtok": 0.005
+      },
+      "description": "SubQ Savant 1.5 is a long-context reasoning model from Subquadratic. It can trace dependencies across a codebase, answer questions about large document collections, and call tools over multiple steps to...",
+      "canonical_slug": "subquadratic/subq-savant-1.5-20261221",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/subquadratic/subq-savant-1.5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "long_context"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image",
+        "标签 long_context：上下文 4,194,304"
+      ]
+    },
     {
       "id": "prime-intellect/intellect-4",
       "name": "INTELLECT-4",
@@ -382,8 +559,8 @@
       ],
       "pricing": {
         "input_per_mtok": 0.034,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.0165
+        "output_per_mtok": 0.46,
+        "cache_read_per_mtok": 0.009
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -2765,9 +2942,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.3,
-        "cache_read_per_mtok": 0.0075
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cache_read_per_mtok": 0.015
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -5155,9 +5332,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.042,
-        "output_per_mtok": 0.184,
-        "cache_read_per_mtok": 0.041
+        "input_per_mtok": 0.11,
+        "output_per_mtok": 0.6,
+        "cache_read_per_mtok": 0.02
       },
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
       "canonical_slug": "z-ai/glm-5.3-flash-20260826",
@@ -5733,9 +5910,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.66,
-        "output_per_mtok": 1.98,
-        "cache_read_per_mtok": 0.022
+        "input_per_mtok": 1.32,
+        "output_per_mtok": 3.96,
+        "cache_read_per_mtok": 0.044
       },
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
@@ -8154,8 +8331,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.857,
-        "output_per_mtok": 1.5228,
+        "input_per_mtok": 0.8882,
+        "output_per_mtok": 1.5082,
         "cache_read_per_mtok": 0.2
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
@@ -8497,9 +8674,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.225,
-        "cache_read_per_mtok": 0.0375
+        "input_per_mtok": 0.0638,
+        "output_per_mtok": 0.1913,
+        "cache_read_per_mtok": 0.0319
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -12220,9 +12397,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.037,
-        "output_per_mtok": 0.17,
-        "cache_read_per_mtok": 0.0185
+        "input_per_mtok": 0.09,
+        "output_per_mtok": 0.36,
+        "cache_read_per_mtok": null
       },
       "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
       "canonical_slug": "openai/gpt-oss-120b",
@@ -12685,8 +12862,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.2,
-        "output_per_mtok": 0.9,
+        "input_per_mtok": 0.1,
+        "output_per_mtok": 0.45,
         "cache_read_per_mtok": null
       },
       "description": "Venice Uncensored Dolphin Mistral 24B Venice Edition is a fine-tuned variant of Mistral-Small-24B-Instruct-2501, developed by dphn.ai in collaboration with Venice.ai. This model is designed as an “uncensored” instruct-tuned LLM, preserving...",

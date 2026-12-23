@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T18:45:48+00:00",
+  "updated_at": "2026-12-23T23:59:36+00:00",
   "models": [
     {
       "id": "openai/gpt-6.2-cyber",
@@ -584,7 +584,7 @@
       "released": "2026-12-14",
       "created": 1797250980,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 4096,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "modality": "text+image->text",
@@ -596,9 +596,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.02,
-        "output_per_mtok": 0.1,
-        "cache_read_per_mtok": 0.018
+        "input_per_mtok": 0.012,
+        "output_per_mtok": 0.12,
+        "cache_read_per_mtok": 0.01
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -630,7 +630,7 @@
       "released": "2026-12-14",
       "created": 1797250980,
       "context_length": 1048576,
-      "max_output": 393216,
+      "max_output": 65536,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "modality": "text+image->text",
@@ -642,9 +642,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.55,
-        "output_per_mtok": 1.4,
-        "cache_read_per_mtok": 0.077
+        "input_per_mtok": 0.21,
+        "output_per_mtok": 1.1,
+        "cache_read_per_mtok": 0.0021
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -1351,9 +1351,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.06,
-        "output_per_mtok": 0.24,
-        "cache_read_per_mtok": 0.012
+        "input_per_mtok": 0.0248,
+        "output_per_mtok": 0.099,
+        "cache_read_per_mtok": 0.0118
       },
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
       "canonical_slug": "thinkingmachines/inkling-2-mini-20261120",
@@ -3058,7 +3058,7 @@
       "released": "2026-10-17",
       "created": 1792225624,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 65536,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "modality": "text+image->text",
@@ -3070,9 +3070,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.3,
-        "output_per_mtok": 1.2,
-        "cache_read_per_mtok": 0.006
+        "input_per_mtok": 0.21,
+        "output_per_mtok": 1.1,
+        "cache_read_per_mtok": 0.0021
       },
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
@@ -8327,9 +8327,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.7758,
-        "output_per_mtok": 1.5863,
-        "cache_read_per_mtok": 0.2
+        "input_per_mtok": 0.6237,
+        "output_per_mtok": 1.5016,
+        "cache_read_per_mtok": 0.22
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -8670,9 +8670,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.225,
-        "cache_read_per_mtok": 0.0375
+        "input_per_mtok": 0.0638,
+        "output_per_mtok": 0.1913,
+        "cache_read_per_mtok": 0.0319
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",

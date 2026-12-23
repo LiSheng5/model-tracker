@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T11:15:01+00:00",
+  "updated_at": "2026-12-23T18:45:48+00:00",
   "models": [
     {
       "id": "openai/gpt-6.2-cyber",
@@ -518,8 +518,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 3.2,
-        "output_per_mtok": 17.6,
+        "input_per_mtok": 4.0,
+        "output_per_mtok": 22.0,
         "cache_read_per_mtok": null
       },
       "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete...",
@@ -540,13 +540,51 @@
       ]
     },
     {
+      "id": "scaledown/toolcall-fast",
+      "name": "Toolcall Fast",
+      "vendor": "ScaleDown",
+      "released": "2026-12-15",
+      "created": 1797356898,
+      "context_length": 100000,
+      "max_output": 90000,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.04,
+        "output_per_mtok": 0.0,
+        "cache_read_per_mtok": null
+      },
+      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+      "canonical_slug": "scaledown/toolcall-fast-20261215",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/scaledown/toolcall-fast",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
+      "tags": [],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "vendor": "DeepSeek",
       "released": "2026-12-14",
       "created": 1797250980,
       "context_length": 1048576,
-      "max_output": 4096,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "modality": "text+image->text",
@@ -558,9 +596,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.019,
-        "output_per_mtok": 0.13,
-        "cache_read_per_mtok": 0.0006
+        "input_per_mtok": 0.02,
+        "output_per_mtok": 0.1,
+        "cache_read_per_mtok": 0.018
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -2942,9 +2980,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -8289,8 +8327,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.8882,
-        "output_per_mtok": 1.5082,
+        "input_per_mtok": 0.7758,
+        "output_per_mtok": 1.5863,
         "cache_read_per_mtok": 0.2
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
@@ -8539,7 +8577,7 @@
       "released": "2026-04-07",
       "created": 1775578025,
       "context_length": 204800,
-      "max_output": 128000,
+      "max_output": 65535,
       "is_open_weight": true,
       "hugging_face_id": "zai-org/GLM-5.1",
       "modality": "text->text",
@@ -8550,9 +8588,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.966,
-        "output_per_mtok": 3.036,
-        "cache_read_per_mtok": 0.1794
+        "input_per_mtok": 1.25,
+        "output_per_mtok": 4.0,
+        "cache_read_per_mtok": 0.2
       },
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "canonical_slug": "z-ai/glm-5.1-20260406",
@@ -13478,7 +13516,7 @@
       "released": "2025-03-13",
       "created": 1741905510,
       "context_length": 131072,
-      "max_output": 117964,
+      "max_output": 16384,
       "is_open_weight": true,
       "hugging_face_id": "google/gemma-3-4b-it",
       "modality": "text+image->text",
@@ -13490,9 +13528,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.04,
-        "output_per_mtok": 0.05,
-        "cache_read_per_mtok": 0.02
+        "input_per_mtok": 0.05,
+        "output_per_mtok": 0.1,
+        "cache_read_per_mtok": null
       },
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
       "canonical_slug": "google/gemma-3-4b-it",

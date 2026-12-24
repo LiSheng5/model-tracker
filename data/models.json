@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T05:52:43+00:00",
+  "updated_at": "2026-12-24T15:29:28+00:00",
   "models": [
     {
       "id": "tencent/hy4.1-flash",
@@ -3024,9 +3024,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -6317,51 +6317,6 @@
       ]
     },
     {
-      "id": "thinkingmachines/inkling-small",
-      "name": "Inkling Small",
-      "vendor": "Thinking Machines",
-      "released": "2026-07-30",
-      "created": 1785443117,
-      "context_length": 524288,
-      "max_output": 262144,
-      "is_open_weight": true,
-      "hugging_face_id": "thinkingmachines/Inkling-Small",
-      "modality": "text+image+audio->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "audio"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 0.45,
-        "output_per_mtok": 1.2,
-        "cache_read_per_mtok": 0.1
-      },
-      "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of...",
-      "canonical_slug": "thinkingmachines/inkling-small-20260730",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/thinkingmachines/inkling-small",
-      "types": [
-        "llm"
-      ],
-      "multimodal": true,
-      "tags": [
-        "reasoning",
-        "open_weight"
-      ],
-      "type_reasons": [
-        "输出文本，无专用品类标识",
-        "支持多模态输入：audio/image",
-        "标签 reasoning：模型名含「thinkingmachines」"
-      ]
-    },
-    {
       "id": "qwen/qwen3.7-flash",
       "name": "Qwen3.7 Flash",
       "vendor": "Alibaba Qwen",
@@ -8371,8 +8326,8 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.89,
-        "output_per_mtok": 1.5016,
+        "input_per_mtok": 0.8789,
+        "output_per_mtok": 1.5146,
         "cache_read_per_mtok": 0.2
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
@@ -8714,9 +8669,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0638,
-        "output_per_mtok": 0.1913,
-        "cache_read_per_mtok": 0.0319
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.225,
+        "cache_read_per_mtok": 0.0375
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -14822,7 +14777,7 @@
       "released": "2024-07-23",
       "created": 1721692800,
       "context_length": 131072,
-      "max_output": 117964,
+      "max_output": 16384,
       "is_open_weight": true,
       "hugging_face_id": "meta-llama/Meta-Llama-3.1-8B-Instruct",
       "modality": "text->text",
@@ -14833,9 +14788,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.05,
-        "output_per_mtok": 0.08,
-        "cache_read_per_mtok": 0.025
+        "input_per_mtok": 0.02,
+        "output_per_mtok": 0.04,
+        "cache_read_per_mtok": null
       },
       "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
       "canonical_slug": "meta-llama/llama-3.1-8b-instruct",

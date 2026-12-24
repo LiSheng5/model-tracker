@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T15:29:28+00:00",
+  "updated_at": "2026-12-24T21:05:31+00:00",
   "models": [
     {
       "id": "tencent/hy4.1-flash",
@@ -951,7 +951,7 @@
       "released": "2026-12-03",
       "created": 1796311489,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 524288,
       "is_open_weight": false,
       "hugging_face_id": null,
       "modality": "text+image+video->text",
@@ -5678,9 +5678,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0774,
-        "output_per_mtok": 1.554,
-        "cache_read_per_mtok": 0.0765
+        "input_per_mtok": 0.45,
+        "output_per_mtok": 2.0,
+        "cache_read_per_mtok": 0.0
       },
       "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
       "canonical_slug": "z-ai/glm-5.3-20260816",
@@ -6663,9 +6663,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 1.85,
-        "output_per_mtok": 9.5,
-        "cache_read_per_mtok": 0.14
+        "input_per_mtok": 2.3,
+        "output_per_mtok": 12.0,
+        "cache_read_per_mtok": 0.1741
       },
       "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
       "canonical_slug": "moonshotai/kimi-k3-20260715",
@@ -8669,9 +8669,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.225,
-        "cache_read_per_mtok": 0.0375
+        "input_per_mtok": 0.0638,
+        "output_per_mtok": 0.1913,
+        "cache_read_per_mtok": 0.0319
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",

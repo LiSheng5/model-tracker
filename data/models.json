@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T15:31:10+00:00",
+  "updated_at": "2026-12-25T21:10:03+00:00",
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -672,7 +672,7 @@
       "released": "2026-12-14",
       "created": 1797250980,
       "context_length": 1048576,
-      "max_output": 262144,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "modality": "text+image->text",
@@ -684,9 +684,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.013,
-        "output_per_mtok": 0.21,
-        "cache_read_per_mtok": 0.006
+        "input_per_mtok": 0.02,
+        "output_per_mtok": 0.1,
+        "cache_read_per_mtok": 0.018
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -3102,7 +3102,7 @@
       "released": "2026-10-17",
       "created": 1792225624,
       "context_length": 1048576,
-      "max_output": 393216,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "modality": "text+image->text",
@@ -3114,9 +3114,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.098,
-        "output_per_mtok": 0.294,
-        "cache_read_per_mtok": 0.0029
+        "input_per_mtok": 0.04,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0111
       },
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
@@ -3319,7 +3319,7 @@
       "released": "2026-10-15",
       "created": 1792087069,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 262144,
       "is_open_weight": true,
       "hugging_face_id": "meta-models/Muse-Spark-Open-816B-A42B",
       "modality": "text+image+file+audio+video->text",
@@ -5052,9 +5052,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.13,
-        "output_per_mtok": 0.59,
-        "cache_read_per_mtok": 0.002
+        "input_per_mtok": 0.05,
+        "output_per_mtok": 0.24,
+        "cache_read_per_mtok": 0.018
       },
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
@@ -8713,9 +8713,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.225,
-        "cache_read_per_mtok": 0.0375
+        "input_per_mtok": 0.0562,
+        "output_per_mtok": 0.1688,
+        "cache_read_per_mtok": 0.0281
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -8799,9 +8799,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.069,
-        "output_per_mtok": 0.115,
-        "cache_read_per_mtok": 0.034
+        "input_per_mtok": 0.089,
+        "output_per_mtok": 0.148,
+        "cache_read_per_mtok": 0.044
       },
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "canonical_slug": "google/gemma-4-31b-it-20260402",

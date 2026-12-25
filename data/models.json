@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T04:54:44+00:00",
+  "updated_at": "2026-12-25T15:31:10+00:00",
   "models": [
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "vendor": "Moonshot AI",
+      "released": "2026-12-25",
+      "created": 1798207066,
+      "context_length": 1048576,
+      "max_output": 943718,
+      "is_open_weight": false,
+      "hugging_face_id": null,
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.3,
+        "output_per_mtok": 1.2,
+        "cache_read_per_mtok": 0.006
+      },
+      "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work...",
+      "canonical_slug": "moonshotai/kimi-k3.2-flash-20261221",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "long_context"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image/video",
+        "标签 long_context：上下文 1,048,576"
+      ]
+    },
     {
       "id": "tencent/hy4.1-flash",
       "name": "Hy4.1 flash",
@@ -640,9 +684,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.01,
-        "output_per_mtok": 0.12,
-        "cache_read_per_mtok": 0.09
+        "input_per_mtok": 0.013,
+        "output_per_mtok": 0.21,
+        "cache_read_per_mtok": 0.006
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -3024,9 +3068,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -5992,9 +6036,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.66,
-        "output_per_mtok": 1.98,
-        "cache_read_per_mtok": 0.022
+        "input_per_mtok": 1.32,
+        "output_per_mtok": 3.96,
+        "cache_read_per_mtok": 0.044
       },
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260813",
@@ -6323,7 +6367,7 @@
       "released": "2026-07-27",
       "created": 1785190561,
       "context_length": 1000000,
-      "max_output": 65536,
+      "max_output": 131072,
       "is_open_weight": false,
       "hugging_face_id": null,
       "modality": "text+image+video->text",
@@ -8025,7 +8069,7 @@
       "pricing": {
         "input_per_mtok": 0.3,
         "output_per_mtok": 1.8,
-        "cache_read_per_mtok": null
+        "cache_read_per_mtok": 0.03
       },
       "description": "Qwen3.5 Plus (April 2026) is a large-scale multimodal language model from Alibaba. It accepts text, image, and video input and produces text output, with a 1M token context window. This...",
       "canonical_slug": "qwen/qwen3.5-plus-20260420",
@@ -8069,7 +8113,7 @@
       "pricing": {
         "input_per_mtok": 0.1875,
         "output_per_mtok": 1.125,
-        "cache_read_per_mtok": null
+        "cache_read_per_mtok": 0.0187
       },
       "description": "Qwen3.6 Flash is a fast, efficient language model from Alibaba's Qwen 3.6 series. It supports text, image, and video input with a 1M token context window. Tiered pricing kicks in...",
       "canonical_slug": "qwen/qwen3.6-flash",
@@ -8669,9 +8713,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0638,
-        "output_per_mtok": 0.1913,
-        "cache_read_per_mtok": 0.0319
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.225,
+        "cache_read_per_mtok": 0.0375
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -8843,7 +8887,7 @@
       "pricing": {
         "input_per_mtok": 0.325,
         "output_per_mtok": 1.95,
-        "cache_read_per_mtok": null
+        "cache_read_per_mtok": 0.0325
       },
       "description": "Qwen 3.6 Plus builds on a hybrid architecture that combines efficient linear attention with sparse mixture-of-experts routing, enabling strong scalability and high-performance inference. Compared to the 3.5 series, it delivers...",
       "canonical_slug": "qwen/qwen3.6-plus-04-02",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T21:10:03+00:00",
+  "updated_at": "2026-12-26T04:52:17+00:00",
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -76,6 +76,50 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/tencent/hy4.1-flash",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "long_context",
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image",
+        "标签 long_context：上下文 1,048,576"
+      ]
+    },
+    {
+      "id": "tencent/hy4.1-flash:tee",
+      "name": "Hy4.1 flash (TEE)",
+      "vendor": "Tencent",
+      "released": "2026-12-24",
+      "created": 1798084902,
+      "context_length": 1048576,
+      "max_output": 65536,
+      "is_open_weight": true,
+      "hugging_face_id": "tencent/Hy4.1-flash",
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cache_read_per_mtok": 0.015
+      },
+      "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
+      "canonical_slug": "tencent/hy4.1-flash-20261224",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/tencent/hy4.1-flash:tee",
       "types": [
         "llm"
       ],
@@ -3068,9 +3112,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.075,
-        "output_per_mtok": 0.3,
-        "cache_read_per_mtok": 0.0075
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cache_read_per_mtok": 0.015
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -3114,9 +3158,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.04,
-        "output_per_mtok": 0.3,
-        "cache_read_per_mtok": 0.0111
+        "input_per_mtok": 0.045,
+        "output_per_mtok": 0.25,
+        "cache_read_per_mtok": 0.0025
       },
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
@@ -8799,9 +8843,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.089,
-        "output_per_mtok": 0.148,
-        "cache_read_per_mtok": 0.044
+        "input_per_mtok": 0.069,
+        "output_per_mtok": 0.116,
+        "cache_read_per_mtok": 0.034
       },
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "canonical_slug": "google/gemma-4-31b-it-20260402",
@@ -10181,7 +10225,7 @@
       "released": "2026-02-16",
       "created": 1771223018,
       "context_length": 262144,
-      "max_output": 81920,
+      "max_output": 235929,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen3.5-397B-A17B",
       "modality": "text+image+video->text",
@@ -10194,9 +10238,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.45,
-        "output_per_mtok": 3.0,
-        "cache_read_per_mtok": 0.22
+        "input_per_mtok": 0.5,
+        "output_per_mtok": 3.6,
+        "cache_read_per_mtok": 0.3
       },
       "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers...",
       "canonical_slug": "qwen/qwen3.5-397b-a17b-20260216",

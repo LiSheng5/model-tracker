@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T14:45:07+00:00",
+  "updated_at": "2026-12-26T19:58:35+00:00",
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -3054,7 +3054,7 @@
       "released": "2026-10-23",
       "created": 1792778188,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 65535,
       "is_open_weight": true,
       "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
       "modality": "text+image+video->text",
@@ -3067,9 +3067,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 4.0,
-        "output_per_mtok": 20.0,
-        "cache_read_per_mtok": 0.4
+        "input_per_mtok": 2.0,
+        "output_per_mtok": 10.0,
+        "cache_read_per_mtok": 0.2
       },
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
       "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
@@ -3112,9 +3112,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -6715,53 +6715,6 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/moonshotai/kimi-k3",
-      "types": [
-        "llm"
-      ],
-      "multimodal": true,
-      "tags": [
-        "agentic",
-        "long_context",
-        "open_weight"
-      ],
-      "type_reasons": [
-        "输出文本，无专用品类标识",
-        "支持多模态输入：image/video",
-        "标签 agentic：命中「agentic」",
-        "标签 long_context：上下文 1,048,576"
-      ]
-    },
-    {
-      "id": "moonshotai/kimi-k3:tee",
-      "name": "Kimi K3 (TEE)",
-      "vendor": "Moonshot AI",
-      "released": "2026-07-16",
-      "created": 1784215858,
-      "context_length": 1048576,
-      "max_output": 65535,
-      "is_open_weight": true,
-      "hugging_face_id": "moonshotai/Kimi-K3",
-      "modality": "text+image+video->text",
-      "input_modalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 2.3,
-        "output_per_mtok": 12.0,
-        "cache_read_per_mtok": 0.1741
-      },
-      "description": "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at...",
-      "canonical_slug": "moonshotai/kimi-k3-20260715",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/moonshotai/kimi-k3:tee",
       "types": [
         "llm"
       ],
@@ -10434,6 +10387,50 @@
       ]
     },
     {
+      "id": "qwen/qwen3-coder-next:tee",
+      "name": "Qwen3 Coder Next (TEE)",
+      "vendor": "Alibaba Qwen",
+      "released": "2026-02-04",
+      "created": 1770164101,
+      "context_length": 262144,
+      "max_output": 65536,
+      "is_open_weight": true,
+      "hugging_face_id": "Qwen/Qwen3-Coder-Next",
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.11,
+        "output_per_mtok": 0.8,
+        "cache_read_per_mtok": 0.0495
+      },
+      "description": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows. It uses a sparse MoE design with 80B total parameters and only 3B activated per...",
+      "canonical_slug": "qwen/qwen3-coder-next-2025-02-03",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/qwen/qwen3-coder-next:tee",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
+      "tags": [
+        "code",
+        "agentic",
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "标签 code：模型名含「coder」",
+        "标签 agentic：命中「agents」"
+      ]
+    },
+    {
       "id": "openrouter/free",
       "name": "Free Models Router",
       "vendor": "OpenRouter",
@@ -11845,6 +11842,48 @@
       ]
     },
     {
+      "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "name": "Qwen3 VL 30B A3B Instruct (TEE)",
+      "vendor": "Alibaba Qwen",
+      "released": "2025-10-06",
+      "created": 1759794476,
+      "context_length": 262144,
+      "max_output": 65536,
+      "is_open_weight": true,
+      "hugging_face_id": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+      "modality": "text+image->text",
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.17,
+        "output_per_mtok": 0.65,
+        "cache_read_per_mtok": 0.085
+      },
+      "description": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It excels in perception...",
+      "canonical_slug": "qwen/qwen3-vl-30b-a3b-instruct",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/qwen/qwen3-vl-30b-a3b-instruct:tee",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image"
+      ]
+    },
+    {
       "id": "z-ai/glm-4.6",
       "name": "GLM 4.6",
       "vendor": "Zhipu AI",
@@ -12618,6 +12657,46 @@
       "is_router": false,
       "source": "openrouter",
       "source_url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
+      "tags": [
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
+    },
+    {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "name": "Qwen3 30B A3B Instruct 2507 (TEE)",
+      "vendor": "Alibaba Qwen",
+      "released": "2025-07-29",
+      "created": 1753806965,
+      "context_length": 262144,
+      "max_output": 65536,
+      "is_open_weight": true,
+      "hugging_face_id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.1,
+        "output_per_mtok": 0.32,
+        "cache_read_per_mtok": 0.05
+      },
+      "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and...",
+      "canonical_slug": "qwen/qwen3-30b-a3b-instruct-2507",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/qwen/qwen3-30b-a3b-instruct-2507:tee",
       "types": [
         "llm"
       ],
@@ -14939,6 +15018,46 @@
       ]
     },
     {
+      "id": "mistralai/mistral-nemo:tee",
+      "name": "Mistral Nemo (TEE)",
+      "vendor": "Mistral AI",
+      "released": "2024-07-19",
+      "created": 1721347200,
+      "context_length": 131072,
+      "max_output": 65536,
+      "is_open_weight": true,
+      "hugging_face_id": "mistralai/Mistral-Nemo-Instruct-2407",
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.03,
+        "output_per_mtok": 0.03,
+        "cache_read_per_mtok": 0.015
+      },
+      "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
+      "canonical_slug": "mistralai/mistral-nemo",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/mistralai/mistral-nemo:tee",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
+      "tags": [
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识"
+      ]
+    },
+    {
       "id": "openai/gpt-4o-mini",
       "name": "GPT-4o-mini",
       "vendor": "OpenAI",
@@ -15328,7 +15447,6 @@
       "~openai/gpt-mini-latest",
       "~google/gemini-pro-latest",
       "~moonshotai/kimi-latest",
-      "~moonshotai/kimi-latest:tee",
       "~google/gemini-flash-latest",
       "~anthropic/claude-sonnet-latest",
       "~anthropic/claude-opus-latest"

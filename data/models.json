@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T04:39:52+00:00",
+  "updated_at": "2026-12-27T15:08:44+00:00",
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -109,9 +109,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.6,
+        "output_per_mtok": 2.4,
+        "cache_read_per_mtok": 0.06
       },
       "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, with 12B active parameters, roughly a quarter of the flagship [Hy4](https://openrouter.ai/tencent/hy4). It accepts text and image input, has a 1M-token...",
       "canonical_slug": "tencent/hy4.1-flash-20261224",
@@ -362,7 +362,54 @@
       "released": "2026-12-18",
       "created": 1797630757,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 65536,
+      "is_open_weight": true,
+      "hugging_face_id": "meta-models/Muse-Glimmer-1.5-30B",
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.29,
+        "output_per_mtok": 1.2,
+        "cache_read_per_mtok": 0.039
+      },
+      "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
+      "canonical_slug": "meta/muse-glimmer-1.5-20261218",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/meta/muse-glimmer-1.5",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "agentic",
+        "long_context",
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image/video",
+        "标签 agentic：命中「agentic」",
+        "标签 long_context：上下文 1,048,576"
+      ]
+    },
+    {
+      "id": "meta/muse-glimmer-1.5:tee",
+      "name": "Muse Glimmer 1.5 (TEE)",
+      "vendor": "Meta",
+      "released": "2026-12-18",
+      "created": 1797630757,
+      "context_length": 1048576,
+      "max_output": 65536,
       "is_open_weight": true,
       "hugging_face_id": "meta-models/Muse-Glimmer-1.5-30B",
       "modality": "text+image+video->text",
@@ -377,7 +424,7 @@
       "pricing": {
         "input_per_mtok": 0.3,
         "output_per_mtok": 1.2,
-        "cache_read_per_mtok": 0.04
+        "cache_read_per_mtok": 0.039
       },
       "description": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU. Compared with...",
       "canonical_slug": "meta/muse-glimmer-1.5-20261218",
@@ -385,7 +432,7 @@
       "is_floating_alias": false,
       "is_router": false,
       "source": "openrouter",
-      "source_url": "https://openrouter.ai/meta/muse-glimmer-1.5",
+      "source_url": "https://openrouter.ai/meta/muse-glimmer-1.5:tee",
       "types": [
         "llm"
       ],
@@ -716,7 +763,7 @@
       "released": "2026-12-14",
       "created": 1797250980,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 393216,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "modality": "text+image->text",
@@ -728,9 +775,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.02,
-        "output_per_mtok": 0.1,
-        "cache_read_per_mtok": 0.018
+        "input_per_mtok": 0.15,
+        "output_per_mtok": 0.6,
+        "cache_read_per_mtok": 0.003
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -762,7 +809,7 @@
       "released": "2026-12-14",
       "created": 1797250980,
       "context_length": 1048576,
-      "max_output": 393216,
+      "max_output": 65536,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "modality": "text+image->text",
@@ -774,9 +821,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.2,
-        "output_per_mtok": 1.05,
-        "cache_read_per_mtok": 0.002
+        "input_per_mtok": 0.21,
+        "output_per_mtok": 1.1,
+        "cache_read_per_mtok": 0.0021
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -1185,9 +1232,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.85,
-        "output_per_mtok": 2.65,
-        "cache_read_per_mtok": 0.0285
+        "input_per_mtok": 1.6,
+        "output_per_mtok": 5.05,
+        "cache_read_per_mtok": 0.0544
       },
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
       "canonical_slug": "amazon/ergo-1.0-20261201",
@@ -3067,9 +3114,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 2.0,
-        "output_per_mtok": 10.0,
-        "cache_read_per_mtok": 0.2
+        "input_per_mtok": 2.7,
+        "output_per_mtok": 13.5,
+        "cache_read_per_mtok": 0.27
       },
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
       "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
@@ -3112,9 +3159,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -3363,7 +3410,7 @@
       "released": "2026-10-15",
       "created": 1792087069,
       "context_length": 1048576,
-      "max_output": 262144,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "meta-models/Muse-Spark-Open-816B-A42B",
       "modality": "text+image+file+audio+video->text",
@@ -8617,7 +8664,7 @@
       "released": "2026-04-07",
       "created": 1775578025,
       "context_length": 204800,
-      "max_output": 128000,
+      "max_output": 65535,
       "is_open_weight": true,
       "hugging_face_id": "zai-org/GLM-5.1",
       "modality": "text->text",
@@ -8628,9 +8675,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.966,
-        "output_per_mtok": 3.036,
-        "cache_read_per_mtok": 0.1794
+        "input_per_mtok": 1.95,
+        "output_per_mtok": 6.2,
+        "cache_read_per_mtok": 0.312
       },
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "canonical_slug": "z-ai/glm-5.1-20260406",
@@ -8668,9 +8715,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 1.25,
-        "output_per_mtok": 4.0,
-        "cache_read_per_mtok": 0.2
+        "input_per_mtok": 1.95,
+        "output_per_mtok": 6.2,
+        "cache_read_per_mtok": 0.312
       },
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "canonical_slug": "z-ai/glm-5.1-20260406",
@@ -8796,9 +8843,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.2,
-        "output_per_mtok": 0.4,
-        "cache_read_per_mtok": null
+        "input_per_mtok": 0.069,
+        "output_per_mtok": 0.116,
+        "cache_read_per_mtok": 0.034
       },
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "canonical_slug": "google/gemma-4-31b-it-20260402",
@@ -8826,7 +8873,7 @@
       "released": "2026-04-02",
       "created": 1775148486,
       "context_length": 262144,
-      "max_output": 235929,
+      "max_output": 65536,
       "is_open_weight": true,
       "hugging_face_id": "google/gemma-4-31B-it",
       "modality": "text+image+video->text",
@@ -8839,9 +8886,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.096,
-        "output_per_mtok": 0.296,
-        "cache_read_per_mtok": 0.0566
+        "input_per_mtok": 0.095,
+        "output_per_mtok": 0.29,
+        "cache_read_per_mtok": 0.0561
       },
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "canonical_slug": "google/gemma-4-31b-it-20260402",
@@ -11348,9 +11395,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.26,
-        "output_per_mtok": 0.42,
-        "cache_read_per_mtok": 0.13
+        "input_per_mtok": 1.42,
+        "output_per_mtok": 4.7,
+        "cache_read_per_mtok": 0.2982
       },
       "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
       "canonical_slug": "deepseek/deepseek-v3.2-20251201",
@@ -12521,9 +12568,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.09,
-        "output_per_mtok": 0.36,
-        "cache_read_per_mtok": 0.0315
+        "input_per_mtok": 0.12,
+        "output_per_mtok": 0.5,
+        "cache_read_per_mtok": 0.042
       },
       "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
       "canonical_slug": "openai/gpt-oss-120b",

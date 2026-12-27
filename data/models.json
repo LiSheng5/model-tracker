@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T15:08:44+00:00",
+  "updated_at": "2026-12-27T20:26:33+00:00",
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -763,7 +763,7 @@
       "released": "2026-12-14",
       "created": 1797250980,
       "context_length": 1048576,
-      "max_output": 393216,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "modality": "text+image->text",
@@ -775,9 +775,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.003
+        "input_per_mtok": 0.02,
+        "output_per_mtok": 0.1,
+        "cache_read_per_mtok": 0.018
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",

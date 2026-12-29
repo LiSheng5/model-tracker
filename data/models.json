@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T02:48:24+00:00",
+  "updated_at": "2026-12-29T12:05:10+00:00",
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -763,7 +763,7 @@
       "released": "2026-12-14",
       "created": 1797250980,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 393216,
       "is_open_weight": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "modality": "text+image->text",
@@ -775,9 +775,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.02,
-        "output_per_mtok": 0.1,
-        "cache_read_per_mtok": 0.018
+        "input_per_mtok": 0.015,
+        "output_per_mtok": 0.06,
+        "cache_read_per_mtok": 0.0003
       },
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
@@ -2229,7 +2229,7 @@
       "released": "2026-11-09",
       "created": 1794261847,
       "context_length": 1048576,
-      "max_output": 943718,
+      "max_output": 40960,
       "is_open_weight": true,
       "hugging_face_id": "thinkingmachines/Inkling-2-Small",
       "modality": "text+image->text",
@@ -2241,9 +2241,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.5,
-        "cache_read_per_mtok": 0.03
+        "input_per_mtok": 0.19,
+        "output_per_mtok": 1.5,
+        "cache_read_per_mtok": null
       },
       "description": "Inkling 2 Small is an open-weight multimodal mixture-of-experts reasoning model from Thinking Machines Lab, with 17B active parameters out of 594B total. It is the first model in the second...",
       "canonical_slug": "thinkingmachines/inkling-2-small-20261107",
@@ -8757,9 +8757,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0638,
-        "output_per_mtok": 0.1913,
-        "cache_read_per_mtok": 0.0319
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.225,
+        "cache_read_per_mtok": 0.0375
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -8843,9 +8843,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.08,
-        "output_per_mtok": 0.133,
-        "cache_read_per_mtok": 0.04
+        "input_per_mtok": 0.083,
+        "output_per_mtok": 0.139,
+        "cache_read_per_mtok": 0.042
       },
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "canonical_slug": "google/gemma-4-31b-it-20260402",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T05:16:14+00:00",
+  "updated_at": "2026-12-30T15:50:20+00:00",
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -3159,9 +3159,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -8414,9 +8414,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.89,
-        "output_per_mtok": 1.5069,
-        "cache_read_per_mtok": 0.2
+        "input_per_mtok": 0.9,
+        "output_per_mtok": 1.7,
+        "cache_read_per_mtok": 0.08
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -8757,9 +8757,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0638,
-        "output_per_mtok": 0.1913,
-        "cache_read_per_mtok": 0.0319
+        "input_per_mtok": 0.0455,
+        "output_per_mtok": 0.221,
+        "cache_read_per_mtok": 0.0227
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -8843,9 +8843,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.079,
-        "output_per_mtok": 0.132,
-        "cache_read_per_mtok": 0.039
+        "input_per_mtok": 0.061,
+        "output_per_mtok": 0.103,
+        "cache_read_per_mtok": 0.031
       },
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "canonical_slug": "google/gemma-4-31b-it-20260402",
@@ -12636,7 +12636,7 @@
       "released": "2025-07-29",
       "created": 1753806965,
       "context_length": 262144,
-      "max_output": 235929,
+      "max_output": 65536,
       "is_open_weight": true,
       "hugging_face_id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
       "modality": "text->text",
@@ -12647,9 +12647,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.09,
-        "output_per_mtok": 0.3,
-        "cache_read_per_mtok": null
+        "input_per_mtok": 0.1,
+        "output_per_mtok": 0.32,
+        "cache_read_per_mtok": 0.05
       },
       "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and...",
       "canonical_slug": "qwen/qwen3-30b-a3b-instruct-2507",

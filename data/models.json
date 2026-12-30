@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T15:50:20+00:00",
+  "updated_at": "2026-12-30T21:51:47+00:00",
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -8414,9 +8414,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.9,
-        "output_per_mtok": 1.7,
-        "cache_read_per_mtok": 0.08
+        "input_per_mtok": 0.8991,
+        "output_per_mtok": 1.7982,
+        "cache_read_per_mtok": 0.0745
       },
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,...",
       "canonical_slug": "deepseek/deepseek-v4-pro-20260423",
@@ -8843,9 +8843,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.061,
-        "output_per_mtok": 0.103,
-        "cache_read_per_mtok": 0.031
+        "input_per_mtok": 0.087,
+        "output_per_mtok": 0.146,
+        "cache_read_per_mtok": 0.044
       },
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "canonical_slug": "google/gemma-4-31b-it-20260402",

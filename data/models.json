@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T05:18:35+00:00",
+  "updated_at": "2026-12-31T16:02:42+00:00",
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -1005,9 +1005,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.06,
-        "output_per_mtok": 0.36,
-        "cache_read_per_mtok": 0.003
+        "input_per_mtok": 0.02,
+        "output_per_mtok": 0.15,
+        "cache_read_per_mtok": null
       },
       "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
       "canonical_slug": "qwen/qwen4-35b-a3b-20261203",
@@ -1168,6 +1168,49 @@
         "输出文本，无专用品类标识",
         "支持多模态输入：image/video",
         "标签 long_context：上下文 1,048,576"
+      ]
+    },
+    {
+      "id": "z-ai/glm-5.4:tee",
+      "name": "GLM 5.4 (TEE)",
+      "vendor": "Zhipu AI",
+      "released": "2026-12-02",
+      "created": 1796186836,
+      "context_length": 262144,
+      "max_output": 131072,
+      "is_open_weight": true,
+      "hugging_face_id": "zai-org/GLM-5.4",
+      "modality": "text+image+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 1.4,
+        "output_per_mtok": 4.4,
+        "cache_read_per_mtok": 0.26
+      },
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+      "canonical_slug": "z-ai/glm-5.4-20261202",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/z-ai/glm-5.4:tee",
+      "types": [
+        "llm"
+      ],
+      "multimodal": true,
+      "tags": [
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "支持多模态输入：image/video"
       ]
     },
     {
@@ -3159,9 +3202,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -3322,7 +3365,7 @@
       "released": "2026-10-16",
       "created": 1792160499,
       "context_length": 1048576,
-      "max_output": 131072,
+      "max_output": 943718,
       "is_open_weight": true,
       "hugging_face_id": "reflection/Beam-1.0-501B-A23B",
       "modality": "text->text",
@@ -3333,9 +3376,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.125,
-        "output_per_mtok": 0.4,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.26,
+        "output_per_mtok": 1.0,
+        "cache_read_per_mtok": 0.04
       },
       "description": "Beam 1.0 is Reflection's open-weight reasoning model for coding and long-horizon agentic workflows. It uses a sparse mixture-of-experts architecture with 501B total and 23B active parameters per token, and a...",
       "canonical_slug": "reflection/beam-1.0-501b-a23b-20261016",
@@ -8757,9 +8800,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0329,
-        "output_per_mtok": 0.1206,
-        "cache_read_per_mtok": 0.0092
+        "input_per_mtok": 0.0455,
+        "output_per_mtok": 0.221,
+        "cache_read_per_mtok": 0.0227
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
@@ -8843,9 +8886,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.087,
-        "output_per_mtok": 0.146,
-        "cache_read_per_mtok": 0.044
+        "input_per_mtok": 0.059,
+        "output_per_mtok": 0.098,
+        "cache_read_per_mtok": 0.029
       },
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "canonical_slug": "google/gemma-4-31b-it-20260402",
@@ -12547,45 +12590,6 @@
       ]
     },
     {
-      "id": "mistralai/codestral-2508",
-      "name": "Codestral 2508",
-      "vendor": "Mistral AI",
-      "released": "2025-08-01",
-      "created": 1754079630,
-      "context_length": 256000,
-      "max_output": 204800,
-      "is_open_weight": false,
-      "hugging_face_id": null,
-      "modality": "text+file->text",
-      "input_modalities": [
-        "text",
-        "file"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 0.3,
-        "output_per_mtok": 0.9,
-        "cache_read_per_mtok": 0.03
-      },
-      "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](https://mistral.ai/news/codestral-25-08)",
-      "canonical_slug": "mistralai/codestral-2508",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/mistralai/codestral-2508",
-      "types": [
-        "llm"
-      ],
-      "multimodal": false,
-      "tags": [],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
-      ]
-    },
-    {
       "id": "qwen/qwen3-coder-30b-a3b-instruct",
       "name": "Qwen3 Coder 30B A3B Instruct",
       "vendor": "Alibaba Qwen",
@@ -13638,7 +13642,7 @@
       "released": "2025-03-13",
       "created": 1741905510,
       "context_length": 131072,
-      "max_output": 117964,
+      "max_output": 16384,
       "is_open_weight": true,
       "hugging_face_id": "google/gemma-3-4b-it",
       "modality": "text+image->text",
@@ -13650,9 +13654,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.04,
-        "output_per_mtok": 0.05,
-        "cache_read_per_mtok": 0.02
+        "input_per_mtok": 0.05,
+        "output_per_mtok": 0.1,
+        "cache_read_per_mtok": null
       },
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
       "canonical_slug": "google/gemma-3-4b-it",
@@ -14203,46 +14207,6 @@
       "type_reasons": [
         "输出文本，无专用品类标识",
         "支持多模态输入：image"
-      ]
-    },
-    {
-      "id": "microsoft/phi-4",
-      "name": "Phi 4",
-      "vendor": "Microsoft",
-      "released": "2025-01-10",
-      "created": 1736489872,
-      "context_length": 16384,
-      "max_output": 14745,
-      "is_open_weight": true,
-      "hugging_face_id": "microsoft/phi-4",
-      "modality": "text->text",
-      "input_modalities": [
-        "text"
-      ],
-      "output_modalities": [
-        "text"
-      ],
-      "pricing": {
-        "input_per_mtok": 0.07,
-        "output_per_mtok": 0.14,
-        "cache_read_per_mtok": null
-      },
-      "description": "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed. At 14 billion...",
-      "canonical_slug": "microsoft/phi-4",
-      "is_variant": false,
-      "is_floating_alias": false,
-      "is_router": false,
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai/microsoft/phi-4",
-      "types": [
-        "llm"
-      ],
-      "multimodal": false,
-      "tags": [
-        "open_weight"
-      ],
-      "type_reasons": [
-        "输出文本，无专用品类标识"
       ]
     },
     {
@@ -15367,7 +15331,6 @@
       "anthropic/claude-haiku-4.5:batch",
       "openai/gpt-oss-120b:batch",
       "openai/gpt-oss-20b:batch",
-      "mistralai/codestral-2508:batch",
       "morph/morph-v3-large:batch",
       "openai/gpt-4.1:batch",
       "openai/gpt-4.1-mini:batch",

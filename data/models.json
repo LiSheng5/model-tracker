@@ -1,7 +1,49 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T12:15:29+00:00",
+  "updated_at": "2027-01-01T22:00:12+00:00",
   "models": [
+    {
+      "id": "river/river-1-base",
+      "name": "River-1 Base",
+      "vendor": "River",
+      "released": "2027-01-01",
+      "created": 1798811598,
+      "context_length": 1048576,
+      "max_output": 131072,
+      "is_open_weight": true,
+      "hugging_face_id": "riverai-org/River-1-Base",
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "pricing": {
+        "input_per_mtok": 0.5,
+        "output_per_mtok": 2.5,
+        "cache_read_per_mtok": 0.05
+      },
+      "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow...",
+      "canonical_slug": "river/river-1-base-20261231",
+      "is_variant": false,
+      "is_floating_alias": false,
+      "is_router": false,
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai/river/river-1-base",
+      "types": [
+        "llm"
+      ],
+      "multimodal": false,
+      "tags": [
+        "long_context",
+        "open_weight"
+      ],
+      "type_reasons": [
+        "输出文本，无专用品类标识",
+        "标签 long_context：上下文 1,048,576"
+      ]
+    },
     {
       "id": "moonshotai/kimi-k3.2-flash",
       "name": "Kimi K3.2 Flash",
@@ -516,9 +558,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.084,
-        "output_per_mtok": 0.24,
-        "cache_read_per_mtok": 0.01
+        "input_per_mtok": 0.168,
+        "output_per_mtok": 0.48,
+        "cache_read_per_mtok": 0.02
       },
       "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
       "canonical_slug": "mistralai/mistral-5-flash-20261217",
@@ -562,9 +604,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.042,
-        "output_per_mtok": 0.12,
-        "cache_read_per_mtok": 0.005
+        "input_per_mtok": 0.084,
+        "output_per_mtok": 0.24,
+        "cache_read_per_mtok": 0.01
       },
       "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
       "canonical_slug": "mistralai/mistral-5-nano-20261217",
@@ -3202,9 +3244,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.15,
-        "output_per_mtok": 0.6,
-        "cache_read_per_mtok": 0.015
+        "input_per_mtok": 0.075,
+        "output_per_mtok": 0.3,
+        "cache_read_per_mtok": 0.0075
       },
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex,...",
       "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
@@ -8800,9 +8842,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.0329,
-        "output_per_mtok": 0.1206,
-        "cache_read_per_mtok": 0.0092
+        "input_per_mtok": 0.0455,
+        "output_per_mtok": 0.221,
+        "cache_read_per_mtok": 0.0227
       },
       "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
       "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",

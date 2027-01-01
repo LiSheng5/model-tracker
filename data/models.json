@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T01:15:21+00:00",
+  "updated_at": "2027-01-01T12:15:29+00:00",
   "models": [
     {
       "id": "moonshotai/kimi-k3.2-flash",
@@ -5186,9 +5186,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.05,
-        "output_per_mtok": 0.24,
-        "cache_read_per_mtok": 0.024
+        "input_per_mtok": 0.13,
+        "output_per_mtok": 0.59,
+        "cache_read_per_mtok": 0.002
       },
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
       "canonical_slug": "deepseek/deepseek-v4.1-flash-20260910",
@@ -5412,9 +5412,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.825,
-        "output_per_mtok": 4.125,
-        "cache_read_per_mtok": 0.0825
+        "input_per_mtok": 1.65,
+        "output_per_mtok": 8.25,
+        "cache_read_per_mtok": 0.165
       },
       "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
       "canonical_slug": "google/gemini-3.8-flash-20260902",
@@ -6040,9 +6040,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.75,
-        "output_per_mtok": 3.75,
-        "cache_read_per_mtok": 0.075
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 7.5,
+        "cache_read_per_mtok": 0.15
       },
       "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step...",
       "canonical_slug": "google/gemini-3.7-flash-20260813",
@@ -6608,9 +6608,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.75,
-        "output_per_mtok": 3.75,
-        "cache_read_per_mtok": 0.075
+        "input_per_mtok": 1.5,
+        "output_per_mtok": 7.5,
+        "cache_read_per_mtok": 0.15
       },
       "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and...",
       "canonical_slug": "google/gemini-3.6-flash-20260721",
@@ -8886,9 +8886,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.079,
-        "output_per_mtok": 0.132,
-        "cache_read_per_mtok": 0.039
+        "input_per_mtok": 0.059,
+        "output_per_mtok": 0.098,
+        "cache_read_per_mtok": 0.029
       },
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "canonical_slug": "google/gemma-4-31b-it-20260402",
@@ -11641,7 +11641,7 @@
       "released": "2025-10-29",
       "created": 1761752836,
       "context_length": 131072,
-      "max_output": 65536,
+      "max_output": 117964,
       "is_open_weight": true,
       "hugging_face_id": "openai/gpt-oss-safeguard-20b",
       "modality": "text->text",
@@ -11652,9 +11652,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.17,
-        "output_per_mtok": 0.36,
-        "cache_read_per_mtok": 0.09
+        "input_per_mtok": 0.07,
+        "output_per_mtok": 0.2,
+        "cache_read_per_mtok": null
       },
       "description": "gpt-oss-safeguard-20b is a safety reasoning model from OpenAI built upon gpt-oss-20b. This open-weight, 21B-parameter Mixture-of-Experts (MoE) model offers lower latency for safety tasks like content classification, LLM filtering, and trust...",
       "canonical_slug": "openai/gpt-oss-safeguard-20b",
@@ -14864,7 +14864,7 @@
       "released": "2024-07-23",
       "created": 1721692800,
       "context_length": 131072,
-      "max_output": 117964,
+      "max_output": 16384,
       "is_open_weight": true,
       "hugging_face_id": "meta-llama/Meta-Llama-3.1-8B-Instruct",
       "modality": "text->text",
@@ -14875,9 +14875,9 @@
         "text"
       ],
       "pricing": {
-        "input_per_mtok": 0.05,
-        "output_per_mtok": 0.08,
-        "cache_read_per_mtok": 0.025
+        "input_per_mtok": 0.02,
+        "output_per_mtok": 0.04,
+        "cache_read_per_mtok": null
       },
       "description": "Meta's latest class of model (Llama 3.1) launched with a variety of sizes & flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to...",
       "canonical_slug": "meta-llama/llama-3.1-8b-instruct",
